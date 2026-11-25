@@ -1,201 +1,121 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-
+    <title>Estudo - NR 11 e NR 12 - Talha Elétrica</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1OC3ybW47S1_XOR0-Yo0szCMjEhyk4R-9/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">NR 11 e NR 12 - Talha Elétrica</h1>
+        </header>
 
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1OC3ybW47S1_XOR0-Yo0szCMjEhyk4R-9/preview" title="Vídeo do curso NR 11 e NR 12 - Talha Elétrica" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
 
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
 
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h4>NR 11 e NR12 Ponte Rolante</h4>
+                <h4>Resumo do Curso/ Objetivo</h4>
+                <p>Este curso tem como objetivo a instrução técnica para o efetivo atendimento das normas de transporte, movimentação, armazenagem e manuseio de materiais no que compete a operação de Talha Elétrica.</p>
+                <p>O conteúdo deste curso visa atender a NR 11 – Transporte, Movimentação, Armazenagem e Manuseio de Materiais. Link para acesso à norma.</p>
+                <h4>Conteúdo Programático</h4>
+                <ul>
+                    <li>Definição Especificações Técnicas</li>
+                    <li>Normas de Segurança na Operação das Maquinas</li>
+                    <li>Manutenção Operacional Preventiva e Corretiva</li>
+                    <li>Equipamentos de Proteção (EPC e EPI)</li>
+                    <li>Tipos de Controles para Talha Elétrica</li>
+                    <li>Identificação dos comandos e dispositivos de controle</li>
+                    <li>Acessórios, Tipos e Classificação</li>
+                </ul>
+                <p>Sinalização de Comunicação na Operação da Talha Elétrica.</p>
+                <h4>Checklist</h4>
+                <ul>
+                    <li>Inspeção diária na Talha Elétrica</li>
+                    <li>Identificação dos controles e componentes</li>
+                    <li>Neutralização do Pêndulo da Carga</li>
+                    <li>Técnicas de Deslocamento da Carga Içada</li>
+                    <li>Aplicação dos Sinais de Comunicação.11.</li>
+                    <li>Avaliações.</li>
+                </ul>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
 
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <p>O uso de qualquer talha apresenta algum risco de danos pessoais ou a propriedade. Este risco aumenta enormemente se as instruções e advertências não forem seguidas. Antes de utilizar a talha, cada operador deverá familiarizar-se completamente com todas as advertências, instruções e recomendações contidas neste manual. Para sua segurança. Atenção: ler com atenção todo manual antes de usar o equipamento pela primeira vez e guardá-lo em lugar seguro. para futura utilização. A não observação das indicações de segurança mencionadas a seguir pode por em risco sua vida. .,, Ao adquirir o equipamento solicite ao vendedor uma demonstração de como operar o equipamento corretamente. .,, Pessoas sem a devida experiência devem ser orientadas por supervisor responsável. .,, Manter crianças, animais e curiosos afastados do equipamento . .,, O operador da máquina é responsável direto por acidentes e riscos que possam ocorrer a outras pessoas. * Não recomendado para adaptações ou içamento de cargas vivas! .,, Utilizar somente peças originais com acoplagem perfeita fornecidos pela NAGANO, ou liberados expressamente para montagem.</p>
+                <p>O equipamento deve ser utilizado com todas as peças, sem montagens indevidas ou gambiarras. ./ Verifique a voltagem do seu equipamento antes de ligar o guincho. ./ Não utilize extensões elétricas descascadas, quebradas ou emendas, use extensões apropriadas com as devidas proteções. ./ Não deixe as extensões elétricas sobre poças de água ou locais úmidos. ./ Fazer análise diária do cabo de aço do guincho se estiver com falhas ou quebradas, substituir imediatamente. ./ Utilizar uma boa cobertura par proteger os guinchos intempéries. ./ Em dias de chuva não utilizar o guincho ao ar livre sem cobertura apropriada. ./ Não enrolar em lona, plástico ou em qualquer tipo de material que evite o motor de ventilar, risco de causar sobre carga e incêndio. ./ Os controles devem estar sempre em bom estado de funcionamento . ./ Evite ficar debaixo do equipamento quando estiver carregando ou ate mesmo sem carga. ./ Use EPI (Equipamento de Proteção Individual) como bota, luva, capacete, óculos, etc. ./ Antes de utilizar o equipamento tenha certeza que o mesmo esteja bem firme na sua base (coluna) de forma que o guincho suporte o peso a ser elevado. ./ Observe a capacidade máxima de carga do seu equipamento, não utilize o guincho com cargas superiores á permitida. ./ Não enrole o chicote elétrico no controle ./ Mantenha o local de utilização do guincho organizada e livre de obstáculos para minimizar a possibilidade de acidentes. ./ Após utilizar o equipamento desligue o plug da tomada elétrica. ./ Mantenha as peças moveis sempre lubrificadas. ./ Não permaneça nem trabalhe sob carga suspensa. ./ Mantenha o guincho sempre limpo. Qualquer barulho que ocorra com o guincho de coluna que não seja característico de se funcionamento normal, desligar imediatamente e encaminhar para assistência técnica autorizada mais próxima. Aplicação ” Para uso intermitente, ou seja, trabalhos ocasionais. Produto não indicado para movimentação/ içagem de plataformas, carga viva e/ou pessoas como elevadores. Nota: Para a utilização de plataformas e adaptações, consultar um engenheiro especializado e certificado para tal projeto. Antes de ligar Verificar se a voltagem do seu equipamento (110v ou 220v) é a mesma utilizada na sua cidade, proteja a instalação com disjuntor de sobrecarga a 10A. Antes de ligar o guincho na rede elétrica certifique-se que o interruptor esteja desligado.</p>
+                <p>Guardar ou transportar o equipamento Guarde o equipamento limpo com o cabo de aço enrolado e o gancho conectado ao aparelho, não deixe o guincho ficar sobre a extensão elétrica, mantenha afastado em locais com muita umidade. Manutenção e Consertos Realizar a revisão periódica na maquina. Efetuar somente as atividades de manutenção e conserto descrito neste manual. ../ Manter as peças de acionamento sempre lubrificadas ../ Não utilizar água para efetuar a limpeza. ../ Fazer revisões diárias no cabo de aço ../ Para consertos, manutenções e limpeza sempre desligar o equipamento da tomada. Perigo de acidente por acionamento involuntário do motor e choque elétrico. Demais consertos devem ser realizados por uma Assistência Técnica Autorizada Nagano. Proteger contra uso de pessoas não autorizadas (por ex. crianças). Utilização e montagem: ‘v Clp,a(ICIOtdt &lt;11″Ql (kg) -:.t-M PQN lt’l·,ci,of• A utilização da polia inversora que acompanha o guincho tem como finalidade duplicar a capacidade de carga mínima que o mesmo suporta, veja na tabela abaixo a capacidade com e sem a polia inversora do sue equipamento, verifique a indicação do modelo (TE12 / TE36 / TE51) não ultrapasse sem hipótese nenhuma a capacidade de carga descriminada na tabela.</p>
+                <ul>
+                    <li>II AVISO! 1 ESCOLHA A TALHA CORRETA PARA O TRABALHO… Escolha uma talha de acordo com a capacidade necessária para a tarefa. Conheça as capacidades de suas talhas e o peso da carga a ser içada. A aplicação, o tamanho e o tipo de carga, as fixações usadas e o período de uso, também devem ser con- siderados ao selecionar a talha correta para a tarefa. Lembre-se de que a talha foi projetada para aliviar a elevação de peso e que a falta de cuidado põe em risco a vida do operador mas, em muitos casos, uma carga valiosa.</li>
+                </ul>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
 
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <p>NÃO ELEVE A CARGA ACIMA DA CAPACIDADE AVISO! 2 INSPEÇÃO Todas as talhas devem ser visualmente inspecionadas antes do uso, além das manutenções regulares e periódicas. Inspecione as talhas para verificar se os avisos de operação estão legíveis. As deficiências devem ser anotadas e trazidas ao conhe- cimento dos supervisores. Certifique-se de que as talhas sejam marcadas e retiradas de operação até serem consertadas. Sob nenhuma circunstância você deve operar uma talha com defeito. Verifique o cabo, para ver se há elos torcidos, trincados, danificados ou material estranho. Não opere talhas com cabos torcidos, trincados ou danificados. O cabos de carga devem ser adequadamente lubrificados. Ganchos desgastados ou rachados, ou cujas aberturas estejam aumentadas, além da abertura normal, não devem ser usados. Se a trava de segurança não encaixar na abertura do gancho, a talha deve ser retirada de operação. Verifique se há inversão de fase – o deslocamento do gancho deve corresponder a direção do controle. Examine com atenção as chaves de fim de curso. Tome cuidado para não danificar a talha.</p>
+                <p>NÃO OPERE TALHAS DANIFICADAS OU COM PANE, COM CABO DE AÇO TORCIDO, ENROLADO OU DANIFICADO AVISO AVISO ! ! 3 4 4 USE A TALHA ADEQUADAMENTE IÇAMENTO ADEQUADO MANUTENÇÃO ADEQUADA NÃO ELEVE EM ÂNGULOS. NÃO USE O CABO DE CARGA COMO LINGA NÃO ELEVE PESSOAS. NÃO ELEVE CARGAS POR CIMA DE PESSOAS. Certifique-se de que a talha esteja solidamente presa na base ou berço do gancho de suspensão. Certifique-se de que a talha e a carga estejam em linha reta. Não eleve em ângulo. Certifique-se de que a carga esteja fixada com segurança. Não prenda a carga na ponta do gan- cho. Não coloque a carga na trava de segurança. A trava serve para evi- tar que a carga se solte quando o cabo de aço não está esticado. Não opere caso a ca- beceira da talha esteja em contato com outro objeto. Eleve a carga suavemente. Não use o cabo de carga como linga. Tal utilização danifica o caboe torna o ajuste do limitador de curso ineficaz. Não eleve pessoas com uma talha. Certifique-se que todos estejam afastados da carga quando você for elevá-la. Não remova ou apague os avisos operacionais e de segu- rança fixados na talha.</p>
+                <p>A VIOLAÇÃO DE QUALQUER DAS ADVERTÊNCIAS LISTADAS PODE RESULTAR EM SÉRIOS DANOS AO OPERADOR OU PESSOAS PRÓXIMAS E À PRÓPRIA CARGA. LIMPEZA: As talhas devem ser mantidas limpas, livres de pó, sujei- ra, umidade, etc, que possam, de alguma forma, afetar a operação e a segurança do equipamento. LUBRIFICAÇÃO: O cabo deve ser lubri icado adequadamente. APÓS CONSERTOS: Teste-a antes de operá- ” LEMBRE-SE A SEGURANÇA DEPENDE DE VOCÊ ” -la. Faça isso com cui- dado e atenção antes de recolocá-la ao serviço normal. * IMAGENS MERAMENTE ILUSTRATIVAS TERMO DE GARANTIA A NTS do Brasil concede garantia contra qualquer defeito de fabricação aplicável nas seguintes condições: 1. O início da vigência da garantia ocorre na data de emissão da nota fiscal de venda do produto em questão. 2. O prazo de vigência da garantia é de 3 meses 3. A garantia não se aplica caso o produto seja utilizado em escala industrial e se restringe exclusivamente à substituição e conserto gratuito das peças defeituosas do produto. Garanta sua garantia! Preencha corretamente o Certificado de Garantia do produto, pois sem este a garantia não será concedida. Regras gerais de garantia Qualquer anormalidade deverá ser reportada imediatamente à assistência técnica autorizada, pois a negligencia de uma imperfeição, por falta de aviso e revisão, certamente acarretará em outros danos, os quais não poderemos assistir e, também, nos obrigará a extinguir a garantia. É de responsabilidade do agente da assistência técnica a substituição de peças e a execução de reparos em sua oficina. O agente também será responsável por definir se os reparos e substituições necessários estão cobertos ou não pela garantia. Itens não cobertos pela garantia: 1. Óleo lubrificante, graxa, gás, etc.; 2. Deslocamento de pessoal ou despesas de deslocamento do produto até o posto de assistência técnica; 3. Danos causados por fenômenos da natureza; 4. Danos pessoais ou materiais do comprador ou terceiros; 5. Peças que requerem manutenção corriqueira; 6. Peças de desgaste natural; 7. Defeitos de pintura ocasionados pelas intempéries, alteração de cor em cromados, aplicação de produtos químicos (combustíveis ou produtos não recomendados pela NTS do Brasil), efeitos de maresia ou corrosão; 8. Defeitos oriundos de acidentes, casos fortuitos ou de desuso prolongado; 9. Substituição do equipamento, ou conjuntos; 10. Arranhões, trincas, fissuras ou qualquer outro tipo de dano causado em razão da movimentação, transporte ou estocagem; 11. Defeitos e danos mecânicos do equipamento oriundo da instalação de componentes ou acessórios não recomendados pela NTS do Brasil.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
 
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-NR 11 e NR 12 - Talha Elétrica
-Módulo 1
-NR 11 e NR12 Ponte Rolante
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <p>ATENÇÃO Entende-se por manutenções rotineiras, as substituições de peças e componentes em razão do desgaste natural. Estão cobertas pela garantia, no entanto, as peças que comprovadamente apresentarem defeito de fabricação ou fadiga anormal de material. Extinção da garantia: A garantia será automaticamente extinta se: 1. Revisões e manutenções periódicas não forem realizadas; 2. O equipamento não for usado adequadamente 3. O equipamento for utilizado para outros fins ou instalado de modo não apresentado no manual de instruções. 4. O equipamento for reparado por oficinas não autorizadas pela NTS do Brasil. 5. As peças originais forem substituídas/modificadas por outras não fornecidas pela NTS. 6. A estrutura técnica ou mecânica for modificada sem previa autorização da NTS do Brasil. 7. O prazo de validade estiver expirado. 8. O equipamento for usado para fins industriais, comerciais, de aluguel ou de uso intensivo.*Obs. Em decorrência da variedade de produtos da NTS, alguns dos itens acima pode não ser aplicáveis para o equipamento adquirido.</p>
+                <h3>PLANO DE MANUTENÇÃO DA TALHA</h3>
+                <p><strong>Características de Ambiente:</strong> • Altitude: até 1000m • Temperatura ambiente: -20°C à 40°C • Atmosfera Ambiente Normal ou seja sem poeiras ou fibras em suspensão e ambientes não agressivos (Instalações portuárias, Industrias químicas, Industrias de tratamento Térmico). • Ambientes que ventilação do motor não seja prejudicado. • Condições de operação 2M (Regime Intermitente = 240partidas por hora e FD 40%, Regime contínuo 30minutos conforme norma NBR 10981 ITEM B-2 Tabela 3). * Para condições fora das especificadas acima deve ser analisado cada caso em particular. Conjuntos Pontos Procedimento Período Visual – Verificar se a escorregamento da carga Diariamente Ajustagem do entre ferro (ver manual) 270hs, 4 meses ou quando constatar escorregamento da carga Condições das molas de pressão do freio 270hs ou 4 meses Desgaste da pastilha do freio 270hs ou 4 meses Inspeção do freio Disco de freio 270hs ou 4 meses Limpeza externa do motor Inspeção Visual 3 meses 6000hs Rolamentos Análise de vibração ou aumento excessivo de ruído Qdo constatado Vibração Ventilador Inspeção Visual 3 meses Terminais de ligação Conferir aperto das conexões e oxidação 3 meses Moto Freio Amperagem, Isolação Fazer medições 3 meses Conjuntos Pontos Procedimento Período Testar a fricção 3 meses Fricção de Segurança Regulagem da Fricção de Segurança – Ver Manual Quando a talha não conseguir elevar a carga Mola e Arruela da fricção Ver manual Quando não conseguir mais regulagem da fricção Lubrificação Troca do lubrificante – ver manual 400hs ou 1 ano 6000hs Rolamentos Análise de vibração ou aumento excessivo de ruído Qdo constatado Vibração Redutor Pinhões e Engrenagens Verificar desgaste 12 meses Carretel e Roldanas Verificar desgaste Quando for constatada deformação da corrente de carga Condições da Trava do gancho Sinais de Abertura Fissuras ou desgaste – Ver ManualGancho Superior e Inferior Inspeção Visual da Fixação dos ganchos Diário Verificar se estão torcidas – quando a talha possuir moitão Diário Lubrificação Quando a mesma estiver sem lubrificante Inspeção Visual de desgaste e presença de corrosão Diário Fazer medição da corrente – Ver manual Quando Constatado desgaste na inspeção Visual ou houver ruídos anormais na corrente Corrente de Carga Verificar Fixação das extremidades da corrente Diário 6000hs Unidade de Elevação Rolamentos Análise de vibração ou aumento excessivo de ruído Qdo constatado Vibração Contatores Verificar contatos, bobina 1000 hs ou 6 meses Botoeira Inspeção Visual e Verificar conexões 1000 hs ou 6 meses Componentes Elétricos Cabos de Alimentação e comando Verificar se estão ressecados ou danificados 6 meses Manutenção em Talhas Elétricas Berg-Steel Inspeção Obrigatória Conjunto Verificar Motor Asten – Desgaste da lona do freio. Motor Weg – Pastilha ou disco do freio. – Desgaste da armadura do freio. Fricção Arruelas e graxa de lubrificação. (Graxa – BX61-2BR10). Corrente Desgastes e alongamentos excessivos dos elos e torção da corrente. Gancho Travas e abertura do gancho. (ver manual pág.11). Conjunto Todos os pinos e parafusos de sustentação de carga do conjunto.</p>
+                <h3>LISTA DE VERIFICAÇÃO DE ACESSÓRIOS DE CARGA</h3>
+                <p>Os olhais se encontram em perfeitas condições de uso?</p>
+                <h4>São identificados quanto a capacidade de carga?</h4>
+                <h4>Estão devidamente identificados e tagueados?</h4>
+                <h4>Cabos de aço e estropos</h4>
+                <h4>Os cabos se apresentam intactos, sem fios arrebentados?</h4>
+                <h4>São identificados quanto à capacidade de carga?</h4>
+                <h4>Encontram desprovidos de corrosão?</h4>
+                <h4>Encontram sem sinais de desgaste e rompimento?</h4>
+                <h4>Estão devidamente identificados e tagueados?</h4>
+                <h4>Os ganchos possuem trava de segurança?</h4>
+                <h4>Cintas</h4>
+                <p>As cintas se encontram em perfeitas condições de uso?</p>
+                <h4>São identificadas quanto a capacidade de carga?</h4>
+                <h4>Estão devidamente identificadas e tagueadas?</h4>
+                <h4>Os ganchos possuem trava de segurança?</h4>
+                <h4>Manilhas</h4>
+                <p>As manilhas se encontram em perfeitas condições de uso?</p>
+                <h4>São identificadas quanto a capacidade de carga?</h4>
+                <h4>Estão devidamente identificadas e tagueadas?</h4>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/nr11-12-talha-eletrica.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
 
- 
-
-CEST segtrabalho
-
- 
-
-Resumo do Curso/ Objetivo
-
-Este curso tem como objetivo a instrução técnica para o efetivo atendimento das normas de transporte, movimentação, armazenagem e manuseio de materiais no que compete a operação de Talha Elétrica.
-
-O conteúdo deste curso visa atender a NR 11 – Transporte, Movimentação, Armazenagem e Manuseio de Materiais. Link para acesso à norma.
-
-Conteúdo Programático
-
-Definição
-Especificações Técnicas;
-Normas de Segurança na Operação das Maquinas;
-Manutenção Operacional Preventiva e Corretiva;
-Equipamentos de Proteção (EPC e EPI);
-Tipos de Controles para Talha Elétrica;
-Identificação dos comandos e dispositivos de controle;
-Acessórios, Tipos e Classificação;
-Sinalização de Comunicação na Operação da Talha Elétrica.
-Checklist:
-
-Inspeção diária na Talha Elétrica;
-Identificação dos controles e componentes;
-Neutralização do Pêndulo da Carga;
-Técnicas de Deslocamento da Carga Içada;
-Aplicação dos Sinais de Comunicação.11.  
- Avaliações.
-                `,
-                2: ` <b>Módulo 2</b><br>
-                NR 11 e NR 12 - Talha Elétrica
-Módulo 2
-CEST segtrabalho
-
-        O uso de qualquer talha apresenta algum risco de danos pessoais ou a propriedade. Este risco aumenta enormemente se as instruções e advertências não forem seguidas. Antes de utilizar a talha, cada operador deverá familiarizar-se completamente com todas as advertências, instruções e recomendações contidas neste manual. Para sua segurança. Atenção: ler com atenção todo manual antes de usar o equipamento pela primeira vez e guardá-lo em lugar seguro. para futura utilização. A não observação das indicações de segurança mencionadas a seguir pode por em risco sua vida. .,, Ao adquirir o equipamento solicite ao vendedor uma demonstração de como operar o equipamento corretamente. .,, Pessoas sem a devida experiência devem ser orientadas por supervisor responsável. .,, Manter crianças, animais e curiosos afastados do equipamento . .,, O operador da máquina é responsável direto por acidentes e riscos que possam ocorrer a outras pessoas. * Não recomendado para adaptações ou içamento de cargas vivas! .,, Utilizar somente peças originais com acoplagem perfeita fornecidos pela NAGANO, ou liberados expressamente para montagem.
-
-       O equipamento deve ser utilizado com todas as peças, sem montagens indevidas ou gambiarras. ./ Verifique a voltagem do seu equipamento antes de ligar o guincho. ./ Não utilize extensões elétricas descascadas, quebradas ou emendas, use extensões apropriadas com as devidas proteções. ./ Não deixe as extensões elétricas sobre poças de água ou locais úmidos. ./ Fazer análise diária do cabo de aço do guincho se estiver com falhas ou quebradas, substituir imediatamente. ./ Utilizar uma boa cobertura par proteger os guinchos intempéries. ./ Em dias de chuva não utilizar o guincho ao ar livre sem cobertura apropriada. ./ Não enrolar em lona, plástico ou em qualquer tipo de material que evite o motor de ventilar, risco de causar sobre carga e incêndio. ./ Os controles devem estar sempre em bom estado de funcionamento . ./ Evite ficar debaixo do equipamento quando estiver carregando ou ate mesmo sem carga. ./ Use EPI (Equipamento de Proteção Individual) como bota, luva, capacete, óculos, etc. ./ Antes de utilizar o equipamento tenha certeza que o mesmo esteja bem firme na sua base (coluna) de forma que o guincho suporte o peso a ser elevado. ./ Observe a capacidade máxima de carga do seu equipamento, não utilize o guincho com cargas superiores á permitida. ./ Não enrole o chicote elétrico no controle ./ Mantenha o local de utilização do guincho organizada e livre de obstáculos para minimizar a possibilidade de acidentes. ./ Após utilizar o equipamento desligue o plug da tomada elétrica. ./ Mantenha as peças moveis sempre lubrificadas. ./ Não permaneça nem trabalhe sob carga suspensa. ./ Mantenha o guincho sempre limpo. Qualquer barulho que ocorra com o guincho de coluna que não seja característico de se funcionamento normal, desligar imediatamente e encaminhar para assistência técnica autorizada mais próxima. Aplicação ” Para uso intermitente, ou seja, trabalhos ocasionais. Produto não indicado para movimentação/ içagem de plataformas, carga viva e/ou pessoas como elevadores. Nota: Para a utilização de plataformas e adaptações, consultar um engenheiro especializado e certificado para tal projeto. Antes de ligar Verificar se a voltagem do seu equipamento (110v ou 220v) é a mesma utilizada na sua cidade, proteja a instalação com disjuntor de sobrecarga a 10A. Antes de ligar o guincho na rede elétrica certifique-se que o interruptor esteja desligado.
-
-      Guardar ou transportar o equipamento Guarde o equipamento limpo com o cabo de aço enrolado e o gancho conectado ao aparelho, não deixe o guincho ficar sobre a extensão elétrica, mantenha afastado em locais com muita umidade. Manutenção e Consertos Realizar a revisão periódica na maquina. Efetuar somente as atividades de manutenção e conserto descrito neste manual. ../ Manter as peças de acionamento sempre lubrificadas ../ Não utilizar água para efetuar a limpeza. ../ Fazer revisões diárias no cabo de aço ../ Para consertos, manutenções e limpeza sempre desligar o equipamento da tomada. Perigo de acidente por acionamento involuntário do motor e choque elétrico. Demais consertos devem ser realizados por uma Assistência Técnica Autorizada Nagano. Proteger contra uso de pessoas não autorizadas (por ex. crianças). Utilização e montagem: ‘v Clp,a(ICIOtdt <11″Ql (kg) -:.t-M PQN lt’l·,ci,of• A utilização da polia inversora que acompanha o guincho tem como finalidade duplicar a capacidade de carga mínima que o mesmo suporta, veja na tabela abaixo a capacidade com e sem a polia inversora do sue equipamento, verifique a indicação do modelo (TE12 / TE36 / TE51) não ultrapasse sem hipótese nenhuma a capacidade de carga descriminada na tabela.
-
-II AVISO! 1 ESCOLHA A TALHA CORRETA PARA O TRABALHO… Escolha uma talha de acordo com a capacidade necessária para a tarefa. Conheça as capacidades de suas talhas e o peso da carga a ser içada. A aplicação, o tamanho e o tipo de carga, as fixações usadas e o período de uso, também devem ser con- siderados ao selecionar a talha correta para a tarefa. Lembre-se de que a talha foi projetada para aliviar a elevação de peso e que a falta de cuidado põe em risco a vida do operador mas, em muitos casos, uma carga valiosa.
-                `,
-                3: ` <b>Módulo 3</b><br>
-                NR 11 e NR 12 - Talha Elétrica
-Módulo 4
-NÃO ELEVE A CARGA ACIMA DA CAPACIDADE AVISO! 2 INSPEÇÃO Todas as talhas devem ser visualmente inspecionadas antes do uso, além das manutenções regulares e periódicas. Inspecione as talhas para verificar se os avisos de operação estão legíveis. As deficiências devem ser anotadas e trazidas ao conhe- cimento dos supervisores. Certifique-se de que as talhas sejam marcadas e retiradas de operação até serem consertadas. Sob nenhuma circunstância você deve operar uma talha com defeito. Verifique o cabo, para ver se há elos torcidos, trincados, danificados ou material estranho. Não opere talhas com cabos torcidos, trincados ou danificados. O cabos de carga devem ser adequadamente lubrificados. Ganchos desgastados ou rachados, ou cujas aberturas estejam aumentadas, além da abertura normal, não devem ser usados. Se a trava de segurança não encaixar na abertura do gancho, a talha deve ser retirada de operação. Verifique se há inversão de fase – o deslocamento do gancho deve corresponder a direção do controle. Examine com atenção as chaves de fim de curso. Tome cuidado para não danificar a talha.
-
-NÃO OPERE TALHAS DANIFICADAS OU COM PANE, COM CABO DE AÇO TORCIDO, ENROLADO OU DANIFICADO AVISO AVISO ! ! 3 4 4 USE A TALHA ADEQUADAMENTE IÇAMENTO ADEQUADO MANUTENÇÃO ADEQUADA NÃO ELEVE EM ÂNGULOS. NÃO USE O CABO DE CARGA COMO LINGA NÃO ELEVE PESSOAS. NÃO ELEVE CARGAS POR CIMA DE PESSOAS. Certifique-se de que a talha esteja solidamente presa na base ou berço do gancho de suspensão. Certifique-se de que a talha e a carga estejam em linha reta. Não eleve em ângulo. Certifique-se de que a carga esteja fixada com segurança. Não prenda a carga na ponta do gan- cho. Não coloque a carga na trava de segurança. A trava serve para evi- tar que a carga se solte quando o cabo de aço não está esticado. Não opere caso a ca- beceira da talha esteja em contato com outro objeto. Eleve a carga suavemente. Não use o cabo de carga como linga. Tal utilização danifica o caboe torna o ajuste do limitador de curso ineficaz. Não eleve pessoas com uma talha. Certifique-se que todos estejam afastados da carga quando você for elevá-la. Não remova ou apague os avisos operacionais e de segu- rança fixados na talha.
-
-A VIOLAÇÃO DE QUALQUER DAS ADVERTÊNCIAS LISTADAS PODE RESULTAR EM SÉRIOS DANOS AO OPERADOR OU PESSOAS PRÓXIMAS E À PRÓPRIA CARGA. LIMPEZA: As talhas devem ser mantidas limpas, livres de pó, sujei- ra, umidade, etc, que possam, de alguma forma, afetar a operação e a segurança do equipamento. LUBRIFICAÇÃO: O cabo deve ser lubri icado adequadamente. APÓS CONSERTOS: Teste-a antes de operá- ” LEMBRE-SE A SEGURANÇA DEPENDE DE VOCÊ ” -la. Faça isso com cui- dado e atenção antes de recolocá-la ao serviço normal. * IMAGENS MERAMENTE ILUSTRATIVAS TERMO DE GARANTIA A NTS do Brasil concede garantia contra qualquer defeito de fabricação aplicável nas seguintes condições: 1. O início da vigência da garantia ocorre na data de emissão da nota fiscal de venda do produto em questão. 2. O prazo de vigência da garantia é de 3 meses 3. A garantia não se aplica caso o produto seja utilizado em escala industrial e se restringe exclusivamente à substituição e conserto gratuito das peças defeituosas do produto. Garanta sua garantia! Preencha corretamente o Certificado de Garantia do produto, pois sem este a garantia não será concedida. Regras gerais de garantia Qualquer anormalidade deverá ser reportada imediatamente à assistência técnica autorizada, pois a negligencia de uma imperfeição, por falta de aviso e revisão, certamente acarretará em outros danos, os quais não poderemos assistir e, também, nos obrigará a extinguir a garantia. É de responsabilidade do agente da assistência técnica a substituição de peças e a execução de reparos em sua oficina. O agente também será responsável por definir se os reparos e substituições necessários estão cobertos ou não pela garantia. Itens não cobertos pela garantia: 1. Óleo lubrificante, graxa, gás, etc.; 2. Deslocamento de pessoal ou despesas de deslocamento do produto até o posto de assistência técnica; 3. Danos causados por fenômenos da natureza; 4. Danos pessoais ou materiais do comprador ou terceiros; 5. Peças que requerem manutenção corriqueira; 6. Peças de desgaste natural; 7. Defeitos de pintura ocasionados pelas intempéries, alteração de cor em cromados, aplicação de produtos químicos (combustíveis ou produtos não recomendados pela NTS do Brasil), efeitos de maresia ou corrosão; 8. Defeitos oriundos de acidentes, casos fortuitos ou de desuso prolongado; 9. Substituição do equipamento, ou conjuntos; 10. Arranhões, trincas, fissuras ou qualquer outro tipo de dano causado em razão da movimentação, transporte ou estocagem; 11. Defeitos e danos mecânicos do equipamento oriundo da instalação de componentes ou acessórios não recomendados pela NTS do Brasil.
-                `,
-                4: ` <b>Módulo 4</b><br>
-                NR 11 e NR 12 - Talha Elétrica
-Módulo 4
-ATENÇÃO Entende-se por manutenções rotineiras, as substituições de peças e componentes em razão do desgaste natural. Estão cobertas pela garantia, no entanto, as peças que comprovadamente apresentarem defeito de fabricação ou fadiga anormal de material. Extinção da garantia: A garantia será automaticamente extinta se: 1. Revisões e manutenções periódicas não forem realizadas; 2. O equipamento não for usado adequadamente 3. O equipamento for utilizado para outros fins ou instalado de modo não apresentado no manual de instruções. 4. O equipamento for reparado por oficinas não autorizadas pela NTS do Brasil. 5. As peças originais forem substituídas/modificadas por outras não fornecidas pela NTS. 6. A estrutura técnica ou mecânica for modificada sem previa autorização da NTS do Brasil. 7. O prazo de validade estiver expirado. 8. O equipamento for usado para fins industriais, comerciais, de aluguel ou de uso intensivo.*Obs. Em decorrência da variedade de produtos da NTS, alguns dos itens acima pode não ser aplicáveis para o equipamento adquirido.
-
- CEST segtrabalho
-
-PLANO DE MANUTENÇÃO DA TALHA      
-
-Características de Ambiente: • Altitude: até 1000m • Temperatura ambiente: -20°C à 40°C • Atmosfera Ambiente Normal ou seja sem poeiras ou fibras em suspensão e ambientes não agressivos (Instalações portuárias, Industrias químicas, Industrias de tratamento Térmico). • Ambientes que ventilação do motor não seja prejudicado. • Condições de operação 2M (Regime Intermitente = 240partidas por hora e FD 40%, Regime contínuo 30minutos conforme norma NBR 10981 ITEM B-2 Tabela 3). * Para condições fora das especificadas acima deve ser analisado cada caso em particular. Conjuntos Pontos Procedimento Período Visual – Verificar se a escorregamento da carga Diariamente Ajustagem do entre ferro (ver manual) 270hs, 4 meses ou quando constatar escorregamento da carga Condições das molas de pressão do freio 270hs ou 4 meses Desgaste da pastilha do freio 270hs ou 4 meses Inspeção do freio Disco de freio 270hs ou 4 meses Limpeza externa do motor Inspeção Visual 3 meses 6000hs Rolamentos Análise de vibração ou aumento excessivo de ruído Qdo constatado Vibração Ventilador Inspeção Visual 3 meses Terminais de ligação Conferir aperto das conexões e oxidação 3 meses Moto Freio Amperagem, Isolação Fazer medições 3 meses Conjuntos Pontos Procedimento Período Testar a fricção 3 meses Fricção de Segurança Regulagem da Fricção de Segurança – Ver Manual Quando a talha não conseguir elevar a carga Mola e Arruela da fricção Ver manual Quando não conseguir mais regulagem da fricção Lubrificação Troca do lubrificante – ver manual 400hs ou 1 ano 6000hs Rolamentos Análise de vibração ou aumento excessivo de ruído Qdo constatado Vibração Redutor Pinhões e Engrenagens Verificar desgaste 12 meses Carretel e Roldanas Verificar desgaste Quando for constatada deformação da corrente de carga Condições da Trava do gancho Sinais de Abertura Fissuras ou desgaste – Ver ManualGancho Superior e Inferior Inspeção Visual da Fixação dos ganchos Diário Verificar se estão torcidas – quando a talha possuir moitão Diário Lubrificação Quando a mesma estiver sem lubrificante Inspeção Visual de desgaste e presença de corrosão Diário Fazer medição da corrente – Ver manual Quando Constatado desgaste na inspeção Visual ou houver ruídos anormais na corrente Corrente de Carga Verificar Fixação das extremidades da corrente Diário 6000hs Unidade de Elevação Rolamentos Análise de vibração ou aumento excessivo de ruído Qdo constatado Vibração Contatores Verificar contatos, bobina 1000 hs ou 6 meses Botoeira Inspeção Visual e Verificar conexões 1000 hs ou 6 meses Componentes Elétricos Cabos de Alimentação e comando Verificar se estão ressecados ou danificados 6 meses Manutenção em Talhas Elétricas Berg-Steel Inspeção Obrigatória Conjunto Verificar Motor Asten – Desgaste da lona do freio. Motor Weg – Pastilha ou disco do freio. – Desgaste da armadura do freio. Fricção Arruelas e graxa de lubrificação. (Graxa – BX61-2BR10). Corrente Desgastes e alongamentos excessivos dos elos e torção da corrente. Gancho Travas e abertura do gancho. (ver manual pág.11). Conjunto Todos os pinos e parafusos de sustentação de carga do conjunto.
-
-LISTA DE VERIFICAÇÃO DE ACESSÓRIOS DE CARGA
-
-Os olhais se encontram em perfeitas condições de uso?
-São identificados quanto a capacidade de carga?
-Estão devidamente identificados e tagueados?
-Cabos de aço e estropos
-Os cabos se apresentam intactos, sem fios arrebentados?
-São identificados quanto à capacidade de carga?
-Encontram desprovidos de corrosão?
-Encontram sem sinais de desgaste e rompimento?
-Estão devidamente identificados e tagueados?
-Os ganchos possuem trava de segurança?
-Cintas
-As cintas se encontram em perfeitas condições de uso?
-São identificadas quanto a capacidade de carga?
-Estão devidamente identificadas e tagueadas?
- 
-Os ganchos possuem trava de segurança?
-Manilhas
-As manilhas se encontram em perfeitas condições de uso?
-São identificadas quanto a capacidade de carga?
-Estão devidamente identificadas e tagueadas?
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/nr11-12-talha-eletrica.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

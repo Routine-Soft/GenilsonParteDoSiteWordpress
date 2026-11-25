@@ -1,137 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Presença</title>
-    <link rel="stylesheet" href="/src/assets/css/presenca.css">
+    <title>Lista de Presença - CESTSEG Trabalho</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/pdf.js" defer></script>
+    <script src="/src/assets/js/presenca.js" defer></script>
 </head>
 <body>
-    <div id="pag1">
-        <div id="img"><img src="https://cestsegtrabalho.com.br/wp-content/uploads/2022/09/logo-e1663851774609.png" width="28%"></div>
-        <div id="div-presenca">
-            <h1>Lista de Presença</h1>
-            <p id="paragrafo">Preencha para confirmar a sua presença</p>
-            <form action="">
-                <input type="text" placeholder="Nome Completo" id="nome" required><br>
-                <input type="text" placeholder="CPF" id="cpf" required><br>
-                <input type="text" placeholder="Empresa (Opicional)" id="empresa"><br>
-                <input type="text" placeholder="Treinamento" id="treinamento"><br>
-                <input type="text" placeholder="Carga Horária" id="cargahoraria"><br>
-                <b>Data</b>
-                <input type="date" id="date"><br>
-                <input id="btn-form" type="submit" value="Confirmar e Imprimir Comprovante">
-            </form>
-        </div>
-    </div>
+    <!-- Lista de presença. Visual em /src/assets/css/site.css; funcionamento em /src/assets/js/presenca.js. -->
+    <main class="prova acesso presenca">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Lista de presença</p>
+            <h1 class="prova-titulo">Confirme a sua presença</h1>
+            <p class="prova-regra">Preencha os dados e baixe o comprovante de presença.</p>
+        </header>
 
-    <div id="pag2" style="display: none;" >
-        <div id="img"><img src="https://cestsegtrabalho.com.br/wp-content/uploads/2022/09/logo-e1663851774609.png" width="28%"></div>
-        <h1 >Lista de Presença</h1>
-        <span id="msg"></span>
-    </div>
+        <form id="presenca-form" class="acesso-form" novalidate>
+            <div class="campo">
+                <label for="presenca-nome">Nome completo</label>
+                <input type="text" id="presenca-nome" autocomplete="name" placeholder="Seu nome completo">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="presenca-cpf">CPF</label>
+                <input type="text" id="presenca-cpf" inputmode="numeric" placeholder="000.000.000-00">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="presenca-empresa">Empresa onde trabalha <span class="campo-opcional">(opcional)</span></label>
+                <input type="text" id="presenca-empresa" autocomplete="organization" placeholder="Nome da empresa ou particular">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="presenca-treinamento">Treinamento</label>
+                <input type="text" id="presenca-treinamento" placeholder="Ex.: NR 35 - Trabalho em Altura">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="presenca-carga">Carga horária</label>
+                <input type="text" id="presenca-carga" placeholder="Ex.: 8 horas">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="presenca-data">Data</label>
+                <input type="date" id="presenca-data">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <button type="submit" class="botao botao-principal botao-grande">Confirmar presença</button>
+        </form>
 
-    <script>
-
-
-        //Evento + função  
-        var btn = document.querySelector('#btn-form')
-        btn.addEventListener('click', (event) => {
-            
-            //recebe os dados dos inputs
-            var nome = document.getElementById('nome').value
-            var cpf = document.getElementById('cpf').value
-            var empresa = document.getElementById('empresa').value
-            var data = document.getElementById('date').value
-            var treinamento = document.getElementById('treinamento').value
-            var cargahoraria = document.getElementById('cargahoraria').value
-
-            var mensagem = `
-            <b>Lista de presença do aluno(a):</b> <br>
-            Nome do aluno: ${nome} <br>
-            Carga Horária: ${cargahoraria} <br>
-            Data: ${data} <br>
-            CPF do aluno: ${cpf} <br>
-            Treinamento: ${treinamento} <br>
-            Empresa: ${empresa} <br>
-            <br>
-            <br>
-            Ass.: _____________________________________________
-            <br><br><br>
-            <button onclick="window.print()">imprimir</button>
-            `
-            //faz pag1 desaparecer
-            document.getElementById('msg').innerHTML = mensagem
-            var display = document.getElementById('pag1').style.display;
-            if (display == "none") {
-                document.getElementById('pag1').style.display = 'block';
-            } else {
-                document.getElementById('pag1').style.display = 'none';
-            }
-
-            //faz pag2 aparecer
-
-            var display = document.getElementById('pag2').style.display;
-            if (display == "none") {
-                document.getElementById('pag2').style.display = 'block';
-            } else {
-                document.getElementById('pag2').style.display = 'block';
-            }
-
-            setTimeout(() => {
-            window.print()
-            }, 1000)
-            event.preventDefault()
-        })
-        
-        function presenca(){
-            //recebe os dados dos inputs
-            var nome = document.getElementById('nome').value
-            var cpf = document.getElementById('cpf').value
-            var empresa = document.getElementById('empresa').value
-
-            var mensagem = `
-            Comprovante de presença do aluno(a): ${nome}, <br>
-            sob o CPF ${cpf}.<br>
-            ${empresa}
-            <br>
-            <br>
-            Ass.: _____________________________________________
-            <br><br><br>
-            <button onclick="window.print()">imprimir</button>
-
-            `
-            //faz pag1 desaparecer
-            document.getElementById('msg').innerHTML = mensagem
-            var display = document.getElementById('pag1').style.display;
-            if (display == "none") {
-                document.getElementById('pag1').style.display = 'block';
-            } else {
-                document.getElementById('pag1').style.display = 'none';
-            }
-
-            //faz pag2 aparecer
-
-            var display = document.getElementById('pag2').style.display;
-            if (display == "none") {
-                document.getElementById('pag2').style.display = 'block';
-            } else {
-                document.getElementById('pag2').style.display = 'block';
-            }
-
-            setTimeout(() => {
-            window.print()
-            }, 1000)   
-        }
-    </script>
-
-    <style>
-        #pag2{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-    </style>
-    
+        <section class="resultado resultado-aprovado" id="presenca-resultado" hidden>
+            <div class="resultado-cartao">
+                <div class="resultado-icone" aria-hidden="true">✓</div>
+                <h2>Presença confirmada!</h2>
+                <p>Baixe o comprovante e envie para a sua empresa.</p>
+                <div class="resultado-botoes">
+                    <button type="button" class="botao botao-principal botao-grande" data-acao="baixar">Baixar comprovante (PDF)</button>
+                    <button type="button" class="botao botao-grande" data-acao="enviar" hidden>Enviar comprovante (WhatsApp, e-mail...)</button>
+                    <p class="resultado-status" role="status" hidden></p>
+                    <button type="button" class="botao botao-texto" data-acao="corrigir">Corrigir os dados</button>
+                </div>
+            </div>
+            <p class="comprovante-rotulo">Prévia do comprovante</p>
+            <div class="comprovante-moldura" id="presenca-comprovante"></div>
+        </section>
+    </main>
 </body>
 </html>

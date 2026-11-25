@@ -1,55 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CESTSEG Trabalho</title>
-    <!-- Importando CSS racs.css -->
-    <link rel="stylesheet" href="../css/racs.css">
+    <title>RACs - CESTSEG Trabalho</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
 </head>
 <body>
-    <h1>Página de Racs.</h1>
-    <div id="div_header">
-        <div id="img"><img id="logo" src="https://cestsegtrabalho.com.br/wp-content/uploads/2022/09/logo-e1663851774609.png"></div>
-    </div>
-    <div class="blocos">
-        <div class="bloco">
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac1.html"><img src="../img/1.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac2.html"><img src="../img/2.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac3.html"><img src="../img/3.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac4.html"><img src="../img/4.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac5.html"><img src="../img/5.png" alt="" id="img_losango_racs"></a>
-            </div>
-        </div>
-        <div class="bloco_com_4">
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac6.html"><img src="../img/6.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac7.html"><img src="../img/7.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac8.html"><img src="../img/8.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/rac10.html"><img src="../img/10.png" alt="" id="img_losango_racs"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/tbssma.html"><img src="../img/TBSSMA.jpg" alt="" id="img_losango_racs1"></a>
-            </div>
-            <div class="div_class_rac">
-                <a href="../page/page-racs/coleta-seletiva.html"><img src="../img/coleta-seletiva.png" alt="" id="img_losango_racsExtra"></a>
-            </div>
-        </div>
-    </div>
+    <!-- Lista das RACs. Visual em /src/assets/css/site.css. -->
+    <main class="prova lista">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Cursos RAC</p>
+            <h1 class="prova-titulo">Escolha a sua RAC</h1>
+            <p class="prova-regra">Baixe a apostila, estude e faça a prova online.</p>
+        </header>
+
+        <nav class="grade-cursos" aria-label="Escolha a sua RAC">
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac1.html"><img src="/src/assets/img/1.png" alt="" loading="lazy"><span>RAC 01</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac2.html"><img src="/src/assets/img/2.png" alt="" loading="lazy"><span>RAC 02</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac3.html"><img src="/src/assets/img/3.png" alt="" loading="lazy"><span>RAC 03</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac4.html"><img src="/src/assets/img/4.png" alt="" loading="lazy"><span>RAC 04</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac5.html"><img src="/src/assets/img/5.png" alt="" loading="lazy"><span>RAC 05</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac6.html"><img src="/src/assets/img/6.png" alt="" loading="lazy"><span>RAC 06</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac7.html"><img src="/src/assets/img/7.png" alt="" loading="lazy"><span>RAC 07</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac8.html"><img src="/src/assets/img/8.png" alt="" loading="lazy"><span>RAC 08</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/rac10.html"><img src="/src/assets/img/10.png" alt="" loading="lazy"><span>RAC 10</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/tbssma.html"><img src="/src/assets/img/TBSSMA.jpg" alt="" loading="lazy"><span>TBSSMA</span></a>
+            <a class="curso-cartao" href="/src/assets/page/page-racs/coleta-seletiva.html"><img src="/src/assets/img/coleta-seletiva.png" alt="" loading="lazy"><span>Coleta Seletiva</span></a>
+        </nav>
+
+        <a class="botao botao-texto" href="https://cestsegtrabalho.com.br/">Voltar ao site</a>
+    </main>
 </body>
 </html>

@@ -1,784 +1,286 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-
+    <title>Estudo - NR 5 - CIPA</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1qSR00Gikjhwn3YU7JmMQ9zFg3piKaZ8s/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
-
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
-
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
-
-
-
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
-
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-NR 5 - CIPA
-Módulo 1
-Última atualização 2022
-
- 
-
-QUANDO A NOVA NR-5 ENTRA EM VIGOR?
-
-A PORTARIA/MTP Nº 422, que regulamenta a nova NR 05, entra em vigor no dia 03 de Janeiro de 2022.
-
- 
-
-OBJETIVO DA NR 05
-
-A NR 05 estabelece todos os parâmetros para a Comissão Interna de Prevenção de Acidentes, a famosa CIPA. Esta comissão é feita dentro de algumas empresas, para atuar na prevenção de acidentes e doenças relacionadas ao trabalho dentro desta mesma empresa.
-
- 
-
-Conteúdo:
-
- 
-
-5.1 Objetivo
-
-5.2 Campo de aplicação
-
-5.3 Atribuições
-
-5.4 Constituição e estruturação
-
-5.5 Processo eleitoral
-
-5.6 Funcionamento
-
-5.7 Treinamento
-
-5.8 CIPA das organizações contratadas para prestação de serviços
-
-5.9 Disposições finais
-
-5.7 Treinamento
-
-“5.7.1 A organização deve promover treinamento para o representante nomeado previsto no item 5.4.13 desta NR e para os membros da CIPA, titulares e suplentes, antes da posse.” (5.32 / 5.32.2)
-
- 
-
-Resumo da atualização janeiro 2022.
-
- 
-
-O Item 5.4.13 a NR-5 diz o seguinte:
-
- 
-
-“Quando o estabelecimento não se enquadrar no disposto no Quadro I e não for atendido por SESMT, nos termos da Norma Regulamentadora nº 4 (NR-4), a organização nomeará um representante da organização entre seus empregados para auxiliar na execução das ações de prevenção em segurança e saúde no trabalho, podendo ser adotados mecanismos de participação dos empregados, por meio de negociação coletiva.”
-
- 
-
-Este texto que inserimos em azul é o que está disponível na norma publicada no Diário Oficial da União. Há uma diferença em relação ao texto publicado pelo Ministério do Trabalho e Previdência, que traz uma redação mais simples.
-
- 
-
-Nela, o trecho “representante nomeado previsto no item 5.4.13 desta NR” é substituído por “Representante nomeado da NR-5”.
-
- 
-
-“5.7.1.1 O treinamento de CIPA, em primeiro mandato, será realizado no prazo máximo de trinta dias, contados a partir da data da posse.” (5.31.3)
-
- 
-
-Veja bem: ‘CIPA em primeiro mandato’ não se refere ao mandato individual do membro da CIPA, mas aos estabelecimentos que estão instituindo sua primeira CIPA. Nestes casos, o treinamento pode ser 30 dias após a posse e não antes da posse como será para as próximas CIPAS.
-
- 
-
-“5.7.2 O treinamento deve contemplar, no mínimo, os seguintes itens:” (5.33)
-
- 
-
-“a) estudo do ambiente, das condições de trabalho, bem como, dos riscos originados do processo produtivo;” (a)
-
- 
-
-“b) noções sobre acidentes e doenças relacionadas ao trabalho, decorrentes das condições de trabalho e da exposição aos  riscos existentes no estabelecimento e suas medidas de prevenção;” (c)
-
- 
-
-É importante que os membros da CIPA conheçam as medidas de prevenção utilizados no estabelecimento. O trecho “e suas medidas de prevenção” é uma novidade da norma.
-
- 
-
-“c) metodologia de investigação e análise de acidentes e doenças relacionadas ao trabalho;” (b)
-
- 
-
-“d) princípios gerais de higiene do trabalho e de medidas de prevenção dos riscos;” (f)
-
- 
-
-Na norma anterior, o termo usado era “controle dos riscos “e não “prevenção dos riscos”. Isso reforça, como já falamos, o caráter preventivo da CIPA.
-
- 
-
-“e) noções sobre as legislações trabalhista e previdenciária relativas à segurança e saúde no trabalho;” (e)
-
- 
-
-“f) noções sobre a inclusão de pessoas com deficiência e reabilitados nos processos de trabalho; e”
-
- 
-
-Este item, na nossa opinião, representa o caráter social da CIPA e, de certa forma substitui, o antigo item d) do item 5.33 “Noções sobre a Síndrome da Imunodeficiência Adquirida – AIDS, e medidas de prevenção.” Este item está presente na norma desde 1978, em uma época em que falar de AIDS era ainda um tabu.
-
- 
-
-Hoje, o conhecimento sobre a AIDS e outras DSTs já está disseminado em nossa sociedade, assim como seus meios de prevenção e a eficiência no tratamento.
-
- 
-
-Por outro lado, ainda temos muito o que evoluir nas questões de inclusão de pessoas com deficiência e reabilitados nos processos de trabalho. O novo tema deixa a norma mais atual.
-
- 
-
-“g) organização da CIPA e outros assuntos necessários ao exercício das atribuições da Comissão.” (g)
-
- 
-
-Agora, vamos a diversas novidades trazidas pela nova NR-5:
-
- 
-
-“5.7.3 O treinamento realizado há menos de dois anos, contados da conclusão do curso, pode ser aproveitado na mesma organização, observado o estabelecido na NR-1.”
-
- 
-
-Veja o que diz a NR-1:
-
- 
-
-“1.7.6 É permitido o aproveitamento de conteúdos de treinamentos ministrados na mesma organização desde que:
-
- 
-
-a) o conteúdo e a carga horária requeridos no novo treinamento estejam compreendidos no treinamento anterior;”
- 
-
-NR 1
-
-Caso o treinamento ministrado no momento de se validar o curso anterior tenha conteúdo diferente, o treinamento deve ser ministrado novamente. Isso garantirá que todos os cipeiros tenham acesso ao mesmo conteúdo.
-
- 
-
-“b) o conteúdo do treinamento anterior tenha sido ministrado no prazo inferior ao estabelecido em NR ou há menos de dois anos, quando não estabelecida esta periodicidade;
-
- 
-
-c) seja validado pelo responsável técnico do treinamento.”
- 
-
-NR 1
-
-Ou seja, quando o membro da CIPA precisar de um novo treinamento (devido sua recondução à CIPA), o responsável técnico pelo curso ministrado a menos de 2 anos pode confirmar a validade do treinamento. Assim, é possível dispensar a necessidade de um novo treinamento, respeitando os itens anteriores.
-
-
-
-
-“5.7.4 O treinamento deve ter carga horária mínima de:” (5.34)
-
- 
-
-“a) oito horas para estabelecimentos de grau de risco 1;
-
- 
-
-b) doze horas para estabelecimentos de grau de risco 2;
- 
-
-c) dezesseis horas para estabelecimentos de grau de risco 3; e
- 
-
-d) vinte horas para estabelecimentos de grau de risco 4.”
- 
-
-Desta forma, a carga horária do curso fica condizente com o risco do estabelecimento.
-                `,
-                2: ` <b>Módulo 2</b><br>
-                NR 5 - CIPA
-Módulo 2
-“5.7.4.1 A carga horária do treinamento deve ser distribuída em, no máximo, oito horas diárias.” (5.34)
-
- 
-
-“5.7.4.2 Para a modalidade presencial deve ser observada a seguinte carga horária mínima do treinamento:
-
- 
-
-a) quatro horas para estabelecimentos de grau de risco 2; e
- 
-
-b) oito horas para estabelecimentos de grau de risco 3 e 4.”
- 
-
-Aqui, precisamos destacar a seguinte questão: a norma não cita a possibilidade do treinamento de forma remota, como havia sido ponderado no item 5.6 Funcionamento, nem mesmo para os estabelecimentos com menor grau de risco.
-
- 
-
-Se hoje já é possível realizar graduações e pós-graduações na área de segurança do trabalho, totalmente à distância, por que não abrir os treinamentos para a modalidade remota? Deixe seu comentário abaixo com sua opinião sobre o assunto.
-
- 
-
-O próximo item reafirma a necessidade do treinamento presencial para CIPAs de estabelecimentos com graus de risco 2,3 e 4. Afinal, dá essa permissão, de forma clara, aos estabelecimentos de grau de risco 1, veja só:
-
- 
-
-“5.7.4.3 A carga horária do treinamento dos estabelecimentos de grau de risco 1 e do representante nomeado da organização pode ser realizada integralmente na modalidade de ensino à distância ou semipresencial, nos termos da NR-1.
-
- 
-
-5.7.4.4 O treinamento realizado integralmente na modalidade de ensino à distância deve contemplar os riscos específicos do estabelecimento, nos termos do subitem 5.7.2.
-
- 
-
-5.7.4.5 O integrante do SESMT fica dispensado do treinamento da CIPA.”
-
- 
-
-No primeiro texto da CIPA, em 1978, o SESMT era citado como possível responsável por realizar o treinamento de CIPA. Já em 1983, o texto dizia que o curso deveria ser ministrado, preferencialmente, pelo SESMT da empresa.
-
- 
-
-Posteriormente, o ‘preferencialmente’ foi retirado e, por fim, a citação dos possíveis responsáveis em ministrar o curso também foi retirada da norma.
-
- 
-
-O fato do texto atual da NR 5 não citar o SESMT como possível responsável em ministrar o curso de CIPA, não significa que o SESMT não possa mais colaborar no treinamento.
-
- 
-
-Realmente, não faz sentido o mesmo profissional, que deve contribuir com o conteúdo do treinamento (e até ser um dos professores do treinamento) ter a obrigação de participar como aluno.
-
- 
-
-Somar os conhecimentos que o SESMT possui sobre o estabelecimento com os de um consultor externo, que traz uma visão nova e independente, é uma boa opção para o bom treinamento de CIPA.
-
-
-
-
-
-Treinamento da CIPA NR 05
-
-
-
-
-A Portaria/MTP Nº 422 estabelece:
-
- 
-
-” 5.1.1 Esta Norma Regulamentadora – NR estabelece os parâmetros e os requisitos da Comissão Interna de Prevenção de Acidentes – CIPA, tendo por objetivo a prevenção de acidentes e doenças relacionadas ao trabalho, de modo a tornar compatível, permanentemente, o trabalho com a preservação da vida e promoção da saúde do trabalhador. ”
-
- 
-
-OBJETIVO DA NR 05
-
-A NR 05 estabelece todos os parâmetros para a Comissão Interna de Prevenção de Acidentes, a famosa CIPA. Esta comissão é feita dentro de algumas empresas, para atuar na prevenção de acidentes e doenças relacionadas ao trabalho dentro desta mesma empresa.
-
-
-
-
-Observe que a CIPA, uma vez instalada, deve ser sempre presente e atuante na prevenção de acidentes.
-
- 
-
-ATRIBUIÇÕES DA CIPA
-
-A CIPA deve acaompanhar os processos de averiguação de perigos nos ambientes de trabalho que são propícios à acidentes, bem como acompanhar a avaliação de riscos da equipe encarregada. Além disso, a CIPA precisa certificar que as adoções de medidas de prevenção sejam implementadas pela organização.
-
- 
-
-Quando a consultoria de saúde e segurança do trabalho determina as ações necessárias para controle de riscos, de acordo com o gerenciamento de riscos ocupacionais, é necessário que a CIPA seja notificada sobre os processos para que possam garantir a implementação das medidas. A CIPA garante que as consultorias de SST sejam eficazes, já que o consultor nem sempre estará por perto.
-
- 
-
-De acordo com a nova NR 05, a CIPA tem a tribuição de:
-
- 
-
-” a) acompanhar o processo de identificação de perigos e avaliação de riscos, bem como a adoção de medidas de prevenção implementadas pela organização;
-
- 
-
-b) registrar a percepção dos riscos dos trabalhadores, em conformidade com o subitem 1.5.3.3 da NR-1, por meio do mapa de risco ou outra técnica ou ferramenta apropriada à sua escolha, sem ordem de preferência, com assessoria do Serviço Especializado em Segurança e em Medicina do Trabalho – SESMT, onde houver;
- 
-
-c) verificar os ambientes e as condições de trabalho, visando identificar situações que possam trazer riscos para a segurança e saúde dos trabalhadores;
- 
-
-d) elaborar e acompanhar plano de trabalho que possibilite a ação preventiva em segurança e saúde no trabalho;
- 
-
-e) participar no desenvolvimento e implementação de programas relacionados à segurança e saúde no trabalho;
- 
-
-f) acompanhar a análise dos acidentes e doenças relacionadas ao trabalho, nos termos da NR-1, e propor, quando for o caso, medidas para a solução dos problemas identificados;
- 
-
-g) requisitar à organização as informações sobre questões relacionadas à segurança e saúde dos trabalhadores, incluindo as Comunicações de Acidente de Trabalho – CAT emitidas pela organização, resguardados o sigilo médico e as informações pessoais;
- 
-
-h) propor ao SESMT, quando houver, ou à organização, a análise das condições ou situações de trabalho nas quais considere haver risco grave e iminente à segurança e saúde dos trabalhadores e, se for o caso, a interrupção das atividades até a adoção das medidas corretivas e de controle; e
- 
-
-i) promover, anualmente, em conjunto com o SESMT, onde houver, a Semana Interna de Prevenção de Acidentes do Trabalho – SIPAT, conforme programação definida pela CIPA.”
- 
-
-A CIPA deve sempre possuir um presidente ou líder, o qual fica responsável por convocar os membros para as reuniões e tomar as decisões de relatar situações para a consultoria de SST ou SESMT da organização. O líder da CIPA funciona como um porta-voz e um coordenador da comissão. Este presidente conta também com um vice-presidente, o qual fica encarregado de substituí-lo quando necessário, além de auxiliar o presidente a divulgar as decisões para todos os membros da CIPA.
-
- 
-
-AS RESPONSABILIDADES DA ORGANIZAÇÃO
-
-A organização deve prover todos os meios necessários para que a CIPA possa fazer o seu trabalho. Não é responsabilidade da CIPA adquirir equipamentos ou materiais, mas sim da organização.
-
- 
-
-Confira o item 5.3.2 da nova NR 05:
-
- 
-
-“5.3.2 Cabe à organização:
-
- 
-
-a) proporcionar aos membros da CIPA os meios necessários ao desempenho de suas atribuições, garantindo tempo suficiente para a realização das tarefas constantes no plano de trabalho;
-                `,
-                3: ` <b>Módulo 3</b><br>
-                NR 5 - CIPA
-Módulo 3
-b) permitir a colaboração dos trabalhadores nas ações da CIPA; e
- 
-
-c) fornecer à CIPA, quando requisitadas, as informações relacionadas às suas atribuições.”
- 
-
- Além disso, a organização deve permitir a colaboração dos trabalhadores para aprimoramento da CIPA e controle de riscos. Estes trabalhadores devem então indicar à CIPA, ao SESMT ou diretamente à organização as situações de riscos apresentando sugestões para melhoria das condições de trabalho e segurança que identificarem ao longo de suas jornadas de trabalho.
-
- 
-
-A ESTABILIDADE DA CIPA
-
-Membros da CIPA possuem um certo tratamento diferenciado em relação aos outros trabalhadores que não são membros da comissão. A organização fica impedida de realizar certas ações com membros da CIPA, como por exemplo alterar as suas atividades de forma que prejudiquem as atribuições ou transferir os membros para outro estabelecimento sem anuência.
-
- 
-
-É vedada também a dispensa arbitrária do empregado eleito para a direção da CIPA, que dura até um ano após o final do mandato. Ou seja, se um diretor da CIPA teve o seu mandato encerrado hoje, ele não pode sofrer dispensa arbitrária ou sem justa causa durante um ano. Vale ressaltar que o término do contrato de trabalho não caracteriza dispensa arbitrária/sem justa causa.
-
- 
-
-RELAÇÃO ENTRE SESMT E CIPA
-
-A NR05 dispõe o Anexo I, que estabelece requisitos específicos para a Comissão Interna de Prevenção de Acidentes – CIPA da indústria da construção. Quando a organização ou estabelecimento não se enquadrar neste anexo e também não for atendida pelo SESMT (de acordo com a NR 04), a organização deverá nomear um representante para auxiliar nas execuções das ações de prevenção de saúde e segurança do trabalho. Inclusive podem ser adotados mecanismos para que empregados participem coletivamente. Quando a organização não se enquadrar neste anexo, mas for atendida pelo SESMT, este deverá desempenhar as atribuições que seriam da CIPA. O MEI – microoempreendedor individual – está dispensado de nomear este representante.
-
- 
-
-COMO CRIAR A CIPA NA NOVA NR 05
-
-A CIPA é de suma importância dentro de uma organização, o que significa que os representantes devem ser bem escolhidos, pois há muita responsabilidade depositada nas atribuições. A nova NR 05 descreve todos os parâmetros para o processo eleitoral para compor a comissão, onde o empregador deve convocar as eleições para a escolha dos representantes, com direito a voto secreto e tudo mais.
-
- 
-
-A organização deve convocar as eleições para a CIPA no prazo mínimo de 60 dias para o término do mandato em curso, comunicando ao sindicato da categoria sobre o início do processo eleitoral com antecedência. O presidente e vice-presidente da CIPA devem constituir dentre os membros uma comissão eleitoral, que fica responsável por organizar e acompanhar o processo eleitoral. Caso não haja uma CIPA vigente, a própria organização deverá constituir a comissão eleitoral.
-
- 
-
-“5.5.3 O processo eleitoral deve observar as seguintes condições:
-
- 
-
-a) publicação e divulgação de edital de convocação da eleição e abertura de prazos para inscrição de candidatos, em locais de fácil acesso e visualização, podendo ser em meio físico ou eletrônico;
- 
-
-b) inscrição e eleição individual, sendo que o período mínimo para inscrição será de quinze dias corridos;
- 
-
-c) liberdade de inscrição para todos os empregados do estabelecimento, independentemente de setores ou locais de trabalho, com fornecimento de comprovante em meio físico ou eletrônico;
- 
-
-d) garantia de emprego até a eleição para todos os empregados inscritos;
- 
-
-e) publicação e divulgação da relação dos empregados inscritos, em locais de fácil acesso e visualização, podendo ser em meio físico ou eletrônico;
- 
-
-f) realização da eleição no prazo mínimo de trinta dias antes do término do mandato da CIPA, quando houver;
- 
-
-g) realização de eleição em dia normal de trabalho, respeitando os horários de turnos e em horário que possibilite a participação da maioria dos empregados do estabelecimento;
- 
-
-h) voto secreto;
- 
-
-i) apuração dos votos, em horário normal de trabalho, com acompanhamento de representante da organização e dos empregados, em número a ser definido pela comissão eleitoral, facultado o acompanhamento dos candidatos; e
- 
-
-j) organização da eleição por meio de processo que garanta tanto a segurança do sistema como a confidencialidade e a precisão do registro dos votos.”
- 
-
-PLANEJAMENTO/ CRONOGRAMA 
-
- 
-
-Criar um calendário com a programação;
-Um edital de convocação ;
-Enviar um Comunicado ao Sindicato (ver revisão);
-Nomear uma Comissão Eleitoral;
-Providenciar um Edital de Inscrição;
-Publicar os inscritos;
-Realizar eleição;
-Providenciar edital pós eleição;
-Indicar representantes do Empregador;
-Providenciar edital de composição da CIPA;
-Providenciar Treinamento;
-Realizar reunião de posse;
-Protocolar as ATAS (ver revisão);
-Abrir pasta para os Documentos.
- 
-
-Todos podem votar e se candidatar, o voto é 
-
-secreto, a eleição e a apuração serão feitos em 
-
-dias normais de trabalho para que se possa 
-
-obter mais de 50% de adesão, os 
-
-representantes deverão estar presentes.
-
-Se houver empate, assume o empregado mais 
-antigo da casa e os outros vão para uma lista de 
-
-espera para se caso alguém perder o cargo ou 
-
-houver desistência.
-
-Cabe ao Ministério do Trabalho e Emprego 
-investigar qualquer irregularidade na eleição da 
-
-CIPA.
-
- 
-
-FUNCIONAMENTO:
-
- 
-
-Com a equipe formada as reuniões são mensais com 
-datas previamente marcadas sempre durante o 
-
-expediente, tudo deverá ser registrado e assinado em 
-
-ATA pelo presidente e as cópias deverão ser entregue 
-
-aos outros integrantes, os documentos deverão ficar no 
-
-estabelecimento para se caso houver auditorias ou 
-
-fiscalização.
-
-Se algo de muito grave acontecer como situações de 
-risco grave e eminente, uma reunião extraordinária 
-
-poderá ser convocada, quem faltar a quatro reuniões 
-
-sem justificativa perde o cargo.
-
-É vetada a dispensa arbitrária ou sem justa causa do 
-empregado eleito desde a candidatura até um ano após 
-
-o final do seu mandato.
-
- 
-
-ATA DE ELEIÇÃO
-
-É onde fica documentado 
-tudo o que aconteceu na 
-
-eleição , incluindo nome dos 
-
-candidatos titulares e 
-
-suplentes, quantidade de 
-
-votos, e assinatura de todos 
-
-os envolvidos.
-
- 
-
-CABE AO PRESIDENTE DA 
-
-CIPA:
-
-Convocar os membros para as reuniões;
-                `,
-                4: ` <b>Módulo 4</b><br>
-                NR 5 - CIPA
-Módulo 4
-Coordenar essas reuniões;
-Manter o empregador informado sobre 
-os trabalhos da CIPA;
-
-Supervisionar atividades;
-Delegar atribuições ao vice e aos outros 
-cargos.
-
- 
-
-ATRIBUIÇÕES E FUNÇÕES DA CIPA:
-
- 
-
-Ficar de olho e mapear os riscos;
-Elaborar e aplicar ações preventivas;
-Definir a urgência de cada medida;
-Fazer avaliações dos problemas e das 
-soluções de cada reunião tudo com 
-
-assessoria direta do SESMT.
-
-
-
-
-Avalie o local onde você trabalha e assinale a 
-
-intensidade e os riscos aos quais você está 
-
-exposto.
-
- 
-
-1-Riscos físicos
-2- Riscos Químicos
-3-Riscos biológicos
-4-Riscos ergonômicos
-5- Risco de incêndio
-6- Risco de acidentes
- 
-
-O treinamento da CIPA deverá ser para todos 
-os membros da CIPA, titulares e suplentes 
-
-antes da posse, (Ver mudança comentário acima)
-
-O treinamento poderá ser ministrado pelo 
-
-SESMT da empresa, entidade patronal, 
-
-entidade de trabalhadores ou profissionais 
-
-que possuam conhecimento sobre os temas 
-
-abordados.
-
- 
-
-ITENS DO TREINAMENTO:
-
- 
-
-Medidas de controle;
-Processo produtivo e seus riscos;
-Metodologia de investigação e análise de acidentes 
-e doenças do trabalho;
-
-Noções de acidentes e doenças do trabalho 
-decorrente a exposição dos riscos existentes na 
-
-empresa;
-
-Noções sobre AIDS e medidas prevenção;
-Noções sobre legislação e previdenciário relativas a 
-saúde e segurança no trabalho;
-
-Princípios gerais de higiene do trabalho;
-Organização da CIPA e assuntos relacionados 
-Comissão.
-
- 
-
-Como implementar CIPA na sua empresa
-
-Confirme atualização a partir do item acima
-
-O Item 5.4.13. revisão janeiro de 2022.
-
- 
-
-A Comissão Interna de Prevenção de Acidentes (CIPA) é uma das coisas mais importantes no que se refere à segurança e medicina do trabalho dentro de uma empresa. Esse grupo é instalado na organização com o objetivo de prevenir acidentes e doenças decorrentes do trabalho, para que as condições ambientais no espaço laboral sejam melhoradas e sejam promovidos o bem-estar e a saúde dos trabalhadores.
-
- 
-
-Veja um passo a passo para implementar a CIPA na sua empresa!
-
- 
-
-Descubra o número de membros da CIPA
-
-A comissão precisa ter um número de representantes do empregador e dos empregados, o qual, entre efetivos e suplentes, observa o dimensionamento previsto no Quadro I da NR 5, variável conforme a quantidade de empregados do estabelecimento.
-
- 
-
-Depois de determinar a quantidade legal de membros da CIPA, deve-se preparar a eleição desses integrantes.
-
- 
-
-Prepare as eleições dos membros da CIPA
-
-Confirme atualização nos comentários acima.
-
- 
-
-As eleições devem ser providenciadas até 60 dias antes do término da gestão anterior, segundo as regras de seleção da NR 5.
-
- 
-
-Quando a comissão é instalada pela primeira vez na empresa, o empregador — que é o responsável pela convocação do processo eleitoral — pode imediatamente protocolar no sindicato da categoria majoritária que trabalha na empresa um comunicado sobre o fato de que haverá eleições para a CIPA.
-
- 
-
-Uma Comissão Eleitoral deverá ser constituída e, em seguida, o edital e as fichas de inscrição para os candidatos deverão ser demarcadas no mínimo 45 dias antes do início dos trabalhos da CIPA a ser instalada começarem. O fato deve ter ampla publicidade para que todos os interessados possam participar.
-
- 
-
-Realize as eleições
-
-As inscrições devem permanecer abertas pelo período mínimo de 15 dias. Quem se candidatar recebe um comprovante contendo data e assinatura de quem recebeu a inscrição.
-
- 
-
-É divulgado o edital de convocação para as eleições, fixado em lugar visível e de fácil acesso aos empregados da empresa. A eleição deve decorrer em dia corriqueiro de trabalho na empresa, respeitando-se turnos e jornadas de todos.
-
- 
-
-Os votos são secretos e feitos com cédula de votação, assinadas nos versos pelos membros da Comissão Eleitoral, e inseridas em uma urna.
-
- 
-
-Apure os votos e elabore a ata de eleição
-
-A apuração dos votos também deve acontecer em dia normal de trabalho, acompanhada pelos representantes dos empregados e do empregador, de preferência logo após o encerramento da votação. Se isto não for possível, a Comissão Eleitoral deve guardar a urna, mantendo-a a salvo e inviolável.
-
- 
-
-Novas eleições deverão ser organizadas, caso a participação tenha sido inferior a 50% dos empregados. Chegando-se a um resultado positivo, deve-se lavrar a Ata de Eleição dos Representantes dos Empregados a fim de que todos tenham conhecimento dos eleitos e ainda de eventuais fatos ocorridos durante o processo de votação.
-
- 
-
-Designe os representantes do empregador
-
-Já que os representantes dos empregados já estão selecionados, é o momento de indicar quem vai representar o empregador, escolhendo os titulares e suplentes, em igual número, que estarão na CIPA.
-
- 
-
-Faça o treinamento dos membros da CIPA e providencie sua posse
-
-Antes da posse, os membros da CIPA devem receber treinamentos específicos, a fim de saber se portar diante das novas responsabilidades do cargo. Só depois disso é que pode ser convocada a reunião para instalação e posse da comissão, com mandato de um ano a partir da data da posse.
-
- 
-
-Tendo sido devidamente empossada, a CIPA já pode começar a pensar no calendário anual das Reuniões Ordinárias que terá pela frente. A empresa tem prazo de 10 dias para protocolizar, na unidade mais próxima do Ministério do Trabalho e Emprego (MTE), as cópias das atas de eleição e de posse, além do calendário anual das Reuniões Ordinárias da CIPA.
-
- 
-
-A documentação que se refere à CIPA deve ficar arquivada por pelo menos 5 anos na empresa e disponível à fiscalização do MTE. 
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">NR 5 - CIPA</h1>
+        </header>
+
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1qSR00Gikjhwn3YU7JmMQ9zFg3piKaZ8s/preview" title="Vídeo do curso NR 5 - CIPA" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
+
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h4>Última atualização 2022</h4>
+                <h3>QUANDO A NOVA NR-5 ENTRA EM VIGOR?</h3>
+                <p>A PORTARIA/MTP Nº 422, que regulamenta a nova NR 05, entra em vigor no dia 03 de Janeiro de 2022.</p>
+                <h3>OBJETIVO DA NR 05</h3>
+                <p>A NR 05 estabelece todos os parâmetros para a Comissão Interna de Prevenção de Acidentes, a famosa CIPA. Esta comissão é feita dentro de algumas empresas, para atuar na prevenção de acidentes e doenças relacionadas ao trabalho dentro desta mesma empresa.</p>
+                <h4>Conteúdo</h4>
+                <h4>5.1 Objetivo</h4>
+                <p>5.2 Campo de aplicação</p>
+                <p>5.3 Atribuições</p>
+                <p>5.4 Constituição e estruturação</p>
+                <p>5.5 Processo eleitoral</p>
+                <p>5.6 Funcionamento</p>
+                <h4>5.7 Treinamento</h4>
+                <p>5.8 CIPA das organizações contratadas para prestação de serviços</p>
+                <h4>5.9 Disposições finais</h4>
+                <h4>5.7 Treinamento</h4>
+                <p>“5.7.1 A organização deve promover treinamento para o representante nomeado previsto no item 5.4.13 desta NR e para os membros da CIPA, titulares e suplentes, antes da posse.” (5.32 / 5.32.2)</p>
+                <p>Resumo da atualização janeiro 2022.</p>
+                <h4>O Item 5.4.13 a NR-5 diz o seguinte</h4>
+                <p>“Quando o estabelecimento não se enquadrar no disposto no Quadro I e não for atendido por SESMT, nos termos da Norma Regulamentadora nº 4 (NR-4), a organização nomeará um representante da organização entre seus empregados para auxiliar na execução das ações de prevenção em segurança e saúde no trabalho, podendo ser adotados mecanismos de participação dos empregados, por meio de negociação coletiva.”</p>
+                <p>Este texto que inserimos em azul é o que está disponível na norma publicada no Diário Oficial da União. Há uma diferença em relação ao texto publicado pelo Ministério do Trabalho e Previdência, que traz uma redação mais simples.</p>
+                <p>Nela, o trecho “representante nomeado previsto no item 5.4.13 desta NR” é substituído por “Representante nomeado da NR-5”.</p>
+                <p>“5.7.1.1 O treinamento de CIPA, em primeiro mandato, será realizado no prazo máximo de trinta dias, contados a partir da data da posse.” (5.31.3)</p>
+                <p><strong>Veja bem:</strong> ‘CIPA em primeiro mandato’ não se refere ao mandato individual do membro da CIPA, mas aos estabelecimentos que estão instituindo sua primeira CIPA. Nestes casos, o treinamento pode ser 30 dias após a posse e não antes da posse como será para as próximas CIPAS.</p>
+                <p>“5.7.2 O treinamento deve contemplar, no mínimo, os seguintes itens:” (5.33)</p>
+                <p>“a) estudo do ambiente, das condições de trabalho, bem como, dos riscos originados do processo produtivo;” (a)</p>
+                <p>“b) noções sobre acidentes e doenças relacionadas ao trabalho, decorrentes das condições de trabalho e da exposição aos riscos existentes no estabelecimento e suas medidas de prevenção;” (c)</p>
+                <p>É importante que os membros da CIPA conheçam as medidas de prevenção utilizados no estabelecimento. O trecho “e suas medidas de prevenção” é uma novidade da norma.</p>
+                <p>“c) metodologia de investigação e análise de acidentes e doenças relacionadas ao trabalho;” (b)</p>
+                <p>“d) princípios gerais de higiene do trabalho e de medidas de prevenção dos riscos;” (f)</p>
+                <p>Na norma anterior, o termo usado era “controle dos riscos “e não “prevenção dos riscos”. Isso reforça, como já falamos, o caráter preventivo da CIPA.</p>
+                <p>“e) noções sobre as legislações trabalhista e previdenciária relativas à segurança e saúde no trabalho;” (e)</p>
+                <p>“f) noções sobre a inclusão de pessoas com deficiência e reabilitados nos processos de trabalho; e”</p>
+                <p>Este item, na nossa opinião, representa o caráter social da CIPA e, de certa forma substitui, o antigo item d) do item 5.33 “Noções sobre a Síndrome da Imunodeficiência Adquirida – AIDS, e medidas de prevenção.” Este item está presente na norma desde 1978, em uma época em que falar de AIDS era ainda um tabu.</p>
+                <p>Hoje, o conhecimento sobre a AIDS e outras DSTs já está disseminado em nossa sociedade, assim como seus meios de prevenção e a eficiência no tratamento.</p>
+                <p>Por outro lado, ainda temos muito o que evoluir nas questões de inclusão de pessoas com deficiência e reabilitados nos processos de trabalho. O novo tema deixa a norma mais atual.</p>
+                <p>“g) organização da CIPA e outros assuntos necessários ao exercício das atribuições da Comissão.” (g)</p>
+                <p>Agora, vamos a diversas novidades trazidas pela nova NR-5:</p>
+                <p>“5.7.3 O treinamento realizado há menos de dois anos, contados da conclusão do curso, pode ser aproveitado na mesma organização, observado o estabelecido na NR-1.”</p>
+                <h4>Veja o que diz a NR-1</h4>
+                <p>“1.7.6 É permitido o aproveitamento de conteúdos de treinamentos ministrados na mesma organização desde que:</p>
+                <ul>
+                    <li>a) o conteúdo e a carga horária requeridos no novo treinamento estejam compreendidos no treinamento anterior;”</li>
+                </ul>
+                <h4>NR 1</h4>
+                <p>Caso o treinamento ministrado no momento de se validar o curso anterior tenha conteúdo diferente, o treinamento deve ser ministrado novamente. Isso garantirá que todos os cipeiros tenham acesso ao mesmo conteúdo.</p>
+                <ul>
+                    <li>“b) o conteúdo do treinamento anterior tenha sido ministrado no prazo inferior ao estabelecido em NR ou há menos de dois anos, quando não estabelecida esta periodicidade</li>
+                    <li>c) seja validado pelo responsável técnico do treinamento.”</li>
+                </ul>
+                <h4>NR 1</h4>
+                <p>Ou seja, quando o membro da CIPA precisar de um novo treinamento (devido sua recondução à CIPA), o responsável técnico pelo curso ministrado a menos de 2 anos pode confirmar a validade do treinamento. Assim, é possível dispensar a necessidade de um novo treinamento, respeitando os itens anteriores.</p>
+                <p>“5.7.4 O treinamento deve ter carga horária mínima de:” (5.34)</p>
+                <ul>
+                    <li>“a) oito horas para estabelecimentos de grau de risco 1</li>
+                    <li>b) doze horas para estabelecimentos de grau de risco 2</li>
+                    <li>c) dezesseis horas para estabelecimentos de grau de risco 3; e</li>
+                    <li>d) vinte horas para estabelecimentos de grau de risco 4.”</li>
+                </ul>
+                <p>Desta forma, a carga horária do curso fica condizente com o risco do estabelecimento.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <p>“5.7.4.1 A carga horária do treinamento deve ser distribuída em, no máximo, oito horas diárias.” (5.34)</p>
+                <p>“5.7.4.2 Para a modalidade presencial deve ser observada a seguinte carga horária mínima do treinamento:</p>
+                <ul>
+                    <li>a) quatro horas para estabelecimentos de grau de risco 2; e</li>
+                    <li>b) oito horas para estabelecimentos de grau de risco 3 e 4.”</li>
+                </ul>
+                <p>Aqui, precisamos destacar a seguinte questão: a norma não cita a possibilidade do treinamento de forma remota, como havia sido ponderado no item 5.6 Funcionamento, nem mesmo para os estabelecimentos com menor grau de risco.</p>
+                <p>Se hoje já é possível realizar graduações e pós-graduações na área de segurança do trabalho, totalmente à distância, por que não abrir os treinamentos para a modalidade remota? Deixe seu comentário abaixo com sua opinião sobre o assunto.</p>
+                <p>O próximo item reafirma a necessidade do treinamento presencial para CIPAs de estabelecimentos com graus de risco 2,3 e 4. Afinal, dá essa permissão, de forma clara, aos estabelecimentos de grau de risco 1, veja só:</p>
+                <p>“5.7.4.3 A carga horária do treinamento dos estabelecimentos de grau de risco 1 e do representante nomeado da organização pode ser realizada integralmente na modalidade de ensino à distância ou semipresencial, nos termos da NR-1.</p>
+                <p>5.7.4.4 O treinamento realizado integralmente na modalidade de ensino à distância deve contemplar os riscos específicos do estabelecimento, nos termos do subitem 5.7.2.</p>
+                <p>5.7.4.5 O integrante do SESMT fica dispensado do treinamento da CIPA.”</p>
+                <p>No primeiro texto da CIPA, em 1978, o SESMT era citado como possível responsável por realizar o treinamento de CIPA. Já em 1983, o texto dizia que o curso deveria ser ministrado, preferencialmente, pelo SESMT da empresa.</p>
+                <p>Posteriormente, o ‘preferencialmente’ foi retirado e, por fim, a citação dos possíveis responsáveis em ministrar o curso também foi retirada da norma.</p>
+                <p>O fato do texto atual da NR 5 não citar o SESMT como possível responsável em ministrar o curso de CIPA, não significa que o SESMT não possa mais colaborar no treinamento.</p>
+                <p>Realmente, não faz sentido o mesmo profissional, que deve contribuir com o conteúdo do treinamento (e até ser um dos professores do treinamento) ter a obrigação de participar como aluno.</p>
+                <p>Somar os conhecimentos que o SESMT possui sobre o estabelecimento com os de um consultor externo, que traz uma visão nova e independente, é uma boa opção para o bom treinamento de CIPA.</p>
+                <h4>Treinamento da CIPA NR 05</h4>
+                <h4>A Portaria/MTP Nº 422 estabelece</h4>
+                <p>” 5.1.1 Esta Norma Regulamentadora – NR estabelece os parâmetros e os requisitos da Comissão Interna de Prevenção de Acidentes – CIPA, tendo por objetivo a prevenção de acidentes e doenças relacionadas ao trabalho, de modo a tornar compatível, permanentemente, o trabalho com a preservação da vida e promoção da saúde do trabalhador. ”</p>
+                <h3>OBJETIVO DA NR 05</h3>
+                <p>A NR 05 estabelece todos os parâmetros para a Comissão Interna de Prevenção de Acidentes, a famosa CIPA. Esta comissão é feita dentro de algumas empresas, para atuar na prevenção de acidentes e doenças relacionadas ao trabalho dentro desta mesma empresa.</p>
+                <p>Observe que a CIPA, uma vez instalada, deve ser sempre presente e atuante na prevenção de acidentes.</p>
+                <h3>ATRIBUIÇÕES DA CIPA</h3>
+                <p>A CIPA deve acaompanhar os processos de averiguação de perigos nos ambientes de trabalho que são propícios à acidentes, bem como acompanhar a avaliação de riscos da equipe encarregada. Além disso, a CIPA precisa certificar que as adoções de medidas de prevenção sejam implementadas pela organização.</p>
+                <p>Quando a consultoria de saúde e segurança do trabalho determina as ações necessárias para controle de riscos, de acordo com o gerenciamento de riscos ocupacionais, é necessário que a CIPA seja notificada sobre os processos para que possam garantir a implementação das medidas. A CIPA garante que as consultorias de SST sejam eficazes, já que o consultor nem sempre estará por perto.</p>
+                <p>De acordo com a nova NR 05, a CIPA tem a tribuição de:</p>
+                <ul>
+                    <li>” a) acompanhar o processo de identificação de perigos e avaliação de riscos, bem como a adoção de medidas de prevenção implementadas pela organização</li>
+                    <li>b) registrar a percepção dos riscos dos trabalhadores, em conformidade com o subitem 1.5.3.3 da NR-1, por meio do mapa de risco ou outra técnica ou ferramenta apropriada à sua escolha, sem ordem de preferência, com assessoria do Serviço Especializado em Segurança e em Medicina do Trabalho – SESMT, onde houver</li>
+                    <li>c) verificar os ambientes e as condições de trabalho, visando identificar situações que possam trazer riscos para a segurança e saúde dos trabalhadores</li>
+                    <li>d) elaborar e acompanhar plano de trabalho que possibilite a ação preventiva em segurança e saúde no trabalho</li>
+                    <li>e) participar no desenvolvimento e implementação de programas relacionados à segurança e saúde no trabalho</li>
+                    <li>f) acompanhar a análise dos acidentes e doenças relacionadas ao trabalho, nos termos da NR-1, e propor, quando for o caso, medidas para a solução dos problemas identificados</li>
+                    <li>g) requisitar à organização as informações sobre questões relacionadas à segurança e saúde dos trabalhadores, incluindo as Comunicações de Acidente de Trabalho – CAT emitidas pela organização, resguardados o sigilo médico e as informações pessoais</li>
+                    <li>h) propor ao SESMT, quando houver, ou à organização, a análise das condições ou situações de trabalho nas quais considere haver risco grave e iminente à segurança e saúde dos trabalhadores e, se for o caso, a interrupção das atividades até a adoção das medidas corretivas e de controle; e</li>
+                    <li>i) promover, anualmente, em conjunto com o SESMT, onde houver, a Semana Interna de Prevenção de Acidentes do Trabalho – SIPAT, conforme programação definida pela CIPA.”</li>
+                </ul>
+                <p>A CIPA deve sempre possuir um presidente ou líder, o qual fica responsável por convocar os membros para as reuniões e tomar as decisões de relatar situações para a consultoria de SST ou SESMT da organização. O líder da CIPA funciona como um porta-voz e um coordenador da comissão. Este presidente conta também com um vice-presidente, o qual fica encarregado de substituí-lo quando necessário, além de auxiliar o presidente a divulgar as decisões para todos os membros da CIPA.</p>
+                <p>AS RESPONSABILIDADES DA ORGANIZAÇÃO A organização deve prover todos os meios necessários para que a CIPA possa fazer o seu trabalho. Não é responsabilidade da CIPA adquirir equipamentos ou materiais, mas sim da organização.</p>
+                <h4>Confira o item 5.3.2 da nova NR 05</h4>
+                <h4>“5.3.2 Cabe à organização</h4>
+                <ul>
+                    <li>a) proporcionar aos membros da CIPA os meios necessários ao desempenho de suas atribuições, garantindo tempo suficiente para a realização das tarefas constantes no plano de trabalho</li>
+                </ul>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <ul>
+                    <li>b) permitir a colaboração dos trabalhadores nas ações da CIPA; e</li>
+                    <li>c) fornecer à CIPA, quando requisitadas, as informações relacionadas às suas atribuições.”</li>
+                </ul>
+                <p>Além disso, a organização deve permitir a colaboração dos trabalhadores para aprimoramento da CIPA e controle de riscos. Estes trabalhadores devem então indicar à CIPA, ao SESMT ou diretamente à organização as situações de riscos apresentando sugestões para melhoria das condições de trabalho e segurança que identificarem ao longo de suas jornadas de trabalho.</p>
+                <h3>A ESTABILIDADE DA CIPA</h3>
+                <p>Membros da CIPA possuem um certo tratamento diferenciado em relação aos outros trabalhadores que não são membros da comissão. A organização fica impedida de realizar certas ações com membros da CIPA, como por exemplo alterar as suas atividades de forma que prejudiquem as atribuições ou transferir os membros para outro estabelecimento sem anuência.</p>
+                <p>É vedada também a dispensa arbitrária do empregado eleito para a direção da CIPA, que dura até um ano após o final do mandato. Ou seja, se um diretor da CIPA teve o seu mandato encerrado hoje, ele não pode sofrer dispensa arbitrária ou sem justa causa durante um ano. Vale ressaltar que o término do contrato de trabalho não caracteriza dispensa arbitrária/sem justa causa.</p>
+                <h3>RELAÇÃO ENTRE SESMT E CIPA</h3>
+                <p>A NR05 dispõe o Anexo I, que estabelece requisitos específicos para a Comissão Interna de Prevenção de Acidentes – CIPA da indústria da construção. Quando a organização ou estabelecimento não se enquadrar neste anexo e também não for atendida pelo SESMT (de acordo com a NR 04), a organização deverá nomear um representante para auxiliar nas execuções das ações de prevenção de saúde e segurança do trabalho. Inclusive podem ser adotados mecanismos para que empregados participem coletivamente. Quando a organização não se enquadrar neste anexo, mas for atendida pelo SESMT, este deverá desempenhar as atribuições que seriam da CIPA. O MEI – microoempreendedor individual – está dispensado de nomear este representante.</p>
+                <h3>COMO CRIAR A CIPA NA NOVA NR 05</h3>
+                <p>A CIPA é de suma importância dentro de uma organização, o que significa que os representantes devem ser bem escolhidos, pois há muita responsabilidade depositada nas atribuições. A nova NR 05 descreve todos os parâmetros para o processo eleitoral para compor a comissão, onde o empregador deve convocar as eleições para a escolha dos representantes, com direito a voto secreto e tudo mais.</p>
+                <p>A organização deve convocar as eleições para a CIPA no prazo mínimo de 60 dias para o término do mandato em curso, comunicando ao sindicato da categoria sobre o início do processo eleitoral com antecedência. O presidente e vice-presidente da CIPA devem constituir dentre os membros uma comissão eleitoral, que fica responsável por organizar e acompanhar o processo eleitoral. Caso não haja uma CIPA vigente, a própria organização deverá constituir a comissão eleitoral.</p>
+                <p>“5.5.3 O processo eleitoral deve observar as seguintes condições:</p>
+                <ul>
+                    <li>a) publicação e divulgação de edital de convocação da eleição e abertura de prazos para inscrição de candidatos, em locais de fácil acesso e visualização, podendo ser em meio físico ou eletrônico</li>
+                    <li>b) inscrição e eleição individual, sendo que o período mínimo para inscrição será de quinze dias corridos</li>
+                    <li>c) liberdade de inscrição para todos os empregados do estabelecimento, independentemente de setores ou locais de trabalho, com fornecimento de comprovante em meio físico ou eletrônico</li>
+                    <li>d) garantia de emprego até a eleição para todos os empregados inscritos</li>
+                    <li>e) publicação e divulgação da relação dos empregados inscritos, em locais de fácil acesso e visualização, podendo ser em meio físico ou eletrônico</li>
+                    <li>f) realização da eleição no prazo mínimo de trinta dias antes do término do mandato da CIPA, quando houver</li>
+                    <li>g) realização de eleição em dia normal de trabalho, respeitando os horários de turnos e em horário que possibilite a participação da maioria dos empregados do estabelecimento</li>
+                    <li>h) voto secreto</li>
+                    <li>i) apuração dos votos, em horário normal de trabalho, com acompanhamento de representante da organização e dos empregados, em número a ser definido pela comissão eleitoral, facultado o acompanhamento dos candidatos; e</li>
+                    <li>j) organização da eleição por meio de processo que garanta tanto a segurança do sistema como a confidencialidade e a precisão do registro dos votos.”</li>
+                </ul>
+                <h3>PLANEJAMENTO/ CRONOGRAMA</h3>
+                <ul>
+                    <li>Criar um calendário com a programação</li>
+                    <li>Um edital de convocação </li>
+                    <li>Enviar um Comunicado ao Sindicato (ver revisão)</li>
+                    <li>Nomear uma Comissão Eleitoral</li>
+                    <li>Providenciar um Edital de Inscrição</li>
+                    <li>Publicar os inscritos</li>
+                    <li>Realizar eleição</li>
+                    <li>Providenciar edital pós eleição</li>
+                    <li>Indicar representantes do Empregador</li>
+                    <li>Providenciar edital de composição da CIPA</li>
+                    <li>Providenciar Treinamento</li>
+                    <li>Realizar reunião de posse</li>
+                    <li>Protocolar as ATAS (ver revisão)</li>
+                </ul>
+                <p>Abrir pasta para os Documentos.</p>
+                <p>Todos podem votar e se candidatar, o voto é secreto, a eleição e a apuração serão feitos em dias normais de trabalho para que se possa obter mais de 50% de adesão, os representantes deverão estar presentes.</p>
+                <p>Se houver empate, assume o empregado mais antigo da casa e os outros vão para uma lista de espera para se caso alguém perder o cargo ou houver desistência.</p>
+                <p>Cabe ao Ministério do Trabalho e Emprego investigar qualquer irregularidade na eleição da</p>
+                <h3>CIPA.</h3>
+                <h3>FUNCIONAMENTO</h3>
+                <p>Com a equipe formada as reuniões são mensais com datas previamente marcadas sempre durante o expediente, tudo deverá ser registrado e assinado em ATA pelo presidente e as cópias deverão ser entregue aos outros integrantes, os documentos deverão ficar no estabelecimento para se caso houver auditorias ou fiscalização.</p>
+                <p>Se algo de muito grave acontecer como situações de risco grave e eminente, uma reunião extraordinária poderá ser convocada, quem faltar a quatro reuniões sem justificativa perde o cargo.</p>
+                <p>É vetada a dispensa arbitrária ou sem justa causa do empregado eleito desde a candidatura até um ano após o final do seu mandato.</p>
+                <p>ATA DE ELEIÇÃO É onde fica documentado tudo o que aconteceu na eleição , incluindo nome dos candidatos titulares e suplentes, quantidade de votos, e assinatura de todos os envolvidos.</p>
+                <h3>CABE AO PRESIDENTE DA</h3>
+                <h3>CIPA</h3>
+                <ul>
+                    <li>Convocar os membros para as reuniões</li>
+                </ul>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <ul>
+                    <li>Coordenar essas reuniões</li>
+                    <li>Manter o empregador informado sobre os trabalhos da CIPA</li>
+                    <li>Supervisionar atividades</li>
+                </ul>
+                <p>Delegar atribuições ao vice e aos outros cargos.</p>
+                <h3>ATRIBUIÇÕES E FUNÇÕES DA CIPA</h3>
+                <ul>
+                    <li>Ficar de olho e mapear os riscos</li>
+                    <li>Elaborar e aplicar ações preventivas</li>
+                    <li>Definir a urgência de cada medida</li>
+                </ul>
+                <p>Fazer avaliações dos problemas e das soluções de cada reunião tudo com assessoria direta do SESMT.</p>
+                <p>Avalie o local onde você trabalha e assinale a intensidade e os riscos aos quais você está exposto.</p>
+                <p>1-Riscos físicos</p>
+                <p>2- Riscos Químicos</p>
+                <p>3-Riscos biológicos</p>
+                <p>4-Riscos ergonômicos</p>
+                <p>5- Risco de incêndio</p>
+                <p>6- Risco de acidentes</p>
+                <p>O treinamento da CIPA deverá ser para todos os membros da CIPA, titulares e suplentes antes da posse, (Ver mudança comentário acima)</p>
+                <p>O treinamento poderá ser ministrado pelo SESMT da empresa, entidade patronal, entidade de trabalhadores ou profissionais que possuam conhecimento sobre os temas abordados.</p>
+                <h3>ITENS DO TREINAMENTO</h3>
+                <ul>
+                    <li>Medidas de controle</li>
+                    <li>Processo produtivo e seus riscos</li>
+                    <li>Metodologia de investigação e análise de acidentes e doenças do trabalho</li>
+                    <li>Noções de acidentes e doenças do trabalho decorrente a exposição dos riscos existentes na empresa</li>
+                    <li>Noções sobre AIDS e medidas prevenção</li>
+                    <li>Noções sobre legislação e previdenciário relativas a saúde e segurança no trabalho</li>
+                    <li>Princípios gerais de higiene do trabalho</li>
+                </ul>
+                <h4>Organização da CIPA e assuntos relacionados</h4>
+                <p>Comissão.</p>
+                <h4>Como implementar CIPA na sua empresa</h4>
+                <h4>Confirme atualização a partir do item acima</h4>
+                <p>O Item 5.4.13. revisão janeiro de 2022.</p>
+                <p>A Comissão Interna de Prevenção de Acidentes (CIPA) é uma das coisas mais importantes no que se refere à segurança e medicina do trabalho dentro de uma empresa. Esse grupo é instalado na organização com o objetivo de prevenir acidentes e doenças decorrentes do trabalho, para que as condições ambientais no espaço laboral sejam melhoradas e sejam promovidos o bem-estar e a saúde dos trabalhadores.</p>
+                <p>Veja um passo a passo para implementar a CIPA na sua empresa!</p>
+                <h4>Descubra o número de membros da CIPA</h4>
+                <p>A comissão precisa ter um número de representantes do empregador e dos empregados, o qual, entre efetivos e suplentes, observa o dimensionamento previsto no Quadro I da NR 5, variável conforme a quantidade de empregados do estabelecimento.</p>
+                <p>Depois de determinar a quantidade legal de membros da CIPA, deve-se preparar a eleição desses integrantes.</p>
+                <h4>Prepare as eleições dos membros da CIPA</h4>
+                <p>Confirme atualização nos comentários acima.</p>
+                <p>As eleições devem ser providenciadas até 60 dias antes do término da gestão anterior, segundo as regras de seleção da NR 5.</p>
+                <p>Quando a comissão é instalada pela primeira vez na empresa, o empregador — que é o responsável pela convocação do processo eleitoral — pode imediatamente protocolar no sindicato da categoria majoritária que trabalha na empresa um comunicado sobre o fato de que haverá eleições para a CIPA.</p>
+                <p>Uma Comissão Eleitoral deverá ser constituída e, em seguida, o edital e as fichas de inscrição para os candidatos deverão ser demarcadas no mínimo 45 dias antes do início dos trabalhos da CIPA a ser instalada começarem. O fato deve ter ampla publicidade para que todos os interessados possam participar.</p>
+                <h4>Realize as eleições</h4>
+                <p>As inscrições devem permanecer abertas pelo período mínimo de 15 dias. Quem se candidatar recebe um comprovante contendo data e assinatura de quem recebeu a inscrição.</p>
+                <p>É divulgado o edital de convocação para as eleições, fixado em lugar visível e de fácil acesso aos empregados da empresa. A eleição deve decorrer em dia corriqueiro de trabalho na empresa, respeitando-se turnos e jornadas de todos.</p>
+                <p>Os votos são secretos e feitos com cédula de votação, assinadas nos versos pelos membros da Comissão Eleitoral, e inseridas em uma urna.</p>
+                <p>Apure os votos e elabore a ata de eleição A apuração dos votos também deve acontecer em dia normal de trabalho, acompanhada pelos representantes dos empregados e do empregador, de preferência logo após o encerramento da votação. Se isto não for possível, a Comissão Eleitoral deve guardar a urna, mantendo-a a salvo e inviolável.</p>
+                <p>Novas eleições deverão ser organizadas, caso a participação tenha sido inferior a 50% dos empregados. Chegando-se a um resultado positivo, deve-se lavrar a Ata de Eleição dos Representantes dos Empregados a fim de que todos tenham conhecimento dos eleitos e ainda de eventuais fatos ocorridos durante o processo de votação.</p>
+                <h4>Designe os representantes do empregador</h4>
+                <p>Já que os representantes dos empregados já estão selecionados, é o momento de indicar quem vai representar o empregador, escolhendo os titulares e suplentes, em igual número, que estarão na CIPA.</p>
+                <p>Faça o treinamento dos membros da CIPA e providencie sua posse</p>
+                <p>Antes da posse, os membros da CIPA devem receber treinamentos específicos, a fim de saber se portar diante das novas responsabilidades do cargo. Só depois disso é que pode ser convocada a reunião para instalação e posse da comissão, com mandato de um ano a partir da data da posse.</p>
+                <p>Tendo sido devidamente empossada, a CIPA já pode começar a pensar no calendário anual das Reuniões Ordinárias que terá pela frente. A empresa tem prazo de 10 dias para protocolizar, na unidade mais próxima do Ministério do Trabalho e Emprego (MTE), as cópias das atas de eleição e de posse, além do calendário anual das Reuniões Ordinárias da CIPA.</p>
+                <p>A documentação que se refere à CIPA deve ficar arquivada por pelo menos 5 anos na empresa e disponível à fiscalização do MTE.</p>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/nr5-cipa.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
+
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/nr5-cipa.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

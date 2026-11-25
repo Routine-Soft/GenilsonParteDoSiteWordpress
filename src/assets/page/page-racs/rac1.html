@@ -1,118 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> CURSO - RAC 01</title>
-    <!-- importando CSS page-racs.css -->
-    <link rel="stylesheet" href="/src/assets/css/page-racs.css">
-    <script src="https://smtpjs.com/v3/smtp.js"></script>
+    <title>PROVA RAC 01</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/acesso.js" defer></script>
 </head>
-<body class="class_body">
-    <div id="div_body">
-        <div id="div_header">
-            <div id="div-img"><img id="logo" src="https://cestsegtrabalho.com.br/wp-content/uploads/2022/09/logo-e1663851774609.png"></div>
-        </div>
-        <h1>Baixe a apostila e depois faça a prova.</h1>
-        <div id="div_baixar_fazerprova">
-            <img src="/src/assets/img/1.png" alt="" id="img_losang_rac1a10">
-            <div>
-                <a href="/src/assets/pdf/rac01.pdf"><button id="btn_baixar">Baixar Apostila</button></a>
+<body>
+    <!-- Curso com apostila e prova sem senha. Visual em /src/assets/css/site.css; formulário em /src/assets/js/acesso.js. O <title> vai para o histórico do aluno; data-destino é a prova. -->
+    <main class="prova acesso capa" data-destino="/src/provas/provas-racs/prova-rac1.html" data-senha="nao" data-registrar="sim">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Curso online</p>
+            <h1 class="prova-titulo">RAC 01</h1>
+            <p class="prova-regra">Nota mínima 80% · Depois de aprovado(a), você já fica registrado(a)</p>
+        </header>
+
+        <section class="capa-cartao">
+            <img class="capa-imagem capa-imagem-losango" src="/src/assets/img/1.png" alt="RAC 01">
+            <div class="capa-texto">
+                <h2>1. Baixe e estude a apostila</h2>
+                <p>Leia a apostila com calma. Quando terminar, preencha seus dados abaixo e faça a prova.</p>
+                <a class="botao botao-destaque" href="/src/assets/pdf/rac01.pdf" target="_blank" rel="noopener">Baixar apostila (PDF)</a>
             </div>
-            <div id="formProva">
-                <h3><b>Preencha os dados abaixo e faça a prova <br>
-                    Nota mínima 80% <br>
-                    Após aprovação já está registrado</h3><br>
-                <form id="submit" action="#" name="form-contact">
-                    <input type="text" id="name" placeholder="Nome completo:" required><br>
-                    <input type="text" id="whatsapp" placeholder="Whatsapp:" required><br>
-                    <input type="email" id="email" placeholder="Email:" required><br>
-                    <input type="text" id="nome_empresa" placeholder="Nome da empresa: (Opcional)"><br>
-                    <input type="text" id="cpf" placeholder="CPF:" required><br>
-                    <br> Data <br>
-                    <input type="date" id="data_Genilson"><br><br>
-                    <input type="submit" value="Fazer Prova" id="submit">
-                </form>
+        </section>
+
+        <form id="acesso-form" class="acesso-form" novalidate>
+
+            <p class="acesso-passos"><strong>2. Faça a prova.</strong> Seus dados aparecem no comprovante que você recebe ao ser aprovado(a).</p>
+            <div class="campo">
+                <label for="acesso-nome">Nome completo</label>
+                <input type="text" id="acesso-nome" autocomplete="name" placeholder="Seu nome completo">
+                <p class="campo-erro" hidden></p>
             </div>
-                <a href="../racs.html"><button id="btn_voltar">Voltar</button></a>
+            <div class="campo">
+                <label for="acesso-cpf">CPF</label>
+                <input type="text" id="acesso-cpf" inputmode="numeric" placeholder="000.000.000-00">
+                <p class="campo-erro" hidden></p>
             </div>
-        </div>
-    </div>
+            <div class="campo">
+                <label for="acesso-whatsapp">WhatsApp</label>
+                <input type="tel" id="acesso-whatsapp" autocomplete="tel-national" placeholder="(00) 00000-0000">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="acesso-email">E-mail <span class="campo-opcional">(opcional)</span></label>
+                <input type="email" id="acesso-email" autocomplete="email" placeholder="seuemail@exemplo.com">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="acesso-empresa">Empresa onde trabalha <span class="campo-opcional">(opcional)</span></label>
+                <input type="text" id="acesso-empresa" autocomplete="organization" placeholder="Nome da empresa ou particular">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <p id="acesso-aviso" class="acesso-aviso" role="alert" hidden></p>
+            <button type="submit" class="botao botao-principal botao-grande">Fazer a prova</button>
 
-    <script>
-        //mostra elemento oculto / oculta o elementro visivel
-        function ExibirElementOculto() {
-                    var display = document.getElementById('formProva').style.display;
-                    if (display == "none") {
-                        document.getElementById('formProva').style.display = 'block';
-                    } else {
-                        document.getElementById('formProva').style.display = 'none';
-                    }
-        }
+        </form>
 
-        //LocalStorage
-        function setLocalStorage() {
-            localStorage.setItem("name", name.value)
-            localStorage.setItem("cpf", cpf.value)
-        }
-        //Cria variáveis que recebem os valores dos inputs
-        const name = document.getElementById('name');
-        const whatsapp = document.getElementById('whatsapp');
-        const email = document.getElementById('email');
-        const nome_empresa = document.getElementById('nome_empresa');
-        const cpf = document.getElementById('cpf');
-        const datadehoje = document.getElementById('data');
-        const submit = document.getElementById('submit');
-        const dataGenilson = document.getElementById('data_Genilson');
-
-        //atribui variavel ao arquivo global que pega nome e cpf
-        nome_aluno = name
-
-        //Pega dia e hora e coloca na variável dataAtual
-        const data = new Date()
-        const dia = String(data.getDate()).padStart(2, '0') //trasforma 1 em 01
-        const mes = String(data.getMonth() + 1).padStart(2, '0') //trasforma 1 em 01
-        const ano = data.getFullYear() // 2023
-        const hora = String(data.getHours()).padStart(2, '0') //trasforma 1 em 01
-        const minuto = String(data.getMinutes()).padStart(2, '0') //trasforma 1 em 01
-        const segundo = String(data.getSeconds()).padStart(2, '0') //trasforma 1 em 01
-        const dataAtual = `Aluno concluiu a prova em ${dia}/${mes}/${ano} às ${hora}:${minuto}:${segundo}`
-
-        //corpo do email com tudo que será enviado para o Email
-        submit.addEventListener('submit',(e)=>{
-            e.preventDefault();
-            let ebody = `
-            <div><img src="https://cestsegtrabalho.com.br/wp-content/uploads/2022/09/logo-e1663851774609.png" width="100%"></div>
-            <br><br>
-            <h3>O aluno ${name.value} concluiu a prova de RAC 01 conforme treinamento com nota 10</h3>
-            <br><br>
-            <h3 style="margin: 0%;">Nome do aluno:</h3>${name.value}
-            <br><br>
-            <h3>Nome do curso: RAC 01</h3>
-            <h3 style="margin: 0%;">Whatsapp do aluno:</h3>${whatsapp.value}
-            <br><br>
-            <h3 style="margin: 0%;">Email do aluno: </h3>${email.value}
-            <br><br>
-            <h3 style="margin: 0%;">CPF do aluno: </h3>${cpf.value}
-            <br><br>
-            <h3 style="margin: 0%;">Nome da Empresa (Opcional): </h3>${nome_empresa.value}
-            <br><br>
-            
-            <br><br>
-        <h3 style="font-weight: bold;">Data: </h3>${dataGenilson.value}
-            `;
-
-            Email.send({
-                SecureToken : "58bc9bda-20b7-472d-9522-6edc923b7f69", //add your token here
-                To : 'cestsegtrabalho@gmail.com', //pode colocar email.value e será enviado pro email ou colocar o email digitado mas ficará fixo
-                From : "cestsegtrabalho@gmail.com", //email que enviará a mensagem para o usuário
-                Subject : "O aluno concluiu a prova",
-                Body : ebody
-            }).then(
-                window.location.href = '/src/provas/provas-racs/prova-rac1.html', 
-                setLocalStorage()
-            );
-        });
-    </script>
+        <a class="botao botao-texto" href="/src/assets/page/racs.html">Voltar</a>
+    </main>
 </body>
 </html>

@@ -1,962 +1,579 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
+    <title>Estudo - Brigada de Incêndio</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1D46cJdrI55zbw9BW3ZMweJEGUqrbyS1L/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
-
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
-
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
-
-
-
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
-
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-Brigada de Incêndio
-Módulo 1
-Objetivo
-
-Capacitar os colaboradores visando o aprimoramento técnico, atendimento da legislação vigente de segurança e saúde ocupacional e garantir atualização continuada dos treinamentos nos temas específicos de acordo com a função a ser exercida.
-
-Conteúdo Programático
-
-NR-23: Introdução à Prevenção e Combate a Incêndio;• Aspectos Legais;• Teoria do Fogo;• Pontos e Temperaturas;• Propagação do Fogo;• Produtos da Combustão;• Classificação dos Incêndios;• Classes de Incêndio;• Métodos de Extinção do Fogo;• Agentes Extintores;• Quantidade e Capacidades dos Extintores;• Uso dos Extintores;• Sinalização e Localização dos Extintores;• NBR 12962;• Equipamento de Proteção Individual – EPI;• Sistema Hidráulico Preventivo;• Sistemas de Chuveiros Automático;• GLP – Gases Liquefeitos de Petróleo;• Causa e Prevenção de Incêndios;• Abandono de Área;• Instruções Gerais em Caso de Incêndios;• Deveres e Obrigações;• Primeiros Socorros.Aulas práticas – 4 horas:• Reconhecer as classes de incêndio;• Aplicar os métodos de extinção;• Aplicar os agentes extintores;• Utilizar os equipamentos de proteção individual – EPIs corretamente;• Operar os equipamentos de combate a incêndio e outras referências: Normativas:NR-23 – Proteção Contra Incêndios;ABNT NBR 14276 – Brigada de incêndio – Requisitos;ABNT NBR 14277 – Instalações e equipamentos para treinamento de combate a incêndio.
-
-NR-20: 1. Inflamáveis: características, propriedades, perigos e riscos; 2. Controles coletivo e individual para trabalhos com inflamáveis; 3. Fontes de ignição e seu controle; 4. Proteção contra incêndio com inflamáveis; 5. Procedimentos básicos em situações de emergência com inflamáveis; Conteúdo programático prático: Conhecimentos e utilização dos sistemas de segurança contra incêndio com inflamáveis. outros
-
-assuntos associados: NFPA: National Fire Protection Association, 704 Standard System for Identification
-
-ofFire Hazardsof Materials, 2001. ; ABNT NBR 7500 Identificação para transporte terrestre, manuseio, movimentação e armazenamento de produtos ; ABNT NBR 14725 – Produtos Químicos – Informações sobre segurança, saúde e meio ambiente. ; ABNT NBR 17505 – Armazenamento de líquidos inflamáveis e combustíveis; ANTT 5232 – Regulamento do transporte terrestre de produtos perigosos.  Norma Regulamentadora nº 20 – Líquidos inflamáveis e combustíveis.  Norma Regulamentadora nº 26 – Sinalização de Segurança.
-
-     A proteção contra incêndios é uma das Normas Regulamentadoras que disciplina sobre as regras complementares de segurança e saúde no trabalho previstas no art. 200 da CLT. O referido artigo,
-especificamente no inciso IV, dispõe sobre a proteção contra incêndio em geral e as medidas preventivas adequadas, com exigências ao especial revestimento de portas e paredes, construção de paredes contra
-fogo, diques e outros anteparos, assim como garantia geral de fácil circulação, corredores de acesso e saídas amplas e protegidas, com suficiente sinalização.Todos os locais de trabalho deverão possuir:
-a) proteção contra incêndio;
-b) saídas suficientes para a rápida retirada do pessoal em serviço, em caso de incêndio;
-c) equipamento suficiente para combater o fogo em seu início;
-d) pessoas adestradas no uso correto desses equipamentos.Saídas de Emergências.
-
-Cest Segtrabalho
-
-Os locais de trabalho deverão dispor de saídas, em número suficiente e dispostas, de modo que aqueles que se encontrem nesses locais possam abandoná-los com rapidez e segurança, em caso de emergência. A
-largura mínima das aberturas de saída deverá ser de 1,20m (um metro e vinte centímetros). O sentido de abertura da porta não poderá ser para o interior do local de trabalho. Onde não for possível o acesso
-imediato às saídas, deverão existir, em caráter permanente e completamente desobstruídos, circulações internas ou corredores de acesso contínuos e seguros, com largura mínima de 1,20m (um metro e vinte centímetros). Quando não for possível atingir, diretamente, as portas de saída, deverão existir, em caráter permanente, vias de passagem ou corredores, com largura mínima de 1,20m (um metro e vinte
-centímetros) sempre rigorosamente desobstruídos. As aberturas, saídas e vias de passagem devem ser claramente assinaladas por meio de placas ou sinais luminosos, indicando a direção da saída. As saídas
-devem ser dispostas de tal forma que, entre elas e qualquer local de trabalho, não se tenha de percorrer distância maior que 15m (quinze metros) nos de risco grande e 30m (trinta metros) de risco médio ou
-pequeno.
-
-Cest Segtrabalho
-
-Estas distâncias poderão ser modificadas, para mais ou menos, a critério da autoridade competente em segurança do trabalho, se houver instalações de chuveiros sprinklers, automáticos, e segundo a natureza do risco. As saídas e as vias de circulação não devem comportar escadas nem degraus; as passagens serão bem iluminadas. Os pisos, de níveis diferentes, deverão ter rampas que os contornem suavemente e, neste caso, deverá ser colocado um “aviso” no início da rampa, no sentido do da descida. Escadas em espiral, de mãos ou externas de madeira, não serão consideradas partes de uma saída. Portas – Condições de Passagem
-As portas de saída devem ser de batentes, ou portas corrediças horizontais, a critério da autoridade competente em segurança do trabalho. As portas verticais, as de enrolar e as giratórias não serão
-permitidas em comunicações internas. Todas as portas de batente, tanto as de saída como as de comunicações internas, devem:
-a) abrir no sentido da saída;
-b) situar-se de tal modo que, ao se abrirem, não impeçam as vias de passagem.
-
-Cest Segtrabalho
-
-Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas
-As portas que conduzem às escadas devem ser dispostas de maneira a não diminuírem a largura efetiva
-dessas escadas. As portas de saída devem ser dispostas de maneira a serem visíveis, ficando terminantemente proibido qualquer obstáculo, mesmo ocasional, que entrave o seu acesso ou a sua vista.
-Nenhuma porta de entrada, ou saída, ou de emergência de um estabelecimento ou local de trabalho, deverá ser fechada a chave, aferrolhada, ou presa durante as horas de trabalho.
-Durante as horas de trabalho, poderão ser fechadas com dispositivos de segurança, que permitam a qualquer pessoa abri-las facilmente do interior do estabelecimento, ou do local de trabalho. Em hipótese alguma as portas de emergência deverão ser fechadas pelo lado externo, mesmo fora dohorário de trabalho. EscadasTodas as escadas, plataformas e patamares deverão ser feitos com materiais incombustíveis e resistentes ao fogo. Ascensores
-Os poços e monta-cargas respectivos, nas construções de mais de 2 (dois) pavimentos, devem ser
-inteiramente de material resistente ao fogo.
-Porta Corta Fogo
-As caixas de escadas deverão ser providas de portas corta-fogo, fechando-se automaticamente epodendo ser abertas facilmente pelos 2 (dois) lados.
-Combate ao Fogo
-
-Tão cedo o fogo se manifeste, cabe:
-a) acionar o sistema de alarme;
-b) chamar imediatamente o Corpo de Bombeiros;
-c) desligar máquinas e aparelhos elétricos, quando a operação do desligamento não envolver riscos
-adicionais;
-d) atacá-lo o mais rapidamente possível, pelos meios adequados.
-
-Cest Segtrabalho
-
-As máquinas e aparelhos elétricos que não devam ser desligados em caso de incêndio deverão conter placa com aviso referente a este fato, próximo à chave de interrupção. Poderão ser exigidos, para certos tipos de indústria ou de atividade em que seja grande o risco de incêndio, requisitos especiais de construção, tais como portas e paredes corta-fogo ou diques ao redor de reservatórios elevados de
-inflamáveis. Exercício de Alerta
-
-Os exercícios de combate ao fogo deverão ser feitos periodicamente, objetivando:
-a) que o pessoal grave o significado do sinal de alarme;
-b) que a evacuação do local se faça em boa ordem;
-c) que seja evitado qualquer pânico;
-d) que sejam atribuídas tarefas e responsabilidades específicas aos empregados;
-e) que seja verificado se a sirene de alarme foi ouvida em todas as áreas.
-Os exercícios deverão ser realizados sob a direção de um grupo de pessoas, capazes de prepará-los
-e dirigi-los, comportando um chefe e ajudantes em número necessário, segundo as características do
-estabelecimento. Os planos de exercício de alerta deverão ser preparados como se fossem para um caso
-
-Cest Segtrabalho
-
-Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas
-real de incêndio. Nas fábricas que mantenham equipes organizadas de bombeiros, os exercícios devem se
-realizar periodicamente, de preferência, sem aviso e se aproximando, o mais possível, das condições reais
-de luta contra o incêndio.
-As fábricas ou estabelecimentos que não mantenham equipes de bombeiros deverão ter alguns
-membros do pessoal operário, bem como os guardas e vigias, especialmente exercitados no correto
-manejo do material de luta contra o fogo e o seu emprego.
-
-Cest Segtrabalho
-
-Classe de Fogo Será adotada, para efeito de facilidade na aplicação das presentes disposições, a seguinte classificação de
-fogo:
-Classe A – são materiais de fácil combustão com a propriedade de queimarem em sua superfície e
-profundidade, e que deixam resíduos, como: tecidos, madeira, papel, fibras, etc.;
-Classe B – são considerados inflamáveis os produtos que queimem somente em sua superfície, não
-deixando resíduos, como óleo, graxas, vernizes, tintas, gasolina, etc.;
-Classe C – quando ocorrem em equipamentos elétricos energizados como motores, transformadores,
-quadros de distribuição, fios, etc.;
-Classe D – elementos pirofóricos como magnésio, zircônio, titânio.
-Triangulo do Fogo
-
-Cest Segtrabalho
-
-EXTINTORES
-
-Extintores Por Meio de Água: Nos estabelecimentos industriais de 50 (cinquenta) ou mais empregados,
-deve haver um aprisionamento conveniente de água sob pressão, a fim de, a qualquer tempo, extinguir os
-começos de fogo de Classe A. Os pontos de captação de água deverão ser facilmente acessíveis, e situados
-ou protegidos de maneira a não poderem ser danificados. Os pontos de captação de água e os encanamentos de alimentação deverão ser experimentados, frequentemente, a fim de evitar o acúmulo de
-resíduos.
-
-A água nunca será empregada:
-a) nos fogos da Classe B, salvo quando pulverizada sob a forma de neblina;
-b) nos fogos da Classe C, salvo quando se tratar de água pulverizada;
-c) nos fogos da Classe D;
-Os chuveiros automáticos, conhecidos como “splinklers”, devem ter seus registros sempre abertos
-e só poderão ser fechados em casos de manutenção ou inspeção, com ordem da pessoa responsável. Um
-espaço livre de pelo menos 1,00m (um metro) deve existir abaixo e ao redor das cabeças dos chuveiros, afim de assegurar uma inundação eficaz.
-
-Cest Segtrabalho
-
-Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas
-Extintores: Em todos os estabelecimentos ou locais de trabalho só devemser utilizados extintores de incêndio que obedeçam às normas brasileiras ou regulamentos técnicos do Instituto Nacional de
-Metrologia, Normalização e Qualidade Industrial – INMETRO, garantindo essa exigência pela aposição nos aparelhos de identificação de conformidade de órgãos de certificação credenciados pelo INMETRO.
-Extintores Portáteis: Todos os estabelecimentos, mesmo os dotados de chuveiros automáticos, deverão ser providos de extintores portáteis, a fim de combater o fogo em seu início. Tais aparelhos devem ser apropriados à classe do fogo a extinguir.
-· O extintor tipo “Espuma” será usado nos fogos de Classe A e B.
-· O extintor tipo “Dióxido de Carbono” será usado, preferencialmente, nos fogos das Classes B e C, embora
-possa ser usado também nos fogos de Classe A em seu início.
-· O extintor tipo “Químico Seco” usar-se-á nos fogos das Classes B e C. As unidades de tipo maior de 60 a
-150 kg deverão ser montadas sobre rodas. Nos incêndios Classe D, será usado o extintor tipo “QuímicoSeco”, porém o pó químico será especial para cada material.
-· O extintor tipo “Água Pressurizada”, ou “Água-Gás”, deve ser usado em fogos da Classe A, com
-capacidade variável entre 10 (dez) e 18 (dezoito) litros.
-· Outros tipos de extintores portáteis só serão admitidos com a prévia autorização da autoridad competente em matéria de segurança do trabalho.
-· Método de abafamento por meio de areia (balde areia) poderá ser usado como variante nos fogos das
-Classes B e D.
-· Método de abafamento por meio de limalha de ferro fundido poderá ser usado como variante nos fogos
-da Classe D
-                `,
-                2: ` <b>Módulo 2</b><br>
-                Brigada de Incêndio
-Módulo 2
-Cest Segtrabalho
-
- Prevenção e controle de Incêndios. Como responsáveis pela proteção de vidas e patrimônios, o engenheiro, o técnico de segurança ou o síndico responderão por eventuais ações judiciais. A norma ABNT NBR 12779 recomenda que mangueiras tipo 1 instaladas na indústria ou comércio até Novembro/98 sejam substituídas por mangueiras tipo 2 no menor prazo possível. Evite acidentes de trabalho. Fique atento quanto ao uso correto das uniões, seja em mangueiras novas ou em mangueiras usadas. Existem mangueiras utilizadas no comércio ou indústria com data de fabricação anterior a Setembro de 1999 empatadas com uniões de bucha curta. Para a segurança do operador, é importante realizar a sua substituição por uniões 40B ou 65B, conforme anexo C da ABNT NBR 12779. Caso o estado de uso e desgaste da mangueira seja considerável, planeje sua substituição. Sistema de Alarme Nos estabelecimentos de riscos elevados ou médios, deverá haver um sistema de alarme capaz de dar sinais perceptíveis em todos os locais da construção. Cada pavimento do estabelecimento deverá ser provido de um número suficiente de pontos capazes de pôr em ação o sistema de alarme adotado. As campainhas ou sirenes de alarme deverão emitir um som distinto em tonalidade e altura de todos os outros dispositivos acústicos do estabelecimento. Os botões de acionamento de alarme devem ser colocados nas áreas comuns dos acessos dos pavimentos. Os botões de acionamento devem ser colocados em lugar visível e no interior de caixas lacradas com tampa de vidro ou plástico, facilmente quebrável. Esta caixa deverá conter a inscrição “Quebrar em caso de emergência”. Base legal: NR-23;Art. 200 da CLT; Portaria MTb nº 290/1997 e os citados no texto. Plano de ação da brigada de incêndio e emergência.
-
-Cest Segtrabalho
-
-PLANO DE ATUAÇÃO DA
-
-BRIGADA DE EMERGÊNCIA Visando a remoção das pessoas o mais rápida possível traçamos um plano de atuação da Brigada de Incêndio e Abandono. Desta forma reunimos orientações básicas para o atendimento das diversas situações de sinistros, sempre observando os procedimentos básicos de emergência. Procedimentos Básicos Alerta: Identificada uma situação de emergência, qualquer pessoa pode alertar a Brigada de Incêndio, através dos ramal 193 , ou pelo alarme de incêndios devidamente distribuídos por toda a empresa em pontos estratégicos.A brigada de incêndio será acionada para o local do sinistro pelos sistemas:  De rádio – A Coordenação geral (SESMT) será acionada e fará o contato com os Coordenadores de Emergência (Coordenador de Incêndio e Coordenador de Abandono);  De som – através do anúncio, exemplo: Atenção Srs. Brigadistas compareçam ao Ponto de Encontro da Brigada;  De alarme de incêndio – acionado no local mais próximo do sinistro; Os componentes das brigadas de incêndio deverão atuar no combate ao sinistro. Não conhecendo o local deverão se dirigir até o ponto de encontro ou reunião para receberem orientações, enquanto os brigadistas de abandono farão à retirada organizada das pessoas. 10 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas Análise da situação: Após o alerta, a brigada deverá analisar a situação, desde o início até o final do sinistro. Havendo necessidade, acionar o Corpo de Bombeiros e apoio externo, e desencadear os procedimentos necessários, que podem ser priorizados ou realizados simultaneamente, de acordo com o número de brigadistas e os recursos disponíveis no local. Primeiros socorros: Prestar os primeiros atendimentos às possíveis vítimas, com eventual transporte e posterior socorro especializado, devendo ser, utilizado, se possível o ambulatório local. Ramal
-
-Cest Segtrabalho
-
-Ambulatório. Corte de energia: Desligar os disjuntores do quadro de distribuição elétrica do setor em que estiver ocorrendo o sinistro. Acionar a equipe de manutenção elétrica, ramal Manutenção. Abandono de área: Proceder ao abandono da área parcial ou total, quando necessário, conforme comunicação preestabelecida, transferindo para local seguro, a uma distância mínima de 100 m do local do sinistro, permanecendo até a definição final. O responsável pela ordem de abandono é o coordenador geral da Brigada de Incêndio e Abandono. As instruções abaixo devem ser ministradas a todos os colaboradores e ser fixadas em locais de fácil visualização. Procedimentos Gerais em Caso de Abandono: Orientações básicas a serem adotadas durante a execução do plano de abandono: Ao toque do alarme de abandono ou comunicado, deverão ser tomadas as seguintes providências: 1. Desligue os equipamentos elétricos; 2. Pegue somente seus pertences pessoais (de mão); 3. Dirija-se ao local pré determinado pelo plano de Abandono (sem correr, sem empurrar); 4. Mantenha a calma (evite acidentes, tumulto e pânico); 5. Quando não for funcionário, explique o que está ocorrendo, leve-o para a fila e coloque-o à sua frente; 6. Mantenha-se em silêncio; 7. Sabendo que algum funcionário tenha faltado ao trabalho, avise o coordenador da brigada; 8. Ande em fila indiana, mantendo-se em ordem; 9. Caso você esteja em um setor que não seja o seu, junte-se ao grupo desse setor; 10. Caso você esteja em um pavimento que não seja o seu, mas faz parte da brigada de abandono, procure chegar ao seu setor o mais rápido possível, levando em conta o tempo; 11. Mantenha distância de 01 braço da pessoa que estiver à sua frente; 12. Seriedade é fundamental, evite barulho desnecessário; 13. Nunca se tranque em salas ou sanitários, não tire as roupas, pois as mesmas estarão protegendo seu corpo; 14. Durante a execução do abandono não Fume! 15. Não interrompa por nenhum motivo o processo de saída;
-
-Cest Segtrabalho
-
-NÃO RETORNE às dependências do local da ocorrência; 17. Ao chegar no local do ponto de concentração pré-determinado, mantenha-se em ordem e devidamente disciplinado; 11 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas 1. Somente retorne ao seu trabalho após a liberação do coordenador geral; 2. Obedecendo as orientações da Brigada de Abandono você estará seguro e salvo, siga-as e respeite-as. Obs. 1 – caso você observe que alguém levantou o braço a sua frente na escada, é sinal que o fluxo de descida será interrompido momentaneamente; 2 – qualquer dúvida procure a Brigada de Abandono. Isolamento da área: Deve-se isolar fisicamente a área sinistrada, de modo a garantir os trabalhos de emergência e evitar que pessoas não autorizadas adentrem ao local. Investigação: Levantar as possíveis causas do sinistro e suas conseqüências e emitir relatório para discussão nas reuniões extraordinárias, com o objetivo de propor medidas corretivas para evitar a repetição da ocorrência. Observações  Com a chegada do órgão oficial competente (Corpo de Bombeiros) a brigada deve ficar a sua disposição.  Para a elaboração dos procedimentos básicos de emergência deve-se consultar o fluxograma de atividades. 1.9 Recursos Básicos para brigada A instalação e a distribuição dos equipamentos de combate a incêndio deverá obedecer ao projeto previamente aprovado junto aos órgãos competentes. A empresa poderá, visando principalmente o abandono de local em caso de sinistro, conforme os riscos de cada andar e setor, distribuir outros equipamentos e materiais discriminados a seguir:  Capacetes;  Botas;  Luvas de raspa;  Lanternas ;  Macas;  Cadeiras de rodas Identificação e certificação da Brigada Todos os brigadistas receberão:  “Boton” de identificação;  Certificação de participação do curso; 18 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas SÓLIDOS PULVERIZADOS – Partículas em suspensão no ar que se comportam como gases inflamáveis podendo provocar explosões. Normas Técnicas NBR-7505 NBR-5418 NBR-7820 NFPA-30 NFPA-69 NFPA-497 Principais Riscos  Queimam com facilidade;  Podem produzir atmosferas explosivas em locais com deficiência de ventilação;  Um derrame de líquido inflamável pode gerar um incêndio que irá se movimentar, acompanhando o desnível existente no piso.  Incêndios em líquidos normalmente são mais difíceis de serem combatidos do que em materiais sólidos, visto que é necessário extinguir o fogo toda superfície atingida. Em caso de gases, quando não é possível cortar o suprimento, o vazamento seguirá gerando maiores volumes de mistura inflamável, que fatalmente encontrará uma fonte de ignição em suas proximidades, provocando uma explosão. Meios de Proteção  Extintores portáteis e/ou sobre rodas de pó BC, quando existir somente líquidos, ou pó ABC quando é possível um incêndio em sólidos;
-
-Cest Segtrabalho
-
-Detectores automáticos de incêndio do tipo termovelocimétricos;  Sistema de hidrantes para o resfriamento e proteção de prédios e instalações vizinhas; Chuveiros automáticos (sprinklers), caso nas demais áreas exista este tipo de proteção.  Sistemas de água nebulizada para refrigeração de tanques de líquidos ou gases;  Sistemas fixos ou manuais de espuma para extinção de incêndios em líquidos, ou para sua prevenção em caso derrame;  Detecção de gases inflamáveis (interior e/ou exterior). Explosões. Exemplos de explosões. Botijão de gás: Os botijões de gás são importantes fatores de risco de acidentes na cozinha por causa dos vários acidentes causados pelo manuseio inadequado. Segue imagem abaixo de componentes básicos da instalação do botijão:
-
-Cest Segtrabalho
-
-Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas Armazenar Devemos observar alguns critérios para a armazenagem segura dos botijões de gás:  Não instalar nunca os botijões em compartimentos fechados e sem ventilação, como por exemplo: armários, gabinetes, vãos de escada, porões, dentre outros; em caso de vazamento o gás não se acumulará. Armazenar sempre em locais ventilados.  Não deixar os botijões expostos ao sol e nem à chuva. Troca de botijões  Confira se todos as bocas do fogão estão desligadas.  Não pode haver fonte de calor (velas, incensos, cigarros acesos) perto do local da troca de botijão. Qualquer faísca basta para causar uma explosão.  Retire o lacre de segurança do botijão segundo as instruções da etiqueta.  Não use ferramentas na operação. Isso pode danificar o botijão ou as peças de conexão.  Confira periodicamente o prazo de validade da mangueira e do registro do fogão.  Depois de instalar, passe espuma de sabão na ligação entre a válvula e o registro. Se surgirem bolhas, há vazamento. Neste caso, instale novamente. Se o vazamento não parar, ligue imediatamente para a Empresa credenciada.  Não tente improvisar utilizando cera, fita isolante, massas, etc. 
-
- 
-
-Cest Segtrabalho
-
-É proibido passar a mangueira por trás do fogão.  Certifique-se que todos os botões dos queimadores estão desligados e que não há a presença de qualquer tipo de fogo, proveniente de velas, fósforos, isqueiros ou cigarros acesos.  Feche o registro de gás;  Retire o lacre do botijão cheio;  Retire o regulador do botijão vazio; 20 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas  Segure o bico do regulador na posição vertical e encaixe-o na válvula do botijão cheio;  Gire a borboleta do regulador para a direita, até ficar firme. O rosqueamento deve ser feito somente com as mãos. Nunca martele ou aperte com ferramentas, pois em caso de vazamento ou de fogo, você terá de desenroscá-lo para extinguir o princípio do incêndio.  Evite inclinar o regulador para rosqueá-lo, mantenha-o sempre na posição vertical.  Verifique o estado do botijão ao recebê-lo. Se houver dúvidas quanto ao seu peso ou qualidade, aproveite a presença do entregador e peça para trocá-lo. O botijão não pode estar amassado, enferrujado ou apresentar qualquer outro tipo de danificação.  – Nunca coloque os botijões em compartimentos fechados e sem ventilação, como armários, gabinetes, vãos de escada e porões. Mantenha-os em local ventilado.  – Nunca instale o botijão próximo a ralos ou grelhas de escoamento de água. Por ser mais pesado que o ar, o gás pode se infiltrar em seu interior e explodir.  – Ao comprar o regulador de pressão e a mangueira, verifique se eles têm gravada a identificação do Inmetro. Não use outro tipo de material.  – Ao sair de casa, feche o registro de gás e nunca deixe panela no fogo aceso.  – Não permita que as crianças tenham acesso ao fogão.  – Não coloque cortinas, panos de prato ou outros materiais que possam pegar fogo junto ao fogão ou sobre o botijão.  – Não tente eliminar vazamentos de maneira improvisada.
-
-     
-
-                2 – NR 20 Básico (Integração)
-
- 
-
-Prevenção de Risco em Produtos Químicos Perigosos
-
- CONCEITOS GERAIS RELACIONADOS COM PRODUTOS QUIMÍCOS
-
-Todas as atividades que envolvam manuseio, transporte e movimentação interna e armazenamento de produtos químicos perigosos em qualquer estado físico (sólido, líquido ou gasoso).
-
-   Não se aplica ao manuseio, transporte interno e armazenamento de explosivos, materiais radioativos, produtos alimentícios e medicamentos.
-
-   OBJETIVO: Estabelecer requisitos para a execução da atividade crítica envolvendo o manuseio de “Produtos Químicos Perigosos” com o propósito de preservar a vida das pessoas, assegurando a integridade física e protegendo a saúde.
-
-CLASSES E TOXIDADES DE PRODUTOS QUÍMICOS PERIGOSOS
-
- 
-
-Substância química (produto químico): é todo o agente que contém uma atividade potencial intrínseca, capaz de interferir em um sistema biológico levando a um dano ou lesão, quando absorvido pelas diversas vias de penetração;
-
- 
-
-Produto perigoso: É todo aquele que pode ter o potencial de acarretar danos às pessoas, ao meio ambiente ou à comunidade, quer em um acidente envolvendo perda de controle ou em atividades habitualmente controladas (por exemplo: armazenagem, manuseio, produção, transporte, reciclagem e disposição) Os produtos perigosos incluem-se em uma das classes abaixo listadas:
-
-Classe 1 – Explosivos;
-Classe 2 – Gases comprimidos – liquefeitos;
-Classe 3 – Líquidos inflamáveis;
-Classe 4 – Sólidos inflamáveis;
-Classe 5 – Substâncias oxidantes – peróxidos orgânicos;
-Classe 6 – Substâncias tóxicas – substâncias infectantes;
-Classe 7 – Materiais radioativos;
-Classe 8 – Corrosivos;
-Classe 9 – Substâncias perigosas diversas.
-Sinalização
-
-NUMERAÇÃO ONU – identificação numérica dos produtos perigosos da Tabela de Produtos Perigosos da Resolução 420 da ANTT;
-NUMERO DE RISCO – Os números que indicam o tipo e a intensidade do risco são formados por dois ou três algarismos. A importância do risco é registrada da esquerda para a direita. Os algarismos que compõem os números de risco têm o seguinte significado:
-2
-
-Emissão de gás devido a pressão ou a reação química;
-
-3
-
-Inflamabilidade de líquidos (vapores) e gases, ou líquido sujeito a auto-aquecimento
-
-4
-
-Inflamabilidade de sólidos, ou sólidos sujeitos a auto-aquecimento;
-
-5
-
-Efeito oxidante (favorece incêndio);
-
-6
-
-Toxicidade;
-
-7
-
-Radioatividade;
-
-8
-
-Corrosividade;
-
-9
-
-Risco de violenta reação espontânea.
-
-A letra “X” antes dos algarismos significa que a substância reage perigosamente com água.
-A repetição de um número indica, em geral, aumento da intensidade daquele risco específico.
-
-Quando o risco associado a uma substância puder ser adequadamente indicado por um único número, este será seguido por zero (0). O anexo 12.6 possui uma relação dos números de risco e seus significados.
-
-PAINEL DE SEGURANÇA – Retângulo de cor alaranjada, indicativo de transporte terrestre de produtos perigosos. Ver anexo 8.2.
-Figura 2 – Exemplo de Painel de Segurança
-
-PERIGO – Uma fonte ou uma situação com potencial para provocar danos em termos de lesão, doença, dano à propriedade, dano ao meio ambiente ou uma combinação destes.
-PONTO DE FULGOR – É a menor temperatura na qual um líquido libera vapor ou gás em quantidade suficiente para formar uma mistura inflamável. Para fins de apuração do ponto de fulgor, entenda-se a quantidade de gás ou vapor misturada com o ar atmosférico suficiente para iniciar uma inflamação em contato com uma chama (isto é, a queima abrupta do gás ou vapor), sem que haja a combustão do líquido emitente. Outro detalhe verificado é que, ao se retirar a chama, acaba a inflamação (queima) da mistura. Trata-se de dado importante para classificação dos produtos combustíveis, em especial no que tange à segurança e aos riscos de transporte, armazenamento e manuseio.
-RÓTULO DE RISCO – Rótulo com a forma de um quadrado apoiado sobre um dos seus vértices (forma de um losango/diamante) que apresenta símbolos, figuras e/ou expressões emolduradas, referentes à classe/subclasse do produto químico/perigoso. Veja abaixo na figura 1 exemplo de rótulo de risco de materiais pertencentes às classes 2 e 3.
-Figura 1 – Exemplo de Rótulo de Risco
-                `,
-                3: ` <b>Módulo 3</b><br>
-                Brigada de Incêndio
-Módulo 3
-SINALIZAÇÃO LOCAL NAS ÁREAS
-Tanques, vasos, reatores devem ser sinalizados com o nome do produto. Tubulações e seus pontos de conexões devem ser sinalizados com nome do produto e sentido de transporte do fluído.
-
-A sinalização deve atender no mínimo aos seguintes requisitos:
-
-duráveis no ambiente onde serão utilizados (resistentes à umidade, ambiente corrosivo e produtos químicos);
-
-padronizados em relação a cor, forma, tamanho, tipo e que sejam de fácil identificação, conforme definidas na NR-26 – Sinalização de Segurança.
-
-SIMBOLOGIAS DE RISCO
- 
-A Portaria do Ministério dos Transportes número 204, padroniza a sinalização dos produtos químicos perigosos de acordo com suas classes e subclasses, cujas simbologias de risco e modelos dos elementos indicativos de risco são apresentados no anexo I, a seguir.
-
-Os numerais que fazem parte das simbologias apresentadas nas figuras devem medir cerca de 30 mm de altura e cerca de 5 mm de largura (para um rótulo medindo 100 mm x 100 mm).
-
-Classe 1 – Explosiva
-Classe 2 – Gases
-Classe 3 – Líquidos inflamáveis
-Classe 4 – Sólidos inflamáveis; Substâncias sujeitas a combustão espontânea; Substâncias  que, em contato com a água, emitem gases inflamáveis
-Classe 5 – Substâncias oxidantes e peróxidos orgânicos
-Classe 6 – Substâncias tóxicas (venenosas) e substâncias infectantes
-Classe 7 – Materiais radioativos
-Classe 8 – Corrosiva
-Classe 9 – Substâncias perigosas diversas
-Explosivo: substância ou mistura de substâncias, sólida ou líquida capaz de, por si mesma, através de reação química, produzir gás à temperatura, pressão e a uma velocidade tais que possam causar danos a sua volta;
-
- 
-
-Gases comprimidos-liquefeitos: gases dissolvidos sob pressão ou altamente refrigerados;
-
-Inflamável: substância sujeita à combustão espontânea e que, em contato com a água, emite gases inflamáveis;
-
-Oxidante: substância que, embora não seja combustível, pode, geralmente por liberar oxigênio, causar ou contribuir para a combustão de outros materiais;
-
-Tóxico: substância capaz de provocar lesões graves, danos à saúde humana ou a morte, se inalada, ingerida ou entrar em contato com a pele;
-
-Infectante: substância que contém microorganismos que provocam, ou há suspeita de que possam provocar, doenças em seres humanos e/ou animais;
-
-Radioativo: que tem radioatividade, propriedade que têm certos átomos de emitir espontaneamente partículas, por efeito de uma instabilidade dos seus núcleos;
-
-Corrosivo: substância que, por ação química, causa severos danos quando em contato com tecidos vivos ou, em caso de vazamento, danificam ou mesmo destroem outras cargas ou o veículo utilizado no transporte;
-
- 
-
-FISPQ: Ficha de Informações de Segurança de Produto Químico;
-
- 
-
-Resíduos sólidos: resíduos no estado sólido e semi-sólido, que resultam de atividades de origem industrial, doméstica, hospitalar, comercial, agrícola, de serviços e de varrição. Ficam incluídos nesta definição os lodos provenientes de sistemas de tratamento de água, aqueles gerados em equipamentos e instalações de controle de poluição, bem como determinados líquidos cujas particularidades tornem inviável o seu lançamento na rede pública de esgotos ou corpos de água, ou exijam para isso soluções técnica e economicamente viáveis em face à melhor tecnologia disponível;
-
- 
-
- 
-
-Equipamentos de Proteção Individual – EPI: são equipamentos, de uso estritamente pessoal, utilizados para prevenir e/ou minimizar acidentes (botas, luvas, protetores faciais, etc). São regulamentados pela Portaria 3214-NR-6 do Ministério do Trabalho e Emprego de 08/06/1978, que prevê a distribuição gratuita desses equipamentos, competindo ao trabalhador usá-los e conservá-los;
-
- 
-
-Equipamentos de Proteção Coletiva – EPC: são equipamentos que, através da utilização de diferentes métodos e processos visam à eliminação, redução ou controle da dispersão, intensidade ou quantidade do agente nocivo e/ou condição de risco. Ex: sistemas de exaustão e/ou ventilação, filtros, etc;
-
- 
-
-Carga: tudo aquilo que é ou pode ser objeto de transporte;
-
- 
-
-Carga a granel: produto transportado sem qualquer embalagem, contido apenas pelo equipamento de transporte, seja ele tanque, vaso, caçamba ou contêiner;
-
- 
-
-Fornecedor: para fins deste procedimento entende-se como fornecedor o responsável pelo produto perigoso adquirido, desde a venda até a entrega do produto no CDM;
-
- 
-
-Batedor: veículo com sinalização de alerta acionado, que deverá acompanhar o trajeto da carga de produtos perigosos dentro do CDM.
-
-RISCOS ASSOCIADOS A CADA CLASSE
-
-   Periculosidade de um resíduo: característica apresentada por um resíduo que, em função de suas propriedades físicas, químicas ou infecto-contagiosas, pode apresentar:
-
-– risco à saúde pública, provocando mortalidade, incidência de doenças ou acentuando seus índices;
-
-– riscos ao meio ambiente, quando o resíduo for gerenciado de forma inadequada.
-
-– ou uma das seguintes características: inflamabilidade, corrosividade, reatividade, toxicidade, patogenicidade;
-
-Em caso de emergência durante as atividades de manuseio de produtos químicos perigosos, deve ser acionado o Plano de Emergência local, seguindo recomendações especificas de comunicação e primeiro atendimento conforme instrução definida.
-
-    Em caso de contato de produtos químicos com a pele/olhos, lave com água abundante, utilizando, se necessários chuveiros de segurança e lava-olhos e, procure imediatamente o Serviço Médico. Lembre-se que só um médico poderá avaliar a gravidade da lesão, portanto mesmo que para você ou outras pessoas o contato com o produto químico tenha sido insignificante, é necessário uma avaliação médica para sua própria segurança e bem-estar.
-
-Em áreas onde não possuam contenção, manter areia próxima ao manuseio de reagentes para conter vazamentos ou derramamentos; Isole a área e comunique a todos os usuários do laboratório;
-
-Proteja-se com os EPI’s indicados para casos de emergência; Permita a ventilação e a exaustão do ambiente;
-
-Providencie a limpeza do local atendendo, conforme o produto derramado, aos procedimentos recomendados em PRO’s específicos e Fichas de segurança dos produtos (FISPQ);
-
-Para o caso de derramamento de reagente sólido, recolhê-lo com auxílio de uma pá, para um recipiente limpo e seco e dar a devida destinação.
-
-Recomenda-se que cada área tenha PGS’s específicos para casos de derramamento e outras emergências, de acordo com os produtos utilizados. Providências rápidas e corretas minimizam as conseqüências.
-
-Situações de exposição a gases, vapores, névoas e inflamáveis
-Toda tarefa que resulte na liberação de gases, vapores e névoas de produtos químicos deverá ser executada sob capelas ou coifas dotadas de sistema de exaustão eficiente:
-
-Bombas de vácuo liberam gases tóxicos e devem, portanto, ser instaladas em local de pouca circulação e na parte externa do laboratório se necessário;
-
-Procedimentos especiais devem ser adotados em oficinas de manutenção onde haja atividades que resultem na emissão de fumos metálicos ou que utilizem “sprays” ou jatos de tinta a base de ar comprimido.
-
-RECONHECIMENTO E CONTROLE DOS RISCOS
-
-Manter as fichas de informação de segurança dos produtos químicos perigosos atualizadas e disponíveis nos locais de uso (operação, armazenagem e manutenção), no setor de segurança e no serviço de saúde.
-
-O manuseio, transporte e armazenamento de produtos químicos perigosos somente devem ser realizados por pessoas capacitadas, seguindo as orientações das respectivas fichas de informação de segurança;
-
-Em caso de fracionamento de produtos químicos perigosos, devem ser utilizadas embalagens apropriadas, conforme orientações do fabricante ou de profissional habilitado.
-
-Os produtos químicos perigosos devem ser mantidos em seus tanques ou em suas embalagens permanentes ou temporárias com rótulos que explicitem o nome do produto, as características perigosas dos mesmos na língua pátria e o Diamante de Hommel.
-
-É proibida a realização da atividade sob o efeito de álcool, substâncias psicoativas ou medicamentos que causem distúrbios do sistema nervoso central.
-
-Devem ser adquiridos somente produtos químicos de fornecedores qualificados ou homologados, aptos a fornecerem o produto especificado desde que o produto não conste da listagem de substâncias químicas proibidas (Anexo 2 PGS0027-DIAM).
-
-Os critérios de aprovação para aquisição de produtos químicos devem privilegiar aqueles que apresentem menor risco à saúde e segurança.
-
-Todos os empregados expostos a produtos químicos perigosos deverão ser devidamente treinados para que as atividades envolvendo estas substâncias sejam realizadas de forma segura. Caso necessário, procedimentos detalhados deverão ser adotados nas áreas para garantir a segurança operacional e qualidade da tarefa.
-
-Antes de iniciar a atividade os operadores deverão consultar a Identificação de Perigos e Danos e Classificação de Riscos, bem como o Procedimento Operacional específico da atividade. Caso seja uma atividade nova ou os documentos sejam insuficientes para a execução da atividade em segurança, o operador deverá emitir a respectiva Análise Preliminar de Tarefa – APT;
-
-MANUSEIO E USO DE PRODUTOS QUÍMICOS
-
-    Todo o empregado habilitado para realizar a atividade critica de manuseio de produtos químicos perigosos, devera portar identificação. Esta identificação será emitida pela área de segurança da Vale e somente poderá ser obtido pelo empregado, se atender aos pré-requisitos de saúde e capacitação
-
-    Realizar exames médicos para comprovar a capacidade laboral dos trabalhadores para atividades que envolvam o manuseio e o armazenamento de produtos químicos perigosos. Os exames médicos devem considerar os seguintes aspectos críticos, conforme avaliação ambiental e programa de saúde ocupacional:
-
-indicador biológico para o produto químico específico (quando existente);
-prova de função de órgão alvo (hepático, renal, medula óssea, sistema nervoso, respiratório, auditivo) para os produtos químicos que não possuem indicador biológico específico;
-sistema nervoso (visão – acuidade e diferenciação de cores).
-   Esses exames devem fazer parte do Programa de Saúde Ocupacional.
-
-Os profissionais que executam atividades que envolvam manuseio, transporte interno e armazenamento de produtos químicos perigosos devem realizar curso de Prevenção de Riscos em Produtos Químicos.
-
-.
-
-ARMAZENAMENTO, TRANSPORTE, TRANSFERÊNCIA E DESCARTE
-
-Os condutores de veículos de transporte de produtos químicos perigosos devem realizar curso de Direção
-
-Preventiva.
-
-Todo produto químico perigoso (puro, mistura, natural ou sintético) deve possuir ficha de informação de segurança na língua pátria, como condição de aquisição, ingresso e uso, mesmo que temporário e que atenda aos seguintes requisitos:
-
-a) identificação do produto e fornecedor;
-b) composição e informações sobre os ingredientes perigosos;
-c) propriedades físico-químicas;
-d) estabilidade e reatividade;
-e) compatibilidade;
-f) identificação dos perigos e riscos de Saúde e Segurança;
-g) procedimentos de primeiros socorros;
-h) procedimentos de emergência (combate a incêndio, derramamento ou vazamento acidental);
-i) manuseio e estocagem;
-j) controle da exposição/proteção pessoal
-l) informações toxicológicas;
-m) informações eco toxicológicas;
-n) informações sobre o descarte;
-o) informações sobre transporte.
-Observação:
-
-Caso a ficha de informação de segurança não seja fornecida na língua pátria na aquisição do produto, a mesma deverá ser traduzida antes do ingresso nas instalações da Vale.
-
-As Fichas de Informações de Segurança de Produto Químico (FISPQ) devem ser disponibilizadas para empregados VALE e contratados em local de fácil acesso. Responsáveis por laboratórios deverão providenciar tais fichas que, normalmente são fornecidas pelos próprios fabricantes dos produtos químicos adquiridos. Estas fichas são importantes para assegurar que produtos químicos sejam manuseados e estocados de forma segura
-
-A área de meio ambiente mantém um inventário atualizado dos produtos químicos perigosos estocados pelas áreas usuárias, com as seguintes informações: nome do produto, locais de armazenamento, quantidade máxima armazenada e fabricante. No caso da aquisição de novo produto químico perigoso que não conste do inventário o responsável pela aquisição deverá informar à área de meio ambiente para que o inventário seja atualizado.
-
-RÓTULAGEM DE PRODUTOS QUÍMICOS
-
-Todos os frascos de produtos químicos perigosos, com rótulo na língua pátria, devem ter o seu rótulo original preservado quando utilizado na sua forma concentrada. No caso de produtos químicos perigosos importados, cujo rótulo não esteja na língua pátria, o mesmo deverá ser traduzido e afixado no frasco juntamente com o rótulo original. A estes rótulos (original e traduzido) deverá ser acrescentado o Diamante de Hommel;
-
-No caso de preparo de soluções à partir destes produtos, as soluções devem ser identificadas com no mínimo, nome do produto, concentração da solução, data da preparação e com o diamante de Hommel. Informações adicionais (ex. prazo de validade) poderão constar na identificação;
-
-Resíduos perigosos devem ser rotulados com no mínimo as informações: especificação do resíduo, número de ordem Vale, classe do resíduo, área de origem e o Diamante de Hommel.
-
-Os rótulos devem ser de fácil visibilidade; É proibido receber, guardar ou manusear produtos químicos em embalagens sem identificação;
-
-Responsáveis por laboratórios devem assegurar que as identificações não sejam removidas ou danificadas e caso isto ocorra, as identificações devem imediatamente ser substituídas;
-
-Nota: frascos contendo misturas ou subprodutos devem ser identificados. Se no local existe grande quantidade de frascos com o mesmo material em um armário, refrigerador, chapa, bandeja ou outro, uma etiqueta geral deve ser afixada no local.
-
- ARMAZENAMENTO DE PRODUTOS QUÍMICOS
-
-É proibido guardar produtos químicos em embalagens sem identificação e fora de locais específicos de estocagem;
-
-O acesso aos estoques deve ser restrito e controlado;
-
-É importante que os produtos químicos sejam separados segundo as suas características inerentes e suas incompatibilidades; produtos incompatíveis devem ser armazenados a uma distância mínima de 1,0 m;
-
-Dependendo das dimensões do estoque e do espaço disponível, a segregação poderá ser feita através de estantes seguras (fixadas no piso ou nas paredes e com prateleiras reforçadas), e neste caso recomenda-se:
-
-evitar armazenar reagentes em lugares altos de difícil acesso, utilizar estantes com altura máxima de 1,80m;
-colocar os frascos mais pesados nas prateleiras inferiores;
-distribuir ácidos e bases conforme a “força relativa”, isto é, mais fracos acima e mais fortes embaixo;
-agrupar os inertes de modo a facilitar sua localização;
-colocar reagentes incompatíveis com água em estantes situadas longe da tubulação de água;
-O local de estocagem deve ser amplo e com ventilação (natural ou forçada).
-
-Não estoque líquidos voláteis em locais que recebam luz;
-Produtos que formam peróxidos quando expostos ao ar não devem ser estocados por longo tempo.
-É recomendável isolamento ou confinamento para produtos inflamáveis, explosivos, cancerígenos ou com alta toxicidade.
-Manuseio de produtos químicos
-
-Em locais de manuseio de produtos químicos é expressamente proibido fumar, ingerir alimentos ou bebidas;
-
-As áreas de manuseio de produtos químicos são de acesso restrito. Visitantes autorizados somente poderão ter acesso às dependências dos laboratórios acompanhados de responsáveis;
-
-Todos que manuseiam produtos químicos devem conhecer a localização de chuveiros de segurança, lava-olhos e extintores de incêndio;
-
-É obrigatória a utilização de EPI’s em locais onde haja manuseio de produtos químicos. Recomenda-se o uso de placas de sinalização indicando os EPI’s obrigatórios de cada área/laboratório;
-
-Antes de iniciar uma atividade que envolva o manuseio de produtos químicos, verifique o funcionamento dos equipamentos a serem utilizados, organize vidrarias, produtos químicos e EPI’s necessários e certifique-se de que não há dúvidas quanto à tarefa a ser executada. Em caso de dúvida, confira o procedimento da atividade, verifique as fichas de segurança dos produtos (FISPQ) ou procure o Responsável pela área.
-
-Não inicie uma tarefa envolvendo produtos químicos sem antes conhecer quais os procedimentos a serem adotados em caso de acidentes ou derramamentos;
-
-Leia atentamente os rótulos dos frascos dos produtos antes de utilizá-los, pois neles há informações importantes para o manuseio seguro;
-
-Em função da toxicidade descrita na ficha de segurança específica do reagente, manuseá-lo em capela. Se for um reagente volátil, sempre faça a operação em capela;
-
-Inspecionar visualmente as condições das embalagens dos reagentes antes de manuseá-los, alguns reagentes geram gases, estufam as embalagens e podem projetar no executante quando abertos.
-
-Certifique-se quanto ao funcionamento do sistema de exaustão da capela. Não execute a tarefa caso este não esteja funcionando e avise o Responsável pela área/laboratório;
-
-Evite derramar produtos químicos. Caso isto ocorra, adote imediatamente os procedimentos necessários;
-
-Não acumule vidrarias, produtos e resíduos em bancadas e pias. Mantenha bancadas sempre limpas; Não pipete líquidos com a boca mesmo que estes sejam inertes. Utilize a pêra de borracha;
-
-Tenha especial atenção às operações em que seja necessário aquecimento, pois este potencializa algumas reações químicas;
-
-Em caso de falta d’água todas as tarefas que envolvam manuseio de produtos químicos deverão ser interrompidas;
-
-Em caso de falta de energia elétrica, locais que necessitam de exaustão deverão ser abandonados. Os trabalhos só deverão ser retomados 15 minutos após a normalização do funcionamento da exaustão;
-
-Não transporte frascos de produtos químicos se as mãos ou o frasco estiverem molhados. Nunca transporte um frasco de produto químico pelo dispensador;
-
-O transporte de reagentes em volumes superiores a 10 litros deve ser feito em carrinho. Reagentes em menor volume devem ser transportados em recipientes adequados, bandeja plástica, caixa de madeira com alça ou similar.
-
-Toda vez que manusear produtos químicos após o manuseio lave a luvas, seque e tire as luvas de forma a evitar contato com possíveis resíduos químicos e lave bem as mãos com água e sabão;
-                `,
-                4: ` <b>Módulo 4</b><br>
-                Brigada de Incêndio
-Módulo 4
-Descarte de resíduos
-
-Recomenda-se a existência de procedimentos de descarte de resíduos locais, Os mesmos resíduos poderão ter destinos diferentes em cada área, considerando as diferenças de instalação e infra-estrutura dos laboratórios;
-
-Produtos químicos com validade vencida, contaminados ou fora de uso deverão ser devidamente identificados, embalados e acompanhados da FISPQ. Estes produtos terão o destino final providenciado conforme orientações definidas pela gerência de meio ambiente. Todos os resíduos deverão ser descartados conforme as Normas de Segurança e Meio Ambiente da VALE;
-
-Resíduos gasosos tóxicos ou perigosos só poderão ser lançados na atmosfera por meio de sistema de exaustão com filtros ou lavadores de gases, exceto para os casos em que medições realizadas não apontem a necessidade de filtros ou lavadores de gases.
-
-Resíduos gasosos não-tóxicos ou não perigosos poderão ser lançados na atmosfera; Evite mistura de resíduos e, quando for necessário, observe a compatibilidade química.
-
-INTERPRETAÇÃO DO DIAMANTE DE HOMMEL
-
-É uma simbologia que indica todos os riscos envolvendo o produto químico em questão.
- 	 	 	 
- 	 	 	 
- 
-FICHA DE INFORMAÇÃO DE SEGURANÇA DE PRODUTOS QUÍMICOS
-
-A FISPQ (Ficha de Informação de Segurança de Produto Químico) é regulada pela NBR 14725 da ABNT. Esta deve ser entregue ao cliente que adquire o produto perigoso. Fornece informações sobre vários aspectos desses produtos químicos (substâncias ou preparados) quanto à proteção, à segurança, à saúde e ao meio ambiente. A FISPQ fornece, para esses aspectos, conhecimentos básicos sobre os produtos químicos, recomendações sobre medidas de proteção e ações em situação de emergência. Em alguns países, essa ficha é chamada Material Safety Data Sheet –  MSDS. Legislações que fazer parte da NBR 14725:  Resoluções 11/88 e 12/89 do CONMETRO: Regulamentação Metrológica e Quadro Geral de Unidades de Medida. Decreto 2657 de 03/07/98: Promulga a Convenção 170 da OIT, relativa à Segurança na Utilização de Produtos Químicos no Trabalho
-
-MODELO DE FISPQ (ESTUDO DIRIGIDO COM OS ALUNOS)
-
- 
-
-1 – IDENTIFICAÇÃO DO PRODUTO E DA EMPRESA
-
-Nome do produto:                                                        G.L.P.
-
-Código interno de identificação:                                   Pb0025.
-
-Nome da empresa:                                                      Refap S/A
-
-Endereço:                                                                    Av. Getúlio Vargas, 11001.
-
-Telefone:                                                                     415-2080
-
-2 – COMPOSIÇÃO E INFORMAÇÃO SOBRE OS INGREDIENTES.
-
->>> PREPARADO
-
-Nome químico comum ou nome genérico:                  PROPANO E BUTANO
-
-Sinônimos:                                                                  Gás de cozinha, gás liquefeito de petróleo.
-
-Registro CAS:                                                              68476-85-7.
-
-Ingredientes que contribuam                                       Propano (CAS 74-98-6): 40-60 % (v/v);
-
-para o perigo:                                                              Butano (CAS 106-97-8): 40-60 % (v/v);
-
-                                                                                     Etano (CAS 74-84-0), e mais leves: ax. 15% (v/v);
-
-                                                                                     Pentano (CAS 109-66-0), e mais pesados: 0,5 – 2,0 % (v/v).
-
-3 – IDENTIFICAÇÃO DE PERIGOS
-
-PERIGOS MAIS IMPORTANTES
-
-– Perigos físicos e químicos:                                        Gás inflamável.
-
-– Perigos específicos:                                                  Produto inflamável e asfixiante.
-
-EFEITOS DO PRODUTO
-
-– Efeitos adversos à saúde humana:                           Produto asfixiante.
-
-– Principais sintomas:                                                  A inalação pode causar tonteira.    
-
-4 – MEDIDAS DE PRIMEIROS SOCORROS
-
-Inalação:                                                                     Remover a vítima para local arejado. Se a vítima não estiver respirando, aplicar respiração artificial. Se a vítima estiver respirando, mas com dificuldade, administrar oxigênio a uma vazão de 10 a 15 litros / minuto. Procurar assistência médica imediatamente, levando o rótulo do produto, sempre que possível.
-
-Contato com a pele:                                                 Retirar imediatamente roupas e sapatos contaminados. Lavar a pele
-
-com água em abundância, por pelo menos 20 minutos,   preferencialmente sob chuveiro de emergência. Procurar assistência médica imediatamente, levando o rótulo do produto, sempre que possível.
-
-Contato com os olhos:                                             Lavar os olhos com água em abundância, por pelo menos 20 minutos, mantendo as pálpebras separadas. Usar de preferência um lavador de lhos. Procurar assistência médica imediatamente, lavador de olhos. Procurar assistência médica imediatamente, levando o rótulo do produto, sempre que possível.
-
-Notas para o médico:                                                 Asfixiante simples. Ingestão não se aplica (produto gasoso).
-
-5 – MEDIDAS DE COMBATE A INCÊNDIO
-
-Meios de extinção apropriados:         Neblina d´água, pó químico e dióxido de carbono (CO2).
-Perigos específicos:                                                  Pode inflamar-se com o calor, fagulhas ou chamas. Vapores podem deslocar-se até uma fonte e ignição e provocar retrocesso de chamas. Manter-se longe dos tanque.
-
-Métodos especiais:                                                   Remover os recipientes da área de fogo, se isto puder ser feito sem risco. Resfriar com neblina d´água, os recipientes que estiverem expostos ao fogo, utilizando dispositivo manejado à distância, mesmo após a extinção do fogo. Se possível, combater a favor do vento. Não extinguir o fogo antes de estancar o vazamento. Em caso de fogo intenso em áreas de carga, usar mangueiras com suporte manejadas à distância ou canhão monitor. Se isso não for possível, abandonar a área e deixar queimar.
-
-Proteção dos bombeiros:                                         Ventilação local exaustora ou geral diluidora (com renovação de ar) para manter a exposição abaixo do Limite de Tolerância.
-
-                                                                                     Em ambientes fechados, usar equipamento de resgate com suprimentos de ar.
-
- 
-
-6 – MEDIDAS DE CONTROLE PARA DERRAMAMENTO OU VAZAMENTO
-
-Precauções pessoais
-
-– Remoção de fontes de ignição:                                 Eliminar todas as fontes de ignição, impedir centelhas, fagulhas, chamas e não fumar na área de risco. Isolar o escapamento de todas as fontes e ignição.
-
-– Controle de poeira:                                                    Não se aplica (produto gasoso).
-
-– Prevenção da inalação e do contato                         Usar botas, roupas e luvas impermeáveis, óculos de segurança
-
- com a pele, mucosas e olhos                                     herméticos para produtos químicos e proteção respiratória adequada.
-
-Precauções ao meio ambiente:                                Estancar o escapamento se isto puder ser feito sem risco.
-
-Métodos para limpeza
-
-– Recuperação:                                                            Não se aplica (produto gasoso).
-
-– Neutralização:                                                           Diluir com o vapor ou neblina d´água evitando permanecer junto à nuvem de gás.
-
-Nota:                                                                           Contactar o órgão ambiente local, no caso de vazamento ou contaminação de águas superficiais, mananciais ou solos.
-
-7 – MANUSEIO E ARMAZENAMENTO
-
-MANUSEIO
-
-Medidas técnicas:                                                      Providenciar ventilação local exaustora onde os processos assim o exigem. Todos os elementos condutores de sistema em contato com o produto devem ser aterrados eletricamente. Usar ferramentas anti-faiscantes. 
-
-– Prevenção da exposição do trabalhador:                  Utilizar equipamentos de proteção individual (EPI) para evitar o contato direto com oproduto.
-
-Orientações para manuseio seguro:                       Manipular respeitando as regras gerais de segurança e higiene industrial.
-
-ARMAZENAMENTO
-
-Medidas técnicas:                                                      O local de armazenamento deve ter o piso, isento de materiais combustíveis e com dique de contenção para reter o produto em caso de vazamento.
-
-Condições de armazenamento
-
-– Adequadas:                                                               Armazenar em esferas pressurizadas ou tanques refrigerados. Em local bem ventilado, à temperatura ambiente, sob pressão de 15 kgf/cm2, distante de fontes de ignição.
-
-Produtos e materiais incompatíveis: Pode reagir com agentes oxidantes.
-8 – CONTROLE DE EXPOSIÇÃO E PROTEÇÃO INDIVIDUAL
-
-Medidas de controle de engenharia:                                     Manipular o produto em local com boa ventilação natural ou mecânica, de forma a manter a concentração de vapores inferior ao Limite de Tolerância.
-Parâmetros de controle
-
-– Limites de exposição ocupacional:                           
-
-– Valor limite (Brasil, Portaria MTb):                             Butano:            Limite de tolerância – média ponderada (48 h/semana)= 1090 mg/m3 (470 ppm).
-
-                                                                                                              Limite de tolerância – valor máximo = 735 mg/m3 (588 ppm).
-
-                                                                                                              Grau de insalubridade = médio.
-
-– Valor limite (EUA, ACGIH):                                        Butano:            TLV/TWA: 800 ppm
-
-                                                                                     GLP: TLV/TWA: 1000 ppm.
-
-– Valor limite (EUA, NIOSH):                                       Butano:            IDLH= 19.000 ppm.
-
-                                                                                     GLP: IDLH= 19.000 ppm.
-
-                                                                                     Propano:          IDLH= 19.000 ppm.
-
-Equipamento de Proteção Individual
-
-– Proteção respiratória:                                                Em baixas concentrações, usar respirador com filtro químico para vapores orgânicos. Em altas concentrações, usar equipamento de respiração autônomo ou conjunto de ar mandado.
-
-– Proteção das mãos:                                                  Luvas de PVC em atividades de contato direto com o produto.
-
-– Proteção dos olhos:                                                  Nas operações onde possam ocorrer projeções ou respingos, recomenda-se o uso de óculos de segurança ou protetor facial.
-
-– Proteção da pele e do corpo:                                    Uso de calças e mangas compridas para prevenir queimaduras por baixa temperatura.
-
-Precauções especiais:                                              Manter chuveiros de emergência e lavador de olhos disponíveis nos locais onde haja manipulação do produto.
-
-Medidas de higiene:                                                  Higienizar roupas e sapatos após o uso. Métodos gerais de controle utilizados em Higiene Industrial devem minimizar a exposição ao produto. Não comer, beber ou fumar ao manusear produtos químicos. Separar as roupas de trabalho das roupas comuns.
-
-9 – PROPRIEDADES FÍSICO-QUÍMICAS
-
-Aspecto
-– Estado físico:                                                             Gasoso
-
-– Cor:                                                                            Incolor
-
-– Odor:                                                                         Característico
-
-Temperaturas específicas
-
-– Ponto de ebulição:                                                    2 ºC (G.L.P.); -42,5 ºC (propano);
-
-Temperatura de auto ignição:                                  Butano:            405°C
-
-                                                                                     Propano:          466°C
-
-Densidade de vapor:                                                 Butano:            2,046
-
-Propano:          1,56
-
-Densidade:                                                                 0,5 – 0,6
-
-Solubilidade
-
-– Na água:                                                                    Insolúvel
-
-– Em solventes orgânicos:                                           Bastante solúvel
-
-Parte volátil:                                                               100% (v/v)
-
-10 – ESTABILIDADE E REATIVIDADE
-
-Condições específicas
-
-Instabilidade:                                                               Estável sob condições normais de uso.
-
-Materiais / substâncias incompatíveis:                   Pode reagir com agentes oxidantes
-
-11 – INFORMAÇÕES TOXICOLÓGICAS
-
-Sintomas:                                                                   Por inalação pode causar torneira.
-
-Efeitos locais
-
-– Inalação:                                                                   Pode provocar irritação das vias aéreas superiores e dificuldade respiratória.
-
-– Contato com a pele:                                                  Liquefeito é praticamente não prejudicial porque é muito volátil e evapora rapidamente, porém pode causar queimadura por baixa temperatura.
-
-– Contato com os olhos:                                               O contato com o líquido, pode causar irritação e queimaduras devido à baixa temperatura.
-
-Toxicidade crônica
-
-– Inalação:                                                                    Em altas concentrações atua como asfixiante simples por reduzir a concentração de oxigênio no ar.
-
- 
-
-12 – INFORMAÇÕES ECOLÓGICAS
-
-Mobolidade:                                                                    Face a sua alta densidade, tende a se dispensar inicialmente deslocando-se a baixa altura.
-Impacto ambiental:                                                           Poderão ocorrer efeitos de contaminação atmosférica próximo a fonte de vazamento.
- 
-
-Ecotoxicidade
-
-– Efeitos sobre organismos aquáticos:                         Não é considerado passível de causar danos a vida aquática.
-
-– Efeitos sobre organismos do solo:                             Não é considerado passível de causar danos ao solo.
-
-13 – CONSIDERAÇÕES SOBRE TRATAMENTO E DISPOSIÇÃO
-
-Métodos de tratamento e disposição
-
-– Produto:                                                                     O tratamento é a disposição do produto devem ser avaliados tecnicamente, caso a caso.
-
-– Embalagens usadas:                                                 Descartar em instalação autorizada.
-
- 
-
-14 – INFORMAÇÕES SOBRE TRANSPORTE
-
-Regulamentações nacionais
-
-Vias terrestres (MT, Resolução 420/2004): Número ONU:   1075
-
-                                                                                     Nome apropriado para embarque: Gás Liquefeito de Petróleo – GLP
-
-                                                                                     Classe de Risco:             2.1
-
-                                                                                     Número de Risco:            23
-
-                                                                                     Grupo de embalagem: –
-
-                                                                                     Provisões especiais:        88
-
-                                                                                     Quantidade isenta:          333 kg
-
-15 – REGULAMENTAÇÕES
-
-Etiquetagem
-
-Classificação conforme NFPA:                                            Incêndio:    4
-Saúde:             1
-
-Reatividade:    0
-
-16 – OUTRAS INFORMAÇÕES
-
-Referências bibliográficas:                                                 Seção 14: Regulamento do Transporte Terrestre de Produtos Perigosos do Ministério de Transporte (Resolução 420 de 12 de Fevereiro de 2004).
-Nota:                                                                              As informações e recomendações constantes desta publicação foram pesquisadas e compiladas de fontes idôneas e capacitadas para emiti-las, sendo os limites de sua aplicação os mesmos das respectivas fontes. Os dados dessa ficha de informação referem-se a um produto específico e podem não ser válidos onde este produto estiver sendo usado em combinação com outro. A REFAP esclarece que os dados por ela coletados são transferidos sem alterar seu conteúdo ou significado.
-FICHA DE EMERGÊNCIA DE PRODUTOS QUÍMICOS
-
-   A ficha de emergência é um documento de porte obrigatório para o transporte de produtos perigosos, conforme prevê o art. 22 do RTPP (regulamento para o transporte de produtos perigosos) aprovado pelo Dec. 96.044/88 e é prevista ainda na Resolução 420/04 da ANTT.
-
-A ficha de emergência é regulada pela NBR7503 da ABNT e acompanha o produto desde o seu acondicionamento da carga até o destinatário do produto. A NBR 7503 especifica os requisitos e as dimensões para a confecção da ficha de emergência e do envelope para o transporte terrestre de produtos perigosos, bem como instruções para o preenchimento da ficha e do envelope.
-
-MODELO DE FICHA DE EMERGÊNCIA DE PRODUTOS QUÍMICOS
-
-(ESTUDO DIRIGIDO COM OS ALUNOS)
-
-AQUISIÇÃO DE PRODUTOS QUÍMICOS
-
-  A área de meio ambiente mantém atualizada listagem de substâncias cujo uso encontra-se proibido nas unidades operacionais da VALE, considerando suas características perigosas e riscos à saúde e segurança conforme determinado no Anexo 2 do REG-0027-DIAM.
-
-Antes da aquisição de novo produto químico perigoso que não conste do inventário, esta listagem deverá ser consultada para que o requisitante se certifique que o mesmo não se trata de substância proibida na Vale.
-
-Sistema de detecção e Combate a incêndio
-
-Os sistemas de proteção contra incêndio em áreas tais como: áreas de armazenamento (inclusive de resíduos), laboratórios, armazéns de suprimentos, ilhas de carregamentos, postos de abastecimentos, áreas de processamento devem ser adequadas às necessidades da instalação contemplando, quando aplicável, os seguintes dispositivos:
-
-Rede de hidrantes e acessórios;
-Extintores de pó químico seco;
-Chuveiros automáticos;
-Sistema de detecção;
-Alarme de emergência;
-Inertização.
-Equipamentos de ProTeção Individual e Coletiva
-
-As áreas de armazenamento (inclusive de resíduos), laboratórios, ilhas de carregamentos, postos de abastecimentos e áreas de processamento devem ser adequadas às necessidades da instalação contemplando, quando aplicável, os seguintes dispositivos: lava-olhos; chuveiros de emergência; os laboratórios devem possuir também capelas com sistema de exaustão.
-
-Para lava-olhos e chuveiros de emergência não deve existir nenhum dispositivo de bloqueio entre a válvula de abertura e a rede de abastecimento de água. Caso exista algum registro por necessidade de manutenção da linha o mesmo deve ser bloqueado aberto.
-
-Os EPI’s necessários no manuseio de produtos químicos deverão estar de acordo com exposição ao risco, catálogo homologado vale e registrados na Ficha Individual de EPI.
-
-CONCLUSÕES
-
-Gerentes/Prepostos
-
-Garantir o cumprimento integral deste procedimento em sua área de atuação.
-
-Executantes do manuseio, transporte interno e armazenamento de produtos químicos:
-
-Cumprir todos os itens deste TREINAMENTO.
-
-SESMT
-
-Acompanhar a inspeção de cargas e meios de transporte de produtos perigosos químicos da entrega e saída na Vale, quando solicitado; tomar as providências cabíveis para que as irregularidades verificadas sejam sanadas.
-
-Meio Ambiente
-
-Manter atualizados o inventário de produtos químicos perigosos e a lista de substâncias de uso proibido na Vale.
-
-CADERNO DO ALUNO
-
- (ANOTAÇÕES NO DECORRER DO TREINAMENTO)
-
-“SUA VIDA DEPENDE DE SEUS ATOS PREVENCIONISTAS”
-
-NOME DO COLABORADOR:
-
-MATR:
-
-EMPRESA:
-
-DATA:
-
-LOCAL DO TREINAMENTO:
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">Brigada de Incêndio</h1>
+        </header>
+
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1D46cJdrI55zbw9BW3ZMweJEGUqrbyS1L/preview" title="Vídeo do curso Brigada de Incêndio" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
+
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h4>Objetivo</h4>
+                <p>Capacitar os colaboradores visando o aprimoramento técnico, atendimento da legislação vigente de segurança e saúde ocupacional e garantir atualização continuada dos treinamentos nos temas específicos de acordo com a função a ser exercida.</p>
+                <h4>Conteúdo Programático</h4>
+                <p><strong>NR-23:</strong> Introdução à Prevenção e Combate a Incêndio;• Aspectos Legais;• Teoria do Fogo;• Pontos e Temperaturas;• Propagação do Fogo;• Produtos da Combustão;• Classificação dos Incêndios;• Classes de Incêndio;• Métodos de Extinção do Fogo;• Agentes Extintores;• Quantidade e Capacidades dos Extintores;• Uso dos Extintores;• Sinalização e Localização dos Extintores;• NBR 12962;• Equipamento de Proteção Individual – EPI;• Sistema Hidráulico Preventivo;• Sistemas de Chuveiros Automático;• GLP – Gases Liquefeitos de Petróleo;• Causa e Prevenção de Incêndios;• Abandono de Área;• Instruções Gerais em Caso de Incêndios;• Deveres e Obrigações;• Primeiros Socorros.Aulas práticas – 4 horas:• Reconhecer as classes de incêndio;• Aplicar os métodos de extinção;• Aplicar os agentes extintores;• Utilizar os equipamentos de proteção individual – EPIs corretamente;• Operar os equipamentos de combate a incêndio e outras referências: Normativas:NR-23 – Proteção Contra Incêndios;ABNT NBR 14276 – Brigada de incêndio – Requisitos;ABNT NBR 14277 – Instalações e equipamentos para treinamento de combate a incêndio.</p>
+                <p><strong>NR-20:</strong> 1. Inflamáveis: características, propriedades, perigos e riscos; 2. Controles coletivo e individual para trabalhos com inflamáveis; 3. Fontes de ignição e seu controle; 4. Proteção contra incêndio com inflamáveis; 5. Procedimentos básicos em situações de emergência com inflamáveis; Conteúdo programático prático: Conhecimentos e utilização dos sistemas de segurança contra incêndio com inflamáveis. outros assuntos associados: NFPA: National Fire Protection Association, 704 Standard System for Identification ofFire Hazardsof Materials, 2001. ; ABNT NBR 7500 Identificação para transporte terrestre, manuseio, movimentação e armazenamento de produtos ; ABNT NBR 14725 – Produtos Químicos – Informações sobre segurança, saúde e meio ambiente. ; ABNT NBR 17505 – Armazenamento de líquidos inflamáveis e combustíveis; ANTT 5232 – Regulamento do transporte terrestre de produtos perigosos.  Norma Regulamentadora nº 20 – Líquidos inflamáveis e combustíveis. Norma Regulamentadora nº 26 – Sinalização de Segurança.</p>
+                <p>A proteção contra incêndios é uma das Normas Regulamentadoras que disciplina sobre as regras complementares de segurança e saúde no trabalho previstas no art. 200 da CLT. O referido artigo, especificamente no inciso IV, dispõe sobre a proteção contra incêndio em geral e as medidas preventivas adequadas, com exigências ao especial revestimento de portas e paredes, construção de paredes contra fogo, diques e outros anteparos, assim como garantia geral de fácil circulação, corredores de acesso e saídas amplas e protegidas, com suficiente sinalização.Todos os locais de trabalho deverão possuir:</p>
+                <ul>
+                    <li>a) proteção contra incêndio</li>
+                    <li>b) saídas suficientes para a rápida retirada do pessoal em serviço, em caso de incêndio</li>
+                    <li>c) equipamento suficiente para combater o fogo em seu início</li>
+                    <li>d) pessoas adestradas no uso correto desses equipamentos.Saídas de Emergências.</li>
+                </ul>
+                <p>Os locais de trabalho deverão dispor de saídas, em número suficiente e dispostas, de modo que aqueles que se encontrem nesses locais possam abandoná-los com rapidez e segurança, em caso de emergência. A largura mínima das aberturas de saída deverá ser de 1,20m (um metro e vinte centímetros). O sentido de abertura da porta não poderá ser para o interior do local de trabalho. Onde não for possível o acesso imediato às saídas, deverão existir, em caráter permanente e completamente desobstruídos, circulações internas ou corredores de acesso contínuos e seguros, com largura mínima de 1,20m (um metro e vinte centímetros). Quando não for possível atingir, diretamente, as portas de saída, deverão existir, em caráter permanente, vias de passagem ou corredores, com largura mínima de 1,20m (um metro e vinte centímetros) sempre rigorosamente desobstruídos. As aberturas, saídas e vias de passagem devem ser claramente assinaladas por meio de placas ou sinais luminosos, indicando a direção da saída. As saídas devem ser dispostas de tal forma que, entre elas e qualquer local de trabalho, não se tenha de percorrer distância maior que 15m (quinze metros) nos de risco grande e 30m (trinta metros) de risco médio ou pequeno.</p>
+                <p>Estas distâncias poderão ser modificadas, para mais ou menos, a critério da autoridade competente em segurança do trabalho, se houver instalações de chuveiros sprinklers, automáticos, e segundo a natureza do risco. As saídas e as vias de circulação não devem comportar escadas nem degraus; as passagens serão bem iluminadas. Os pisos, de níveis diferentes, deverão ter rampas que os contornem suavemente e, neste caso, deverá ser colocado um “aviso” no início da rampa, no sentido do da descida. Escadas em espiral, de mãos ou externas de madeira, não serão consideradas partes de uma saída. Portas – Condições de Passagem</p>
+                <p>As portas de saída devem ser de batentes, ou portas corrediças horizontais, a critério da autoridade competente em segurança do trabalho. As portas verticais, as de enrolar e as giratórias não serão permitidas em comunicações internas. Todas as portas de batente, tanto as de saída como as de comunicações internas, devem:</p>
+                <ul>
+                    <li>a) abrir no sentido da saída</li>
+                    <li>b) situar-se de tal modo que, ao se abrirem, não impeçam as vias de passagem.</li>
+                </ul>
+                <p>Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas</p>
+                <p>As portas que conduzem às escadas devem ser dispostas de maneira a não diminuírem a largura efetiva dessas escadas. As portas de saída devem ser dispostas de maneira a serem visíveis, ficando terminantemente proibido qualquer obstáculo, mesmo ocasional, que entrave o seu acesso ou a sua vista.</p>
+                <p>Nenhuma porta de entrada, ou saída, ou de emergência de um estabelecimento ou local de trabalho, deverá ser fechada a chave, aferrolhada, ou presa durante as horas de trabalho.</p>
+                <p>Durante as horas de trabalho, poderão ser fechadas com dispositivos de segurança, que permitam a qualquer pessoa abri-las facilmente do interior do estabelecimento, ou do local de trabalho. Em hipótese alguma as portas de emergência deverão ser fechadas pelo lado externo, mesmo fora dohorário de trabalho. EscadasTodas as escadas, plataformas e patamares deverão ser feitos com materiais incombustíveis e resistentes ao fogo. Ascensores</p>
+                <p>Os poços e monta-cargas respectivos, nas construções de mais de 2 (dois) pavimentos, devem ser inteiramente de material resistente ao fogo.</p>
+                <h4>Porta Corta Fogo</h4>
+                <p>As caixas de escadas deverão ser providas de portas corta-fogo, fechando-se automaticamente epodendo ser abertas facilmente pelos 2 (dois) lados.</p>
+                <h4>Combate ao Fogo</h4>
+                <h4>Tão cedo o fogo se manifeste, cabe</h4>
+                <ul>
+                    <li>a) acionar o sistema de alarme</li>
+                    <li>b) chamar imediatamente o Corpo de Bombeiros</li>
+                    <li>c) desligar máquinas e aparelhos elétricos, quando a operação do desligamento não envolver riscos adicionais</li>
+                    <li>d) atacá-lo o mais rapidamente possível, pelos meios adequados.</li>
+                </ul>
+                <p>As máquinas e aparelhos elétricos que não devam ser desligados em caso de incêndio deverão conter placa com aviso referente a este fato, próximo à chave de interrupção. Poderão ser exigidos, para certos tipos de indústria ou de atividade em que seja grande o risco de incêndio, requisitos especiais de construção, tais como portas e paredes corta-fogo ou diques ao redor de reservatórios elevados de inflamáveis. Exercício de Alerta</p>
+                <p>Os exercícios de combate ao fogo deverão ser feitos periodicamente, objetivando:</p>
+                <ul>
+                    <li>a) que o pessoal grave o significado do sinal de alarme</li>
+                    <li>b) que a evacuação do local se faça em boa ordem</li>
+                    <li>c) que seja evitado qualquer pânico</li>
+                    <li>d) que sejam atribuídas tarefas e responsabilidades específicas aos empregados</li>
+                    <li>e) que seja verificado se a sirene de alarme foi ouvida em todas as áreas.</li>
+                </ul>
+                <p>Os exercícios deverão ser realizados sob a direção de um grupo de pessoas, capazes de prepará-los e dirigi-los, comportando um chefe e ajudantes em número necessário, segundo as características do estabelecimento. Os planos de exercício de alerta deverão ser preparados como se fossem para um caso</p>
+                <p>Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas real de incêndio. Nas fábricas que mantenham equipes organizadas de bombeiros, os exercícios devem se realizar periodicamente, de preferência, sem aviso e se aproximando, o mais possível, das condições reais de luta contra o incêndio.</p>
+                <p>As fábricas ou estabelecimentos que não mantenham equipes de bombeiros deverão ter alguns membros do pessoal operário, bem como os guardas e vigias, especialmente exercitados no correto manejo do material de luta contra o fogo e o seu emprego.</p>
+                <p>Classe de Fogo Será adotada, para efeito de facilidade na aplicação das presentes disposições, a seguinte classificação de fogo:</p>
+                <ul>
+                    <li>Classe A – são materiais de fácil combustão com a propriedade de queimarem em sua superfície e profundidade, e que deixam resíduos, como: tecidos, madeira, papel, fibras, etc.</li>
+                    <li>Classe B – são considerados inflamáveis os produtos que queimem somente em sua superfície, não deixando resíduos, como óleo, graxas, vernizes, tintas, gasolina, etc.</li>
+                    <li>Classe C – quando ocorrem em equipamentos elétricos energizados como motores, transformadores, quadros de distribuição, fios, etc.</li>
+                </ul>
+                <p>Classe D – elementos pirofóricos como magnésio, zircônio, titânio.</p>
+                <h4>Triangulo do Fogo</h4>
+                <h3>EXTINTORES</h3>
+                <p><strong>Extintores Por Meio de Água:</strong> Nos estabelecimentos industriais de 50 (cinquenta) ou mais empregados, deve haver um aprisionamento conveniente de água sob pressão, a fim de, a qualquer tempo, extinguir os começos de fogo de Classe A. Os pontos de captação de água deverão ser facilmente acessíveis, e situados ou protegidos de maneira a não poderem ser danificados. Os pontos de captação de água e os encanamentos de alimentação deverão ser experimentados, frequentemente, a fim de evitar o acúmulo de resíduos.</p>
+                <h4>A água nunca será empregada</h4>
+                <ul>
+                    <li>a) nos fogos da Classe B, salvo quando pulverizada sob a forma de neblina</li>
+                    <li>b) nos fogos da Classe C, salvo quando se tratar de água pulverizada</li>
+                    <li>c) nos fogos da Classe D</li>
+                </ul>
+                <p>Os chuveiros automáticos, conhecidos como “splinklers”, devem ter seus registros sempre abertos e só poderão ser fechados em casos de manutenção ou inspeção, com ordem da pessoa responsável. Um espaço livre de pelo menos 1,00m (um metro) deve existir abaixo e ao redor das cabeças dos chuveiros, afim de assegurar uma inundação eficaz.</p>
+                <p>Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas</p>
+                <p><strong>Extintores:</strong> Em todos os estabelecimentos ou locais de trabalho só devemser utilizados extintores de incêndio que obedeçam às normas brasileiras ou regulamentos técnicos do Instituto Nacional de Metrologia, Normalização e Qualidade Industrial – INMETRO, garantindo essa exigência pela aposição nos aparelhos de identificação de conformidade de órgãos de certificação credenciados pelo INMETRO.</p>
+                <p><strong>Extintores Portáteis:</strong> Todos os estabelecimentos, mesmo os dotados de chuveiros automáticos, deverão ser providos de extintores portáteis, a fim de combater o fogo em seu início. Tais aparelhos devem ser apropriados à classe do fogo a extinguir.</p>
+                <p>· O extintor tipo “Espuma” será usado nos fogos de Classe A e B.</p>
+                <p>· O extintor tipo “Dióxido de Carbono” será usado, preferencialmente, nos fogos das Classes B e C, embora possa ser usado também nos fogos de Classe A em seu início.</p>
+                <p>· O extintor tipo “Químico Seco” usar-se-á nos fogos das Classes B e C. As unidades de tipo maior de 60 a 150 kg deverão ser montadas sobre rodas. Nos incêndios Classe D, será usado o extintor tipo “QuímicoSeco”, porém o pó químico será especial para cada material.</p>
+                <p>· O extintor tipo “Água Pressurizada”, ou “Água-Gás”, deve ser usado em fogos da Classe A, com capacidade variável entre 10 (dez) e 18 (dezoito) litros.</p>
+                <p>· Outros tipos de extintores portáteis só serão admitidos com a prévia autorização da autoridad competente em matéria de segurança do trabalho.</p>
+                <p>· Método de abafamento por meio de areia (balde areia) poderá ser usado como variante nos fogos das Classes B e D.</p>
+                <p>· Método de abafamento por meio de limalha de ferro fundido poderá ser usado como variante nos fogos da Classe D</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <p>Prevenção e controle de Incêndios. Como responsáveis pela proteção de vidas e patrimônios, o engenheiro, o técnico de segurança ou o síndico responderão por eventuais ações judiciais. A norma ABNT NBR 12779 recomenda que mangueiras tipo 1 instaladas na indústria ou comércio até Novembro/98 sejam substituídas por mangueiras tipo 2 no menor prazo possível. Evite acidentes de trabalho. Fique atento quanto ao uso correto das uniões, seja em mangueiras novas ou em mangueiras usadas. Existem mangueiras utilizadas no comércio ou indústria com data de fabricação anterior a Setembro de 1999 empatadas com uniões de bucha curta. Para a segurança do operador, é importante realizar a sua substituição por uniões 40B ou 65B, conforme anexo C da ABNT NBR 12779. Caso o estado de uso e desgaste da mangueira seja considerável, planeje sua substituição. Sistema de Alarme Nos estabelecimentos de riscos elevados ou médios, deverá haver um sistema de alarme capaz de dar sinais perceptíveis em todos os locais da construção. Cada pavimento do estabelecimento deverá ser provido de um número suficiente de pontos capazes de pôr em ação o sistema de alarme adotado. As campainhas ou sirenes de alarme deverão emitir um som distinto em tonalidade e altura de todos os outros dispositivos acústicos do estabelecimento. Os botões de acionamento de alarme devem ser colocados nas áreas comuns dos acessos dos pavimentos. Os botões de acionamento devem ser colocados em lugar visível e no interior de caixas lacradas com tampa de vidro ou plástico, facilmente quebrável. Esta caixa deverá conter a inscrição “Quebrar em caso de emergência”. Base legal: NR-23;Art. 200 da CLT; Portaria MTb nº 290/1997 e os citados no texto. Plano de ação da brigada de incêndio e emergência.</p>
+                <p>PLANO DE ATUAÇÃO DA BRIGADA DE EMERGÊNCIA Visando a remoção das pessoas o mais rápida possível traçamos um plano de atuação da Brigada de Incêndio e Abandono. Desta forma reunimos orientações básicas para o atendimento das diversas situações de sinistros, sempre observando os procedimentos básicos de emergência. Procedimentos Básicos Alerta: Identificada uma situação de emergência, qualquer pessoa pode alertar a Brigada de Incêndio, através dos ramal 193 , ou pelo alarme de incêndios devidamente distribuídos por toda a empresa em pontos estratégicos.A brigada de incêndio será acionada para o local do sinistro pelos sistemas:  De rádio – A Coordenação geral (SESMT) será acionada e fará o contato com os Coordenadores de Emergência (Coordenador de Incêndio e Coordenador de Abandono);  De som – através do anúncio, exemplo: Atenção Srs. Brigadistas compareçam ao Ponto de Encontro da Brigada;  De alarme de incêndio – acionado no local mais próximo do sinistro; Os componentes das brigadas de incêndio deverão atuar no combate ao sinistro. Não conhecendo o local deverão se dirigir até o ponto de encontro ou reunião para receberem orientações, enquanto os brigadistas de abandono farão à retirada organizada das pessoas. 10 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas Análise da situação: Após o alerta, a brigada deverá analisar a situação, desde o início até o final do sinistro. Havendo necessidade, acionar o Corpo de Bombeiros e apoio externo, e desencadear os procedimentos necessários, que podem ser priorizados ou realizados simultaneamente, de acordo com o número de brigadistas e os recursos disponíveis no local. Primeiros socorros: Prestar os primeiros atendimentos às possíveis vítimas, com eventual transporte e posterior socorro especializado, devendo ser, utilizado, se possível o ambulatório local. Ramal</p>
+                <p><strong>Ambulatório. Corte de energia:</strong> Desligar os disjuntores do quadro de distribuição elétrica do setor em que estiver ocorrendo o sinistro. Acionar a equipe de manutenção elétrica, ramal Manutenção. Abandono de área: Proceder ao abandono da área parcial ou total, quando necessário, conforme comunicação preestabelecida, transferindo para local seguro, a uma distância mínima de 100 m do local do sinistro, permanecendo até a definição final. O responsável pela ordem de abandono é o coordenador geral da Brigada de Incêndio e Abandono. As instruções abaixo devem ser ministradas a todos os colaboradores e ser fixadas em locais de fácil visualização. Procedimentos Gerais em Caso de Abandono: Orientações básicas a serem adotadas durante a execução do plano de abandono: Ao toque do alarme de abandono ou comunicado, deverão ser tomadas as seguintes providências: 1. Desligue os equipamentos elétricos; 2. Pegue somente seus pertences pessoais (de mão); 3. Dirija-se ao local pré determinado pelo plano de Abandono (sem correr, sem empurrar); 4. Mantenha a calma (evite acidentes, tumulto e pânico); 5. Quando não for funcionário, explique o que está ocorrendo, leve-o para a fila e coloque-o à sua frente; 6. Mantenha-se em silêncio; 7. Sabendo que algum funcionário tenha faltado ao trabalho, avise o coordenador da brigada; 8. Ande em fila indiana, mantendo-se em ordem; 9. Caso você esteja em um setor que não seja o seu, junte-se ao grupo desse setor; 10. Caso você esteja em um pavimento que não seja o seu, mas faz parte da brigada de abandono, procure chegar ao seu setor o mais rápido possível, levando em conta o tempo; 11. Mantenha distância de 01 braço da pessoa que estiver à sua frente; 12. Seriedade é fundamental, evite barulho desnecessário; 13. Nunca se tranque em salas ou sanitários, não tire as roupas, pois as mesmas estarão protegendo seu corpo; 14. Durante a execução do abandono não Fume! 15. Não interrompa por nenhum motivo o processo de saída;</p>
+                <p>NÃO RETORNE às dependências do local da ocorrência; 17. Ao chegar no local do ponto de concentração pré-determinado, mantenha-se em ordem e devidamente disciplinado; 11 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas 1. Somente retorne ao seu trabalho após a liberação do coordenador geral; 2. Obedecendo as orientações da Brigada de Abandono você estará seguro e salvo, siga-as e respeite-as. Obs. 1 – caso você observe que alguém levantou o braço a sua frente na escada, é sinal que o fluxo de descida será interrompido momentaneamente; 2 – qualquer dúvida procure a Brigada de Abandono. Isolamento da área: Deve-se isolar fisicamente a área sinistrada, de modo a garantir os trabalhos de emergência e evitar que pessoas não autorizadas adentrem ao local. Investigação: Levantar as possíveis causas do sinistro e suas conseqüências e emitir relatório para discussão nas reuniões extraordinárias, com o objetivo de propor medidas corretivas para evitar a repetição da ocorrência. Observações  Com a chegada do órgão oficial competente (Corpo de Bombeiros) a brigada deve ficar a sua disposição.  Para a elaboração dos procedimentos básicos de emergência deve-se consultar o fluxograma de atividades. 1.9 Recursos Básicos para brigada A instalação e a distribuição dos equipamentos de combate a incêndio deverá obedecer ao projeto previamente aprovado junto aos órgãos competentes. A empresa poderá, visando principalmente o abandono de local em caso de sinistro, conforme os riscos de cada andar e setor, distribuir outros equipamentos e materiais discriminados a seguir:  Capacetes;  Botas;  Luvas de raspa;  Lanternas ;  Macas;  Cadeiras de rodas Identificação e certificação da Brigada Todos os brigadistas receberão:  “Boton” de identificação;  Certificação de participação do curso; 18 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas SÓLIDOS PULVERIZADOS – Partículas em suspensão no ar que se comportam como gases inflamáveis podendo provocar explosões. Normas Técnicas NBR-7505 NBR-5418 NBR-7820 NFPA-30 NFPA-69 NFPA-497 Principais Riscos  Queimam com facilidade;  Podem produzir atmosferas explosivas em locais com deficiência de ventilação;  Um derrame de líquido inflamável pode gerar um incêndio que irá se movimentar, acompanhando o desnível existente no piso.  Incêndios em líquidos normalmente são mais difíceis de serem combatidos do que em materiais sólidos, visto que é necessário extinguir o fogo toda superfície atingida. Em caso de gases, quando não é possível cortar o suprimento, o vazamento seguirá gerando maiores volumes de mistura inflamável, que fatalmente encontrará uma fonte de ignição em suas proximidades, provocando uma explosão. Meios de Proteção  Extintores portáteis e/ou sobre rodas de pó BC, quando existir somente líquidos, ou pó ABC quando é possível um incêndio em sólidos;</p>
+                <p>Detectores automáticos de incêndio do tipo termovelocimétricos;  Sistema de hidrantes para o resfriamento e proteção de prédios e instalações vizinhas; Chuveiros automáticos (sprinklers), caso nas demais áreas exista este tipo de proteção.  Sistemas de água nebulizada para refrigeração de tanques de líquidos ou gases;  Sistemas fixos ou manuais de espuma para extinção de incêndios em líquidos, ou para sua prevenção em caso derrame;  Detecção de gases inflamáveis (interior e/ou exterior). Explosões. Exemplos de explosões. Botijão de gás: Os botijões de gás são importantes fatores de risco de acidentes na cozinha por causa dos vários acidentes causados pelo manuseio inadequado. Segue imagem abaixo de componentes básicos da instalação do botijão:</p>
+                <p>Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas Armazenar Devemos observar alguns critérios para a armazenagem segura dos botijões de gás:  Não instalar nunca os botijões em compartimentos fechados e sem ventilação, como por exemplo: armários, gabinetes, vãos de escada, porões, dentre outros; em caso de vazamento o gás não se acumulará. Armazenar sempre em locais ventilados.  Não deixar os botijões expostos ao sol e nem à chuva. Troca de botijões  Confira se todos as bocas do fogão estão desligadas.  Não pode haver fonte de calor (velas, incensos, cigarros acesos) perto do local da troca de botijão. Qualquer faísca basta para causar uma explosão.  Retire o lacre de segurança do botijão segundo as instruções da etiqueta.  Não use ferramentas na operação. Isso pode danificar o botijão ou as peças de conexão.  Confira periodicamente o prazo de validade da mangueira e do registro do fogão.  Depois de instalar, passe espuma de sabão na ligação entre a válvula e o registro. Se surgirem bolhas, há vazamento. Neste caso, instale novamente. Se o vazamento não parar, ligue imediatamente para a Empresa credenciada.  Não tente improvisar utilizando cera, fita isolante, massas, etc. </p>
+                <p>É proibido passar a mangueira por trás do fogão.  Certifique-se que todos os botões dos queimadores estão desligados e que não há a presença de qualquer tipo de fogo, proveniente de velas, fósforos, isqueiros ou cigarros acesos.  Feche o registro de gás;  Retire o lacre do botijão cheio;  Retire o regulador do botijão vazio; 20 Prevenção e controle de Incêndios www.ifcursos.com.br Verônica Freitas  Segure o bico do regulador na posição vertical e encaixe-o na válvula do botijão cheio;  Gire a borboleta do regulador para a direita, até ficar firme. O rosqueamento deve ser feito somente com as mãos. Nunca martele ou aperte com ferramentas, pois em caso de vazamento ou de fogo, você terá de desenroscá-lo para extinguir o princípio do incêndio.  Evite inclinar o regulador para rosqueá-lo, mantenha-o sempre na posição vertical.  Verifique o estado do botijão ao recebê-lo. Se houver dúvidas quanto ao seu peso ou qualidade, aproveite a presença do entregador e peça para trocá-lo. O botijão não pode estar amassado, enferrujado ou apresentar qualquer outro tipo de danificação.  – Nunca coloque os botijões em compartimentos fechados e sem ventilação, como armários, gabinetes, vãos de escada e porões. Mantenha-os em local ventilado.  – Nunca instale o botijão próximo a ralos ou grelhas de escoamento de água. Por ser mais pesado que o ar, o gás pode se infiltrar em seu interior e explodir.  – Ao comprar o regulador de pressão e a mangueira, verifique se eles têm gravada a identificação do Inmetro. Não use outro tipo de material.  – Ao sair de casa, feche o registro de gás e nunca deixe panela no fogo aceso.  – Não permita que as crianças tenham acesso ao fogão.  – Não coloque cortinas, panos de prato ou outros materiais que possam pegar fogo junto ao fogão ou sobre o botijão.  – Não tente eliminar vazamentos de maneira improvisada.</p>
+                <p>2 – NR 20 Básico (Integração)</p>
+                <h4>Prevenção de Risco em Produtos Químicos Perigosos</h4>
+                <h3>CONCEITOS GERAIS RELACIONADOS COM PRODUTOS QUIMÍCOS</h3>
+                <p>Todas as atividades que envolvam manuseio, transporte e movimentação interna e armazenamento de produtos químicos perigosos em qualquer estado físico (sólido, líquido ou gasoso).</p>
+                <p>Não se aplica ao manuseio, transporte interno e armazenamento de explosivos, materiais radioativos, produtos alimentícios e medicamentos.</p>
+                <p><strong>OBJETIVO:</strong> Estabelecer requisitos para a execução da atividade crítica envolvendo o manuseio de “Produtos Químicos Perigosos” com o propósito de preservar a vida das pessoas, assegurando a integridade física e protegendo a saúde.</p>
+                <h3>CLASSES E TOXIDADES DE PRODUTOS QUÍMICOS PERIGOSOS</h3>
+                <ul>
+                    <li><strong>Substância química (produto químico):</strong> é todo o agente que contém uma atividade potencial intrínseca, capaz de interferir em um sistema biológico levando a um dano ou lesão, quando absorvido pelas diversas vias de penetração</li>
+                </ul>
+                <p><strong>Produto perigoso:</strong> É todo aquele que pode ter o potencial de acarretar danos às pessoas, ao meio ambiente ou à comunidade, quer em um acidente envolvendo perda de controle ou em atividades habitualmente controladas (por exemplo: armazenagem, manuseio, produção, transporte, reciclagem e disposição) Os produtos perigosos incluem-se em uma das classes abaixo listadas:</p>
+                <ul>
+                    <li>Classe 1 – Explosivos</li>
+                    <li>Classe 2 – Gases comprimidos – liquefeitos</li>
+                    <li>Classe 3 – Líquidos inflamáveis</li>
+                    <li>Classe 4 – Sólidos inflamáveis</li>
+                    <li><strong>Classe 5</strong> – Substâncias oxidantes – peróxidos orgânicos</li>
+                    <li>Classe 6 – Substâncias tóxicas – substâncias infectantes</li>
+                    <li><strong>Classe 7</strong> – Materiais radioativos</li>
+                    <li>Classe 8 – Corrosivos</li>
+                </ul>
+                <p><strong>Classe 9</strong> – Substâncias perigosas diversas.</p>
+                <ul>
+                    <li>Sinalização NUMERAÇÃO ONU – identificação numérica dos produtos perigosos da Tabela de Produtos Perigosos da Resolução 420 da ANTT</li>
+                </ul>
+                <p><strong>NUMERO DE RISCO</strong> – Os números que indicam o tipo e a intensidade do risco são formados por dois ou três algarismos. A importância do risco é registrada da esquerda para a direita. Os algarismos que compõem os números de risco têm o seguinte significado:</p>
+                <p>2</p>
+                <ul>
+                    <li>Emissão de gás devido a pressão ou a reação química</li>
+                </ul>
+                <p>3</p>
+                <p>Inflamabilidade de líquidos (vapores) e gases, ou líquido sujeito a auto-aquecimento</p>
+                <p>4</p>
+                <ul>
+                    <li>Inflamabilidade de sólidos, ou sólidos sujeitos a auto-aquecimento</li>
+                </ul>
+                <p>5</p>
+                <ul>
+                    <li>Efeito oxidante (favorece incêndio)</li>
+                </ul>
+                <p>6</p>
+                <ul>
+                    <li>Toxicidade</li>
+                </ul>
+                <p>7</p>
+                <ul>
+                    <li>Radioatividade</li>
+                </ul>
+                <p>8</p>
+                <ul>
+                    <li>Corrosividade</li>
+                </ul>
+                <p>9</p>
+                <p>Risco de violenta reação espontânea.</p>
+                <p>A letra “X” antes dos algarismos significa que a substância reage perigosamente com água.</p>
+                <p>A repetição de um número indica, em geral, aumento da intensidade daquele risco específico.</p>
+                <p>Quando o risco associado a uma substância puder ser adequadamente indicado por um único número, este será seguido por zero (0). O anexo 12.6 possui uma relação dos números de risco e seus significados.</p>
+                <p><strong>PAINEL DE SEGURANÇA</strong> – Retângulo de cor alaranjada, indicativo de transporte terrestre de produtos perigosos. Ver anexo 8.2.</p>
+                <p><strong>Figura 2</strong> – Exemplo de Painel de Segurança PERIGO – Uma fonte ou uma situação com potencial para provocar danos em termos de lesão, doença, dano à propriedade, dano ao meio ambiente ou uma combinação destes.</p>
+                <p>PONTO DE FULGOR – É a menor temperatura na qual um líquido libera vapor ou gás em quantidade suficiente para formar uma mistura inflamável. Para fins de apuração do ponto de fulgor, entenda-se a quantidade de gás ou vapor misturada com o ar atmosférico suficiente para iniciar uma inflamação em contato com uma chama (isto é, a queima abrupta do gás ou vapor), sem que haja a combustão do líquido emitente. Outro detalhe verificado é que, ao se retirar a chama, acaba a inflamação (queima) da mistura. Trata-se de dado importante para classificação dos produtos combustíveis, em especial no que tange à segurança e aos riscos de transporte, armazenamento e manuseio.</p>
+                <p><strong>RÓTULO DE RISCO</strong> – Rótulo com a forma de um quadrado apoiado sobre um dos seus vértices (forma de um losango/diamante) que apresenta símbolos, figuras e/ou expressões emolduradas, referentes à classe/subclasse do produto químico/perigoso. Veja abaixo na figura 1 exemplo de rótulo de risco de materiais pertencentes às classes 2 e 3.</p>
+                <h4>Figura 1 – Exemplo de Rótulo de Risco</h4>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <h3>SINALIZAÇÃO LOCAL NAS ÁREAS</h3>
+                <p>Tanques, vasos, reatores devem ser sinalizados com o nome do produto. Tubulações e seus pontos de conexões devem ser sinalizados com nome do produto e sentido de transporte do fluído.</p>
+                <p>A sinalização deve atender no mínimo aos seguintes requisitos:</p>
+                <ul>
+                    <li>duráveis no ambiente onde serão utilizados (resistentes à umidade, ambiente corrosivo e produtos químicos)</li>
+                </ul>
+                <p>padronizados em relação a cor, forma, tamanho, tipo e que sejam de fácil identificação, conforme definidas na NR-26 – Sinalização de Segurança.</p>
+                <h3>SIMBOLOGIAS DE RISCO</h3>
+                <p>A Portaria do Ministério dos Transportes número 204, padroniza a sinalização dos produtos químicos perigosos de acordo com suas classes e subclasses, cujas simbologias de risco e modelos dos elementos indicativos de risco são apresentados no anexo I, a seguir.</p>
+                <p>Os numerais que fazem parte das simbologias apresentadas nas figuras devem medir cerca de 30 mm de altura e cerca de 5 mm de largura (para um rótulo medindo 100 mm x 100 mm).</p>
+                <h4>Classe 1 – Explosiva</h4>
+                <p>Classe 2 – Gases</p>
+                <h4>Classe 3 – Líquidos inflamáveis</h4>
+                <p><strong>Classe 4</strong> – Sólidos inflamáveis; Substâncias sujeitas a combustão espontânea; Substâncias que, em contato com a água, emitem gases inflamáveis</p>
+                <h4>Classe 5 – Substâncias oxidantes e peróxidos orgânicos</h4>
+                <p><strong>Classe 6</strong> – Substâncias tóxicas (venenosas) e substâncias infectantes</p>
+                <h4>Classe 7 – Materiais radioativos</h4>
+                <p>Classe 8 – Corrosiva</p>
+                <h4>Classe 9 – Substâncias perigosas diversas</h4>
+                <ul>
+                    <li><strong>Explosivo:</strong> substância ou mistura de substâncias, sólida ou líquida capaz de, por si mesma, através de reação química, produzir gás à temperatura, pressão e a uma velocidade tais que possam causar danos a sua volta</li>
+                    <li><strong>Gases comprimidos-liquefeitos:</strong> gases dissolvidos sob pressão ou altamente refrigerados</li>
+                    <li><strong>Inflamável:</strong> substância sujeita à combustão espontânea e que, em contato com a água, emite gases inflamáveis</li>
+                    <li><strong>Oxidante:</strong> substância que, embora não seja combustível, pode, geralmente por liberar oxigênio, causar ou contribuir para a combustão de outros materiais</li>
+                    <li><strong>Tóxico:</strong> substância capaz de provocar lesões graves, danos à saúde humana ou a morte, se inalada, ingerida ou entrar em contato com a pele</li>
+                    <li><strong>Infectante:</strong> substância que contém microorganismos que provocam, ou há suspeita de que possam provocar, doenças em seres humanos e/ou animais</li>
+                    <li><strong>Radioativo:</strong> que tem radioatividade, propriedade que têm certos átomos de emitir espontaneamente partículas, por efeito de uma instabilidade dos seus núcleos</li>
+                    <li><strong>Corrosivo:</strong> substância que, por ação química, causa severos danos quando em contato com tecidos vivos ou, em caso de vazamento, danificam ou mesmo destroem outras cargas ou o veículo utilizado no transporte</li>
+                    <li><strong>FISPQ:</strong> Ficha de Informações de Segurança de Produto Químico</li>
+                </ul>
+                <p><strong>Resíduos sólidos:</strong> resíduos no estado sólido e semi-sólido, que resultam de atividades de origem industrial, doméstica, hospitalar, comercial, agrícola, de serviços e de varrição. Ficam incluídos nesta definição os lodos provenientes de sistemas de tratamento de água, aqueles gerados em equipamentos e instalações de controle de poluição, bem como determinados líquidos cujas particularidades tornem inviável o seu lançamento na rede pública de esgotos ou corpos de água, ou exijam para isso soluções técnica e economicamente viáveis em face à melhor tecnologia disponível;</p>
+                <p>Equipamentos de Proteção Individual – EPI: são equipamentos, de uso estritamente pessoal, utilizados para prevenir e/ou minimizar acidentes (botas, luvas, protetores faciais, etc). São regulamentados pela Portaria 3214-NR-6 do Ministério do Trabalho e Emprego de 08/06/1978, que prevê a distribuição gratuita desses equipamentos, competindo ao trabalhador usá-los e conservá-los;</p>
+                <p>Equipamentos de Proteção Coletiva – EPC: são equipamentos que, através da utilização de diferentes métodos e processos visam à eliminação, redução ou controle da dispersão, intensidade ou quantidade do agente nocivo e/ou condição de risco. Ex: sistemas de exaustão e/ou ventilação, filtros, etc;</p>
+                <ul>
+                    <li><strong>Carga:</strong> tudo aquilo que é ou pode ser objeto de transporte</li>
+                    <li><strong>Carga a granel:</strong> produto transportado sem qualquer embalagem, contido apenas pelo equipamento de transporte, seja ele tanque, vaso, caçamba ou contêiner</li>
+                    <li><strong>Fornecedor:</strong> para fins deste procedimento entende-se como fornecedor o responsável pelo produto perigoso adquirido, desde a venda até a entrega do produto no CDM</li>
+                </ul>
+                <p><strong>Batedor:</strong> veículo com sinalização de alerta acionado, que deverá acompanhar o trajeto da carga de produtos perigosos dentro do CDM.</p>
+                <h3>RISCOS ASSOCIADOS A CADA CLASSE</h3>
+                <p><strong>Periculosidade de um resíduo:</strong> característica apresentada por um resíduo que, em função de suas propriedades físicas, químicas ou infecto-contagiosas, pode apresentar:</p>
+                <ul>
+                    <li>– risco à saúde pública, provocando mortalidade, incidência de doenças ou acentuando seus índices</li>
+                    <li>– riscos ao meio ambiente, quando o resíduo for gerenciado de forma inadequada.</li>
+                    <li>– ou uma das seguintes características: inflamabilidade, corrosividade, reatividade, toxicidade, patogenicidade</li>
+                </ul>
+                <p>Em caso de emergência durante as atividades de manuseio de produtos químicos perigosos, deve ser acionado o Plano de Emergência local, seguindo recomendações especificas de comunicação e primeiro atendimento conforme instrução definida.</p>
+                <p>Em caso de contato de produtos químicos com a pele/olhos, lave com água abundante, utilizando, se necessários chuveiros de segurança e lava-olhos e, procure imediatamente o Serviço Médico. Lembre-se que só um médico poderá avaliar a gravidade da lesão, portanto mesmo que para você ou outras pessoas o contato com o produto químico tenha sido insignificante, é necessário uma avaliação médica para sua própria segurança e bem-estar.</p>
+                <ul>
+                    <li>Em áreas onde não possuam contenção, manter areia próxima ao manuseio de reagentes para conter vazamentos ou derramamentos; Isole a área e comunique a todos os usuários do laboratório</li>
+                    <li>Proteja-se com os EPI’s indicados para casos de emergência; Permita a ventilação e a exaustão do ambiente</li>
+                    <li>Providencie a limpeza do local atendendo, conforme o produto derramado, aos procedimentos recomendados em PRO’s específicos e Fichas de segurança dos produtos (FISPQ)</li>
+                </ul>
+                <p>Para o caso de derramamento de reagente sólido, recolhê-lo com auxílio de uma pá, para um recipiente limpo e seco e dar a devida destinação.</p>
+                <p>Recomenda-se que cada área tenha PGS’s específicos para casos de derramamento e outras emergências, de acordo com os produtos utilizados. Providências rápidas e corretas minimizam as conseqüências.</p>
+                <p>Situações de exposição a gases, vapores, névoas e inflamáveis</p>
+                <p>Toda tarefa que resulte na liberação de gases, vapores e névoas de produtos químicos deverá ser executada sob capelas ou coifas dotadas de sistema de exaustão eficiente:</p>
+                <ul>
+                    <li>Bombas de vácuo liberam gases tóxicos e devem, portanto, ser instaladas em local de pouca circulação e na parte externa do laboratório se necessário</li>
+                </ul>
+                <p>Procedimentos especiais devem ser adotados em oficinas de manutenção onde haja atividades que resultem na emissão de fumos metálicos ou que utilizem “sprays” ou jatos de tinta a base de ar comprimido.</p>
+                <h3>RECONHECIMENTO E CONTROLE DOS RISCOS</h3>
+                <p>Manter as fichas de informação de segurança dos produtos químicos perigosos atualizadas e disponíveis nos locais de uso (operação, armazenagem e manutenção), no setor de segurança e no serviço de saúde.</p>
+                <ul>
+                    <li>O manuseio, transporte e armazenamento de produtos químicos perigosos somente devem ser realizados por pessoas capacitadas, seguindo as orientações das respectivas fichas de informação de segurança</li>
+                </ul>
+                <p>Em caso de fracionamento de produtos químicos perigosos, devem ser utilizadas embalagens apropriadas, conforme orientações do fabricante ou de profissional habilitado.</p>
+                <p>Os produtos químicos perigosos devem ser mantidos em seus tanques ou em suas embalagens permanentes ou temporárias com rótulos que explicitem o nome do produto, as características perigosas dos mesmos na língua pátria e o Diamante de Hommel.</p>
+                <p>É proibida a realização da atividade sob o efeito de álcool, substâncias psicoativas ou medicamentos que causem distúrbios do sistema nervoso central.</p>
+                <p>Devem ser adquiridos somente produtos químicos de fornecedores qualificados ou homologados, aptos a fornecerem o produto especificado desde que o produto não conste da listagem de substâncias químicas proibidas (Anexo 2 PGS0027-DIAM).</p>
+                <p>Os critérios de aprovação para aquisição de produtos químicos devem privilegiar aqueles que apresentem menor risco à saúde e segurança.</p>
+                <p>Todos os empregados expostos a produtos químicos perigosos deverão ser devidamente treinados para que as atividades envolvendo estas substâncias sejam realizadas de forma segura. Caso necessário, procedimentos detalhados deverão ser adotados nas áreas para garantir a segurança operacional e qualidade da tarefa.</p>
+                <p>Antes de iniciar a atividade os operadores deverão consultar a Identificação de Perigos e Danos e Classificação de Riscos, bem como o Procedimento Operacional específico da atividade. Caso seja uma atividade nova ou os documentos sejam insuficientes para a execução da atividade em segurança, o operador deverá emitir a respectiva Análise Preliminar de Tarefa – APT;</p>
+                <h3>MANUSEIO E USO DE PRODUTOS QUÍMICOS</h3>
+                <p>Todo o empregado habilitado para realizar a atividade critica de manuseio de produtos químicos perigosos, devera portar identificação. Esta identificação será emitida pela área de segurança da Vale e somente poderá ser obtido pelo empregado, se atender aos pré-requisitos de saúde e capacitação Realizar exames médicos para comprovar a capacidade laboral dos trabalhadores para atividades que envolvam o manuseio e o armazenamento de produtos químicos perigosos. Os exames médicos devem considerar os seguintes aspectos críticos, conforme avaliação ambiental e programa de saúde ocupacional:</p>
+                <ul>
+                    <li>indicador biológico para o produto químico específico (quando existente)</li>
+                    <li>prova de função de órgão alvo (hepático, renal, medula óssea, sistema nervoso, respiratório, auditivo) para os produtos químicos que não possuem indicador biológico específico</li>
+                    <li>sistema nervoso (visão – acuidade e diferenciação de cores).</li>
+                    <li>Esses exames devem fazer parte do Programa de Saúde Ocupacional.</li>
+                </ul>
+                <p>Os profissionais que executam atividades que envolvam manuseio, transporte interno e armazenamento de produtos químicos perigosos devem realizar curso de Prevenção de Riscos em Produtos Químicos.</p>
+                <p>.</p>
+                <h3>ARMAZENAMENTO, TRANSPORTE, TRANSFERÊNCIA E DESCARTE</h3>
+                <p>Os condutores de veículos de transporte de produtos químicos perigosos devem realizar curso de Direção Preventiva.</p>
+                <p>Todo produto químico perigoso (puro, mistura, natural ou sintético) deve possuir ficha de informação de segurança na língua pátria, como condição de aquisição, ingresso e uso, mesmo que temporário e que atenda aos seguintes requisitos:</p>
+                <ul>
+                    <li>a) identificação do produto e fornecedor</li>
+                    <li>b) composição e informações sobre os ingredientes perigosos</li>
+                    <li>c) propriedades físico-químicas</li>
+                    <li>d) estabilidade e reatividade</li>
+                    <li>e) compatibilidade</li>
+                    <li>f) identificação dos perigos e riscos de Saúde e Segurança</li>
+                    <li>g) procedimentos de primeiros socorros</li>
+                    <li>h) procedimentos de emergência (combate a incêndio, derramamento ou vazamento acidental)</li>
+                    <li>i) manuseio e estocagem</li>
+                    <li>j) controle da exposição/proteção pessoal</li>
+                    <li>l) informações toxicológicas</li>
+                    <li>m) informações eco toxicológicas</li>
+                    <li>n) informações sobre o descarte</li>
+                    <li>o) informações sobre transporte.</li>
+                </ul>
+                <h4>Observação</h4>
+                <p>Caso a ficha de informação de segurança não seja fornecida na língua pátria na aquisição do produto, a mesma deverá ser traduzida antes do ingresso nas instalações da Vale.</p>
+                <p>As Fichas de Informações de Segurança de Produto Químico (FISPQ) devem ser disponibilizadas para empregados VALE e contratados em local de fácil acesso. Responsáveis por laboratórios deverão providenciar tais fichas que, normalmente são fornecidas pelos próprios fabricantes dos produtos químicos adquiridos. Estas fichas são importantes para assegurar que produtos químicos sejam manuseados e estocados de forma segura</p>
+                <p>A área de meio ambiente mantém um inventário atualizado dos produtos químicos perigosos estocados pelas áreas usuárias, com as seguintes informações: nome do produto, locais de armazenamento, quantidade máxima armazenada e fabricante. No caso da aquisição de novo produto químico perigoso que não conste do inventário o responsável pela aquisição deverá informar à área de meio ambiente para que o inventário seja atualizado.</p>
+                <h3>RÓTULAGEM DE PRODUTOS QUÍMICOS</h3>
+                <p>Todos os frascos de produtos químicos perigosos, com rótulo na língua pátria, devem ter o seu rótulo original preservado quando utilizado na sua forma concentrada. No caso de produtos químicos perigosos importados, cujo rótulo não esteja na língua pátria, o mesmo deverá ser traduzido e afixado no frasco juntamente com o rótulo original. A estes rótulos (original e traduzido) deverá ser acrescentado o Diamante de Hommel;</p>
+                <p>No caso de preparo de soluções à partir destes produtos, as soluções devem ser identificadas com no mínimo, nome do produto, concentração da solução, data da preparação e com o diamante de Hommel. Informações adicionais (ex. prazo de validade) poderão constar na identificação;</p>
+                <p>Resíduos perigosos devem ser rotulados com no mínimo as informações: especificação do resíduo, número de ordem Vale, classe do resíduo, área de origem e o Diamante de Hommel.</p>
+                <ul>
+                    <li>Os rótulos devem ser de fácil visibilidade; É proibido receber, guardar ou manusear produtos químicos em embalagens sem identificação</li>
+                    <li>Responsáveis por laboratórios devem assegurar que as identificações não sejam removidas ou danificadas e caso isto ocorra, as identificações devem imediatamente ser substituídas</li>
+                </ul>
+                <p><strong>Nota:</strong> frascos contendo misturas ou subprodutos devem ser identificados. Se no local existe grande quantidade de frascos com o mesmo material em um armário, refrigerador, chapa, bandeja ou outro, uma etiqueta geral deve ser afixada no local.</p>
+                <h3>ARMAZENAMENTO DE PRODUTOS QUÍMICOS</h3>
+                <ul>
+                    <li>É proibido guardar produtos químicos em embalagens sem identificação e fora de locais específicos de estocagem</li>
+                    <li>O acesso aos estoques deve ser restrito e controlado</li>
+                    <li>É importante que os produtos químicos sejam separados segundo as suas características inerentes e suas incompatibilidades; produtos incompatíveis devem ser armazenados a uma distância mínima de 1,0 m</li>
+                </ul>
+                <p>Dependendo das dimensões do estoque e do espaço disponível, a segregação poderá ser feita através de estantes seguras (fixadas no piso ou nas paredes e com prateleiras reforçadas), e neste caso recomenda-se:</p>
+                <ul>
+                    <li>evitar armazenar reagentes em lugares altos de difícil acesso, utilizar estantes com altura máxima de 1,80m</li>
+                    <li>colocar os frascos mais pesados nas prateleiras inferiores</li>
+                    <li>distribuir ácidos e bases conforme a “força relativa”, isto é, mais fracos acima e mais fortes embaixo</li>
+                    <li>agrupar os inertes de modo a facilitar sua localização</li>
+                    <li>colocar reagentes incompatíveis com água em estantes situadas longe da tubulação de água</li>
+                </ul>
+                <p>O local de estocagem deve ser amplo e com ventilação (natural ou forçada).</p>
+                <ul>
+                    <li>Não estoque líquidos voláteis em locais que recebam luz</li>
+                </ul>
+                <p>Produtos que formam peróxidos quando expostos ao ar não devem ser estocados por longo tempo.</p>
+                <p>É recomendável isolamento ou confinamento para produtos inflamáveis, explosivos, cancerígenos ou com alta toxicidade.</p>
+                <h4>Manuseio de produtos químicos</h4>
+                <ul>
+                    <li>Em locais de manuseio de produtos químicos é expressamente proibido fumar, ingerir alimentos ou bebidas</li>
+                    <li>As áreas de manuseio de produtos químicos são de acesso restrito. Visitantes autorizados somente poderão ter acesso às dependências dos laboratórios acompanhados de responsáveis</li>
+                    <li>Todos que manuseiam produtos químicos devem conhecer a localização de chuveiros de segurança, lava-olhos e extintores de incêndio</li>
+                    <li>É obrigatória a utilização de EPI’s em locais onde haja manuseio de produtos químicos. Recomenda-se o uso de placas de sinalização indicando os EPI’s obrigatórios de cada área/laboratório</li>
+                </ul>
+                <p>Antes de iniciar uma atividade que envolva o manuseio de produtos químicos, verifique o funcionamento dos equipamentos a serem utilizados, organize vidrarias, produtos químicos e EPI’s necessários e certifique-se de que não há dúvidas quanto à tarefa a ser executada. Em caso de dúvida, confira o procedimento da atividade, verifique as fichas de segurança dos produtos (FISPQ) ou procure o Responsável pela área.</p>
+                <ul>
+                    <li>Não inicie uma tarefa envolvendo produtos químicos sem antes conhecer quais os procedimentos a serem adotados em caso de acidentes ou derramamentos</li>
+                    <li>Leia atentamente os rótulos dos frascos dos produtos antes de utilizá-los, pois neles há informações importantes para o manuseio seguro</li>
+                    <li>Em função da toxicidade descrita na ficha de segurança específica do reagente, manuseá-lo em capela. Se for um reagente volátil, sempre faça a operação em capela</li>
+                </ul>
+                <p>Inspecionar visualmente as condições das embalagens dos reagentes antes de manuseá-los, alguns reagentes geram gases, estufam as embalagens e podem projetar no executante quando abertos.</p>
+                <ul>
+                    <li>Certifique-se quanto ao funcionamento do sistema de exaustão da capela. Não execute a tarefa caso este não esteja funcionando e avise o Responsável pela área/laboratório</li>
+                    <li>Evite derramar produtos químicos. Caso isto ocorra, adote imediatamente os procedimentos necessários</li>
+                    <li>Não acumule vidrarias, produtos e resíduos em bancadas e pias. Mantenha bancadas sempre limpas; Não pipete líquidos com a boca mesmo que estes sejam inertes. Utilize a pêra de borracha</li>
+                    <li>Tenha especial atenção às operações em que seja necessário aquecimento, pois este potencializa algumas reações químicas</li>
+                    <li>Em caso de falta d’água todas as tarefas que envolvam manuseio de produtos químicos deverão ser interrompidas</li>
+                    <li>Em caso de falta de energia elétrica, locais que necessitam de exaustão deverão ser abandonados. Os trabalhos só deverão ser retomados 15 minutos após a normalização do funcionamento da exaustão</li>
+                    <li>Não transporte frascos de produtos químicos se as mãos ou o frasco estiverem molhados. Nunca transporte um frasco de produto químico pelo dispensador</li>
+                </ul>
+                <p>O transporte de reagentes em volumes superiores a 10 litros deve ser feito em carrinho. Reagentes em menor volume devem ser transportados em recipientes adequados, bandeja plástica, caixa de madeira com alça ou similar.</p>
+                <ul>
+                    <li>Toda vez que manusear produtos químicos após o manuseio lave a luvas, seque e tire as luvas de forma a evitar contato com possíveis resíduos químicos e lave bem as mãos com água e sabão</li>
+                </ul>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <h4>Descarte de resíduos</h4>
+                <ul>
+                    <li>Recomenda-se a existência de procedimentos de descarte de resíduos locais, Os mesmos resíduos poderão ter destinos diferentes em cada área, considerando as diferenças de instalação e infra-estrutura dos laboratórios</li>
+                </ul>
+                <p>Produtos químicos com validade vencida, contaminados ou fora de uso deverão ser devidamente identificados, embalados e acompanhados da FISPQ. Estes produtos terão o destino final providenciado conforme orientações definidas pela gerência de meio ambiente. Todos os resíduos deverão ser descartados conforme as Normas de Segurança e Meio Ambiente da VALE;</p>
+                <p>Resíduos gasosos tóxicos ou perigosos só poderão ser lançados na atmosfera por meio de sistema de exaustão com filtros ou lavadores de gases, exceto para os casos em que medições realizadas não apontem a necessidade de filtros ou lavadores de gases.</p>
+                <p>Resíduos gasosos não-tóxicos ou não perigosos poderão ser lançados na atmosfera; Evite mistura de resíduos e, quando for necessário, observe a compatibilidade química.</p>
+                <h3>INTERPRETAÇÃO DO DIAMANTE DE HOMMEL</h3>
+                <p>É uma simbologia que indica todos os riscos envolvendo o produto químico em questão.</p>
+                <h3>FICHA DE INFORMAÇÃO DE SEGURANÇA DE PRODUTOS QUÍMICOS</h3>
+                <p>A FISPQ (Ficha de Informação de Segurança de Produto Químico) é regulada pela NBR 14725 da ABNT. Esta deve ser entregue ao cliente que adquire o produto perigoso. Fornece informações sobre vários aspectos desses produtos químicos (substâncias ou preparados) quanto à proteção, à segurança, à saúde e ao meio ambiente. A FISPQ fornece, para esses aspectos, conhecimentos básicos sobre os produtos químicos, recomendações sobre medidas de proteção e ações em situação de emergência. Em alguns países, essa ficha é chamada Material Safety Data Sheet – MSDS. Legislações que fazer parte da NBR 14725: Resoluções 11/88 e 12/89 do CONMETRO: Regulamentação Metrológica e Quadro Geral de Unidades de Medida. Decreto 2657 de 03/07/98: Promulga a Convenção 170 da OIT, relativa à Segurança na Utilização de Produtos Químicos no Trabalho</p>
+                <h3>MODELO DE FISPQ (ESTUDO DIRIGIDO COM OS ALUNOS)</h3>
+                <h3>1 – IDENTIFICAÇÃO DO PRODUTO E DA EMPRESA</h3>
+                <ul>
+                    <li><strong>Nome do produto:</strong> G.L.P.</li>
+                    <li><strong>Código interno de identificação:</strong> Pb0025.</li>
+                </ul>
+                <p><strong>Nome da empresa:</strong> Refap S/A Endereço: Av. Getúlio Vargas, 11001.</p>
+                <p><strong>Telefone:</strong> 415-2080</p>
+                <h3>2 – COMPOSIÇÃO E INFORMAÇÃO SOBRE OS INGREDIENTES.</h3>
+                <h3>&gt;&gt;&gt; PREPARADO</h3>
+                <p>Nome químico comum ou nome genérico: PROPANO E BUTANO</p>
+                <ul>
+                    <li><strong>Sinônimos:</strong> Gás de cozinha, gás liquefeito de petróleo.</li>
+                    <li><strong>Registro CAS:</strong> 68476-85-7.</li>
+                    <li>Ingredientes que contribuam Propano (CAS 74-98-6): 40-60 % (v/v)</li>
+                    <li>para o perigo: Butano (CAS 106-97-8): 40-60 % (v/v)</li>
+                    <li>Etano (CAS 74-84-0), e mais leves: ax. 15% (v/v)</li>
+                </ul>
+                <p>Pentano (CAS 109-66-0), e mais pesados: 0,5 – 2,0 % (v/v).</p>
+                <h3>3 – IDENTIFICAÇÃO DE PERIGOS</h3>
+                <h3>PERIGOS MAIS IMPORTANTES</h3>
+                <ul>
+                    <li>– Perigos físicos e químicos: Gás inflamável.</li>
+                    <li>– Perigos específicos: Produto inflamável e asfixiante.</li>
+                </ul>
+                <h3>EFEITOS DO PRODUTO</h3>
+                <ul>
+                    <li>– Efeitos adversos à saúde humana: Produto asfixiante.</li>
+                    <li>– Principais sintomas: A inalação pode causar tonteira.</li>
+                </ul>
+                <h3>4 – MEDIDAS DE PRIMEIROS SOCORROS</h3>
+                <p><strong>Inalação:</strong> Remover a vítima para local arejado. Se a vítima não estiver respirando, aplicar respiração artificial. Se a vítima estiver respirando, mas com dificuldade, administrar oxigênio a uma vazão de 10 a 15 litros / minuto. Procurar assistência médica imediatamente, levando o rótulo do produto, sempre que possível.</p>
+                <p><strong>Contato com a pele:</strong> Retirar imediatamente roupas e sapatos contaminados. Lavar a pele com água em abundância, por pelo menos 20 minutos, preferencialmente sob chuveiro de emergência. Procurar assistência médica imediatamente, levando o rótulo do produto, sempre que possível.</p>
+                <p><strong>Contato com os olhos:</strong> Lavar os olhos com água em abundância, por pelo menos 20 minutos, mantendo as pálpebras separadas. Usar de preferência um lavador de lhos. Procurar assistência médica imediatamente, lavador de olhos. Procurar assistência médica imediatamente, levando o rótulo do produto, sempre que possível.</p>
+                <p><strong>Notas para o médico:</strong> Asfixiante simples. Ingestão não se aplica (produto gasoso).</p>
+                <h3>5 – MEDIDAS DE COMBATE A INCÊNDIO</h3>
+                <p><strong>Meios de extinção apropriados:</strong> Neblina d´água, pó químico e dióxido de carbono (CO2).</p>
+                <p><strong>Perigos específicos:</strong> Pode inflamar-se com o calor, fagulhas ou chamas. Vapores podem deslocar-se até uma fonte e ignição e provocar retrocesso de chamas. Manter-se longe dos tanque.</p>
+                <p><strong>Métodos especiais:</strong> Remover os recipientes da área de fogo, se isto puder ser feito sem risco. Resfriar com neblina d´água, os recipientes que estiverem expostos ao fogo, utilizando dispositivo manejado à distância, mesmo após a extinção do fogo. Se possível, combater a favor do vento. Não extinguir o fogo antes de estancar o vazamento. Em caso de fogo intenso em áreas de carga, usar mangueiras com suporte manejadas à distância ou canhão monitor. Se isso não for possível, abandonar a área e deixar queimar.</p>
+                <p><strong>Proteção dos bombeiros:</strong> Ventilação local exaustora ou geral diluidora (com renovação de ar) para manter a exposição abaixo do Limite de Tolerância.</p>
+                <p>Em ambientes fechados, usar equipamento de resgate com suprimentos de ar.</p>
+                <h3>6 – MEDIDAS DE CONTROLE PARA DERRAMAMENTO OU VAZAMENTO</h3>
+                <h4>Precauções pessoais</h4>
+                <ul>
+                    <li>– Remoção de fontes de ignição: Eliminar todas as fontes de ignição, impedir centelhas, fagulhas, chamas e não fumar na área de risco. Isolar o escapamento de todas as fontes e ignição.</li>
+                    <li>– Controle de poeira: Não se aplica (produto gasoso).</li>
+                    <li>– Prevenção da inalação e do contato Usar botas, roupas e luvas impermeáveis, óculos de segurança com a pele, mucosas e olhos herméticos para produtos químicos e proteção respiratória adequada.</li>
+                </ul>
+                <p><strong>Precauções ao meio ambiente:</strong> Estancar o escapamento se isto puder ser feito sem risco.</p>
+                <h4>Métodos para limpeza</h4>
+                <ul>
+                    <li>– Recuperação: Não se aplica (produto gasoso).</li>
+                    <li>– Neutralização: Diluir com o vapor ou neblina d´água evitando permanecer junto à nuvem de gás.</li>
+                </ul>
+                <p><strong>Nota:</strong> Contactar o órgão ambiente local, no caso de vazamento ou contaminação de águas superficiais, mananciais ou solos.</p>
+                <h3>7 – MANUSEIO E ARMAZENAMENTO</h3>
+                <h3>MANUSEIO</h3>
+                <p><strong>Medidas técnicas:</strong> Providenciar ventilação local exaustora onde os processos assim o exigem. Todos os elementos condutores de sistema em contato com o produto devem ser aterrados eletricamente. Usar ferramentas anti-faiscantes.</p>
+                <ul>
+                    <li>– Prevenção da exposição do trabalhador: Utilizar equipamentos de proteção individual (EPI) para evitar o contato direto com oproduto.</li>
+                </ul>
+                <p><strong>Orientações para manuseio seguro:</strong> Manipular respeitando as regras gerais de segurança e higiene industrial.</p>
+                <h3>ARMAZENAMENTO</h3>
+                <p><strong>Medidas técnicas:</strong> O local de armazenamento deve ter o piso, isento de materiais combustíveis e com dique de contenção para reter o produto em caso de vazamento.</p>
+                <h4>Condições de armazenamento</h4>
+                <ul>
+                    <li>– Adequadas: Armazenar em esferas pressurizadas ou tanques refrigerados. Em local bem ventilado, à temperatura ambiente, sob pressão de 15 kgf/cm2, distante de fontes de ignição.</li>
+                </ul>
+                <p><strong>Produtos e materiais incompatíveis:</strong> Pode reagir com agentes oxidantes.</p>
+                <h3>8 – CONTROLE DE EXPOSIÇÃO E PROTEÇÃO INDIVIDUAL</h3>
+                <p><strong>Medidas de controle de engenharia:</strong> Manipular o produto em local com boa ventilação natural ou mecânica, de forma a manter a concentração de vapores inferior ao Limite de Tolerância.</p>
+                <h4>Parâmetros de controle</h4>
+                <ul>
+                    <li>– Limites de exposição ocupacional:</li>
+                    <li>– Valor limite (Brasil, Portaria MTb): Butano: Limite de tolerância – média ponderada (48 h/semana)= 1090 mg/m3 (470 ppm).</li>
+                    <li>Limite de tolerância – valor máximo = 735 mg/m3 (588 ppm).</li>
+                    <li>Grau de insalubridade = médio.</li>
+                    <li>– Valor limite (EUA, ACGIH): Butano: TLV/TWA: 800 ppm</li>
+                    <li><strong>GLP:</strong> TLV/TWA: 1000 ppm.</li>
+                    <li>– Valor limite (EUA, NIOSH): Butano: IDLH= 19.000 ppm.</li>
+                    <li><strong>GLP:</strong> IDLH= 19.000 ppm.</li>
+                    <li><strong>Propano:</strong> IDLH= 19.000 ppm.</li>
+                </ul>
+                <h4>Equipamento de Proteção Individual</h4>
+                <ul>
+                    <li>– Proteção respiratória: Em baixas concentrações, usar respirador com filtro químico para vapores orgânicos. Em altas concentrações, usar equipamento de respiração autônomo ou conjunto de ar mandado.</li>
+                    <li>– Proteção das mãos: Luvas de PVC em atividades de contato direto com o produto.</li>
+                    <li>– Proteção dos olhos: Nas operações onde possam ocorrer projeções ou respingos, recomenda-se o uso de óculos de segurança ou protetor facial.</li>
+                    <li>– Proteção da pele e do corpo: Uso de calças e mangas compridas para prevenir queimaduras por baixa temperatura.</li>
+                </ul>
+                <p><strong>Precauções especiais:</strong> Manter chuveiros de emergência e lavador de olhos disponíveis nos locais onde haja manipulação do produto.</p>
+                <p><strong>Medidas de higiene:</strong> Higienizar roupas e sapatos após o uso. Métodos gerais de controle utilizados em Higiene Industrial devem minimizar a exposição ao produto. Não comer, beber ou fumar ao manusear produtos químicos. Separar as roupas de trabalho das roupas comuns.</p>
+                <h3>9 – PROPRIEDADES FÍSICO-QUÍMICAS</h3>
+                <p>Aspecto</p>
+                <ul>
+                    <li>– Estado físico: Gasoso</li>
+                    <li>– Cor: Incolor</li>
+                    <li>– Odor: Característico</li>
+                </ul>
+                <h4>Temperaturas específicas</h4>
+                <ul>
+                    <li>– Ponto de ebulição: 2 ºC (G.L.P.); -42,5 ºC (propano)</li>
+                </ul>
+                <p><strong>Temperatura de auto ignição:</strong> Butano: 405°C</p>
+                <p><strong>Propano:</strong> 466°C</p>
+                <p><strong>Densidade de vapor:</strong> Butano: 2,046</p>
+                <p><strong>Propano:</strong> 1,56</p>
+                <p><strong>Densidade:</strong> 0,5 – 0,6</p>
+                <p>Solubilidade</p>
+                <ul>
+                    <li>– Na água: Insolúvel</li>
+                    <li>– Em solventes orgânicos: Bastante solúvel</li>
+                </ul>
+                <p><strong>Parte volátil:</strong> 100% (v/v)</p>
+                <h3>10 – ESTABILIDADE E REATIVIDADE</h3>
+                <h4>Condições específicas</h4>
+                <p><strong>Instabilidade:</strong> Estável sob condições normais de uso.</p>
+                <p><strong>Materiais / substâncias incompatíveis:</strong> Pode reagir com agentes oxidantes</p>
+                <h3>11 – INFORMAÇÕES TOXICOLÓGICAS</h3>
+                <p><strong>Sintomas:</strong> Por inalação pode causar torneira.</p>
+                <h4>Efeitos locais</h4>
+                <ul>
+                    <li>– Inalação: Pode provocar irritação das vias aéreas superiores e dificuldade respiratória.</li>
+                    <li>– Contato com a pele: Liquefeito é praticamente não prejudicial porque é muito volátil e evapora rapidamente, porém pode causar queimadura por baixa temperatura.</li>
+                    <li>– Contato com os olhos: O contato com o líquido, pode causar irritação e queimaduras devido à baixa temperatura.</li>
+                </ul>
+                <h4>Toxicidade crônica</h4>
+                <ul>
+                    <li>– Inalação: Em altas concentrações atua como asfixiante simples por reduzir a concentração de oxigênio no ar.</li>
+                </ul>
+                <h3>12 – INFORMAÇÕES ECOLÓGICAS</h3>
+                <p><strong>Mobolidade:</strong> Face a sua alta densidade, tende a se dispensar inicialmente deslocando-se a baixa altura.</p>
+                <p><strong>Impacto ambiental:</strong> Poderão ocorrer efeitos de contaminação atmosférica próximo a fonte de vazamento.</p>
+                <h4>Ecotoxicidade</h4>
+                <ul>
+                    <li>– Efeitos sobre organismos aquáticos: Não é considerado passível de causar danos a vida aquática.</li>
+                    <li>– Efeitos sobre organismos do solo: Não é considerado passível de causar danos ao solo.</li>
+                </ul>
+                <p>13 – CONSIDERAÇÕES SOBRE TRATAMENTO E DISPOSIÇÃO Métodos de tratamento e disposição</p>
+                <ul>
+                    <li>– Produto: O tratamento é a disposição do produto devem ser avaliados tecnicamente, caso a caso.</li>
+                    <li>– Embalagens usadas: Descartar em instalação autorizada.</li>
+                </ul>
+                <h3>14 – INFORMAÇÕES SOBRE TRANSPORTE</h3>
+                <h4>Regulamentações nacionais</h4>
+                <p><strong>Vias terrestres (MT, Resolução 420/2004):</strong> Número ONU: 1075</p>
+                <p><strong>Nome apropriado para embarque:</strong> Gás Liquefeito de Petróleo – GLP</p>
+                <p><strong>Classe de Risco:</strong> 2.1</p>
+                <p><strong>Número de Risco:</strong> 23</p>
+                <p><strong>Grupo de embalagem:</strong> –</p>
+                <p><strong>Provisões especiais:</strong> 88</p>
+                <p><strong>Quantidade isenta:</strong> 333 kg</p>
+                <h3>15 – REGULAMENTAÇÕES</h3>
+                <p>Etiquetagem</p>
+                <p><strong>Classificação conforme NFPA:</strong> Incêndio: 4</p>
+                <p><strong>Saúde:</strong> 1</p>
+                <p><strong>Reatividade:</strong> 0</p>
+                <h3>16 – OUTRAS INFORMAÇÕES</h3>
+                <p><strong>Referências bibliográficas:</strong> Seção 14: Regulamento do Transporte Terrestre de Produtos Perigosos do Ministério de Transporte (Resolução 420 de 12 de Fevereiro de 2004).</p>
+                <p><strong>Nota:</strong> As informações e recomendações constantes desta publicação foram pesquisadas e compiladas de fontes idôneas e capacitadas para emiti-las, sendo os limites de sua aplicação os mesmos das respectivas fontes. Os dados dessa ficha de informação referem-se a um produto específico e podem não ser válidos onde este produto estiver sendo usado em combinação com outro. A REFAP esclarece que os dados por ela coletados são transferidos sem alterar seu conteúdo ou significado.</p>
+                <h3>FICHA DE EMERGÊNCIA DE PRODUTOS QUÍMICOS</h3>
+                <p>A ficha de emergência é um documento de porte obrigatório para o transporte de produtos perigosos, conforme prevê o art. 22 do RTPP (regulamento para o transporte de produtos perigosos) aprovado pelo Dec. 96.044/88 e é prevista ainda na Resolução 420/04 da ANTT.</p>
+                <p>A ficha de emergência é regulada pela NBR7503 da ABNT e acompanha o produto desde o seu acondicionamento da carga até o destinatário do produto. A NBR 7503 especifica os requisitos e as dimensões para a confecção da ficha de emergência e do envelope para o transporte terrestre de produtos perigosos, bem como instruções para o preenchimento da ficha e do envelope.</p>
+                <h3>MODELO DE FICHA DE EMERGÊNCIA DE PRODUTOS QUÍMICOS</h3>
+                <h3>(ESTUDO DIRIGIDO COM OS ALUNOS)</h3>
+                <h3>AQUISIÇÃO DE PRODUTOS QUÍMICOS</h3>
+                <p>A área de meio ambiente mantém atualizada listagem de substâncias cujo uso encontra-se proibido nas unidades operacionais da VALE, considerando suas características perigosas e riscos à saúde e segurança conforme determinado no Anexo 2 do REG-0027-DIAM.</p>
+                <p>Antes da aquisição de novo produto químico perigoso que não conste do inventário, esta listagem deverá ser consultada para que o requisitante se certifique que o mesmo não se trata de substância proibida na Vale.</p>
+                <h4>Sistema de detecção e Combate a incêndio</h4>
+                <p>Os sistemas de proteção contra incêndio em áreas tais como: áreas de armazenamento (inclusive de resíduos), laboratórios, armazéns de suprimentos, ilhas de carregamentos, postos de abastecimentos, áreas de processamento devem ser adequadas às necessidades da instalação contemplando, quando aplicável, os seguintes dispositivos:</p>
+                <ul>
+                    <li>Rede de hidrantes e acessórios</li>
+                    <li>Extintores de pó químico seco</li>
+                    <li>Chuveiros automáticos</li>
+                    <li>Sistema de detecção</li>
+                    <li>Alarme de emergência</li>
+                </ul>
+                <p>Inertização.</p>
+                <h4>Equipamentos de ProTeção Individual e Coletiva</h4>
+                <p>As áreas de armazenamento (inclusive de resíduos), laboratórios, ilhas de carregamentos, postos de abastecimentos e áreas de processamento devem ser adequadas às necessidades da instalação contemplando, quando aplicável, os seguintes dispositivos: lava-olhos; chuveiros de emergência; os laboratórios devem possuir também capelas com sistema de exaustão.</p>
+                <p>Para lava-olhos e chuveiros de emergência não deve existir nenhum dispositivo de bloqueio entre a válvula de abertura e a rede de abastecimento de água. Caso exista algum registro por necessidade de manutenção da linha o mesmo deve ser bloqueado aberto.</p>
+                <p>Os EPI’s necessários no manuseio de produtos químicos deverão estar de acordo com exposição ao risco, catálogo homologado vale e registrados na Ficha Individual de EPI.</p>
+                <h3>CONCLUSÕES</h3>
+                <h4>Gerentes/Prepostos</h4>
+                <p>Garantir o cumprimento integral deste procedimento em sua área de atuação.</p>
+                <p>Executantes do manuseio, transporte interno e armazenamento de produtos químicos:</p>
+                <p>Cumprir todos os itens deste TREINAMENTO.</p>
+                <h3>SESMT</h3>
+                <p>Acompanhar a inspeção de cargas e meios de transporte de produtos perigosos químicos da entrega e saída na Vale, quando solicitado; tomar as providências cabíveis para que as irregularidades verificadas sejam sanadas.</p>
+                <h4>Meio Ambiente</h4>
+                <p>Manter atualizados o inventário de produtos químicos perigosos e a lista de substâncias de uso proibido na Vale.</p>
+                <h3>CADERNO DO ALUNO</h3>
+                <h3>(ANOTAÇÕES NO DECORRER DO TREINAMENTO)</h3>
+                <h3>“SUA VIDA DEPENDE DE SEUS ATOS PREVENCIONISTAS”</h3>
+                <h3>NOME DO COLABORADOR</h3>
+                <h3>MATR</h3>
+                <h3>EMPRESA</h3>
+                <h3>DATA</h3>
+                <h3>LOCAL DO TREINAMENTO</h3>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/brigada-incendio.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
+
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/brigada-incendio.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

@@ -1,125 +1,64 @@
-0 
-Apagar botão voltar aos cursos
+# Site de cursos: como está organizado
 
-0.1
-Apagar Logo
+Todas as páginas (menos a inicial, `index.html`, que usa `index.css`) usam um único visual: `src/assets/css/site.css` (só tema claro, pedido do cliente).
+Não coloque `<style>` nem `<script>` dentro das páginas: o funcionamento fica nos scripts de `src/assets/js/`.
 
-2
-<div id="img"><img src="https://cestsegtrabalho.com.br/wp-content/uploads/2022/09/logo-e1663851774609.png" width="28%"></div>
+| Páginas | Script | O que fazem |
+|---|---|---|
+| `src/assets/page/capamodulo/*.html` (capa do curso) | `acesso.js` | Objetivo do curso + formulário com a senha do estudo; abre o app ou o módulo de estudo |
+| `src/assets/page/modulos/*.html` (material de estudo) | `modulo.js` | Vídeo + Módulos 1 a 4 em abas; no fim, "Fazer a prova" |
+| `src/assets/page/page-racs/*.html` e `pages-cursos/*.html` | `acesso.js` | Apostila em PDF + formulário **sem senha** que registra no histórico e abre a prova |
+| `src/assets/page/racs.html` e `src/provas/provas.html` | (nenhum) | Listas de RACs e de provas |
+| `src/assets/acessos/*.html` (acesso à prova) | `acesso.js` | Dados do aluno + senha da prova; registra no histórico e abre a prova |
+| `src/provas/*.html` (provas) | `prova.js` + `pdf.js` | Correção e comprovante em PDF |
+| `src/modules/presenca.html` (lista de presença) | `presenca.js` + `pdf.js` | Comprovante de presença em PDF |
 
-3 - tirar 1 br respostas
+O formulário do `acesso.js` é configurado no `<main class="acesso">`: `data-destino` (página aberta no fim), `data-senha` (`prova`, `estudo` ou `nao`) e `data-registrar` (`sim` grava o início da prova no histórico).
+Os dados do aluno ficam guardados no aparelho (`localStorage`: `name`, `cpf`, `empresa`, `email`, `whatsapp`) e já preenchem a página seguinte.
 
-3.5 
-Numerar questões 1 a 5
+Senhas do estudo e da prova: painel `app.cestsegtrabalho.com.br/desenvolvedor`.
 
-4 - colocar nas oções ocultas das questoes
-<div id="conteudo"></div>
+## Arquivo de uma prova
 
-9 - colocar no aprovado 
-                //diminui espaço entre questões
-                ocultarElementoHTML()
-                // Pega NOME e CPF do aluno
-var name = localStorage.getItem("name")
-var cpf = localStorage.getItem("cpf")
-window.alert(`Parabéns, ${name}, você foi aprovado`)
-window.scroll(top)
-var voceAprovado = `
-<p id="linha">______________________________________________________</p>
-<h4 id="nomeAluno">Nome do aluno(a): ${name}</h4>
-<h4>CPF: ${cpf}</h4>
-<h2>Parabéns, você foi aprovado(a)!</h2>`
-                var SiteAprovado = `<div id="">
-                    <h2 id="parabens">Parabéns, você foi aprovado(a)!</h2>
-<h3 id="naoprecisa">Não precisa fazer mais nada, você já está registrado.</h3><br>
-<h4 id="Escolha" style="font-weight: 600;">Escolha uma opção abaixo:</h4><br>
-<button id="button_imprimir" onclick="window.print(); return false" style="cursor: pointer;">Baixar Prova: Opcional</button><br><br>
-<a href="https://api.whatsapp.com/send?phone=5521973561012&text=Quero%20Solicitar%20Or%C3%A7amento"><button>Solicitar Orçamento</button></a><br><br>
-<a href="https://cestsegtrabalho.com.br/index.php/produto/primeiros-socorros/"><button id="btn_certificado">Vi no site <br> Pagamento de Certificado <br> e Reciclagem</button></a><br><br>
-<a href="https://cestsegtrabalho.com.br/"><button id="conteudoAprovado">Voltar aos Cursos</button></a><br><br>
-                </div>`
-                document.getElementById("idvoceAprovado").innerHTML = SiteAprovado
-                document.getElementById('subtitulo').innerHTML = voceAprovado
-                botaorefazer()
-                corrigirdesaparecer()
-                getNomeCPF()
+Cada prova tem só as perguntas:
 
-10 - incluir funções abaixo
-        // Pega NOME e CPF do aluno
-        function getNomeCPF(nome_aluno, cpf_aluno){
-            var nome_aluno = document.getElementById('nome_aluno').value
-            var cpf_aluno = document.getElementById('cpf_aluno').value
+```html
+<main class="prova" data-nota-minima="80">
+    <header class="prova-topo">... logo e <h1 class="prova-titulo">Nome da prova</h1></header>
+    <form id="prova-form" class="prova-questoes" novalidate>
+        <fieldset class="questao">
+            <legend>Texto da pergunta</legend>
+            <label class="opcao"><input type="radio" name="q1" value="errada"><span>Opção</span></label>
+            <label class="opcao"><input type="radio" name="q1" value="certa"><span>Opção certa</span></label>
+        </fieldset>
+    </form>
+</main>
+```
 
-            console.log(nome_aluno + cpf_aluno)
-        }
-        //ocultar elemento "conteudo" HTML
-        function ocultarElementoHTML() {
-                function Element1(){
-                var node = document.getElementById("conteudo1")
-                if (node.parentNode) {
-                    node.parentNode.removeChild(node)
-                }
-            }
-            function Element2(){
-                var node = document.getElementById("conteudo2")
-                if (node.parentNode) {
-                    node.parentNode.removeChild(node)
-                }
-            }
-            function Element3(){
-                var node = document.getElementById("conteudo3")
-                if (node.parentNode) {
-                    node.parentNode.removeChild(node)
-                }
-            }
-            function Element4(){
-                var node = document.getElementById("conteudo4")
-                if (node.parentNode) {
-                    node.parentNode.removeChild(node)
-                }
-            }
-            function Element5(){
-                var node = document.getElementById("conteudo5")
-                if (node.parentNode) {
-                    node.parentNode.removeChild(node)
-                }
-            }
-            Element1()
-            Element2()
-            Element3()
-            Element4()
-            Element5()
-            }
+- A resposta certa é a opção com `value="certa"` (uma por questão). O `name` muda por questão: `q1`, `q2`...
+- Números das questões e letras (A, B, C...) são colocados pelo script: não escreva no texto.
+- Nota mínima: `data-nota-minima` em porcentagem (padrão 80).
+- Prova nova: copie uma prova existente e troque título e perguntas.
 
-11 Style
+## Comprovante
 
-        #img{
-            align-items: center;
-            display: flex;
-            flex-direction: column;
-        }
-        img{
-            display: flex;
-            text-align: center;
-        }
+Quando o aluno é aprovado, aparece o comprovante. O PDF é gerado no próprio navegador (biblioteca html2pdf.js, carregada do jsDelivr só nessa hora):
+"Baixar comprovante (PDF)" baixa o arquivo direto e, nos celulares que permitem, "Enviar comprovante" abre o compartilhar (WhatsApp, e-mail...) com o PDF anexado.
+Se a biblioteca não carregar, o botão abre a impressão do navegador como reserva.
+Os dados vêm do `localStorage`, gravados pela página de acesso: `name`, `cpf`, `empresa`, `email` e `whatsapp`.
 
-        #nomeAluno{
-            margin-top: -1.3%;
-        }
-12 Style
-        @media (max-width:400px) {
-            #nome_aluno{
-            margin: 10px;
-            width: 200px;
-            }
+## Páginas de acesso (`src/assets/acessos/*.html`)
 
-            #cpf_aluno{
-                width: 200px;
-            }
+Cada página tem só:
 
-            #nomeAluno{
-            margin-top: -5%;
-            }
-        }
+- `<title>`: vai para o histórico do aluno, não mude sem necessidade;
+- o nome do curso no `<h1 class="prova-titulo">`;
+- `data-prova` no `<main>`: o link da prova.
 
-14
-Apagar img visibity hidden do @ print
+Campos obrigatórios: nome, CPF (com dígito conferido), WhatsApp e senha. E-mail e empresa são opcionais.
+Página de acesso nova: copie uma existente e troque esses três itens.
+
+## Módulos de estudo
+
+Cada módulo tem o vídeo (Google Drive) e quatro `<section class="modulo-texto">`. O texto é HTML comum: `<h3>` para títulos, `<p>` para parágrafos e `<ul><li>` para listas.
+O botão "Fazer a prova" aponta para a página de acesso do curso.

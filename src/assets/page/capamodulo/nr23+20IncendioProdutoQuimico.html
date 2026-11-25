@@ -1,160 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> CURSO NR 23 - Básico em Combate a Incêndio + NR 20
+    <title>CURSO NR 23 - Básico em Combate a Incêndio + NR 20
         (Básico + Integração)</title>
-    
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/acesso.js" defer></script>
 </head>
 <body>
-    <h1>NR 23 - Básico em Combate a Incêndio + NR 20
-        (Básico + Integração)</h1>
-    <div class="div-father">
-        <!-- Imagem do módulo -->
-        <div>
-            <img src="/src/assets/img/capa de modulos/nr23+20.png" alt="Capa do módulo Primeiros Socorros">
-        </div>
-        <!-- Formulário -->
-        <div>
-                <p>
-                    Sobre o Curso
-NR 23 - Básico em Combate a Incêndio + NR 20 (Básico + Integração)
-PROGRAMA DE QUALIFICAÇÃO PROFISSIONAL
-Objetivo
-Capacitar os colaboradores visando o aprimoramento técnico, atendimento da legislação vigente de segurança e saúde ocupacional e garantir atualização continuada dos treinamentos nos temas específicos de acordo com a função a ser exercida.
-                </p>
-                <header>
- 
-                    <style type="text/css">
-                    input {
-                        align-content: center;
-                        align-items: center;
-                        width: 100%
-                    }
-               
-                </style>
-               <form action="" method="post" onsubmit="return validarSenha()">
-                <input type="text" name="$Nome" placeholder="Nome" required>
-                <input type="text" name="$CPF" placeholder="CPF:" required> <!-- Corrigido -->
-                <input type="text" name="$Empresa ou Particular" placeholder="Nome da empresa ou Particular"> <!-- Corrigido -->
-                <input type="text" name="$Whatsapp" placeholder="Whatsapp" required/>
-                <input type="text" id="senha" placeholder="Digite a senha" required>
-                       <input type="text" name="honeypot" style="display:none">
-                       <input type="hidden" name="accessKey" value="91842200-0b17-4fa6-a9fd-84098f62897b">
-                       <input type="hidden" name="subject" value="Um aluno começou a estudar" />
-                       <input type="hidden" name="replyTo" value="treinamentonrs@gmail.com">
-                       <input type="hidden" name="redirectTo" value="">
-                       <input type="submit" value="Estudar e Aguardar até a Prova"/>
-               </form>
-               <script>
-                function validarSenha() {
-                    var senha = document.getElementById("senha").value;
-                    // A senha do estudo fica no backend (trocada no painel /desenvolvedor do app)
-                    fetch('https://genilson-next.vercel.app/api/senha-acesso/validar', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ tipo: 'estudo', senha: senha.trim() })
-                    })
-                        .then(function (resposta) {
-                            if (!resposta.ok) throw new Error('Erro ao verificar a senha');
-                            return resposta.json();
-                        })
-                        .then(function (dados) {
-                            if (dados.valida !== true) {
-                                alert("Senha incorreta! Tente novamente.");
-                                return;
-                            }
-                            window.location.href = "https://app.cestsegtrabalho.com.br/cursosimples/23+20incendio+produtoquimico";
-                        })
-                        .catch(function () {
-                            alert("Não foi possível verificar a senha. Confira sua internet e tente de novo.");
-                        });
-                    return false; // Permite o envio se a senha estiver correta // Permite o envio se a senha estiver correta
-                }
-                </script>
-               </header>                                                                                                                                                                           
-        </div>
-    </div>
+    <!-- Capa do curso. Visual em /src/assets/css/site.css; formulário em /src/assets/js/acesso.js (senha do estudo, trocada no painel /desenvolvedor do app). data-destino é onde o aluno estuda. -->
+    <main class="prova acesso capa" data-destino="https://app.cestsegtrabalho.com.br/cursosimples/23+20incendio+produtoquimico" data-senha="estudo" data-registrar="nao">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Curso online</p>
+            <h1 class="prova-titulo">NR 23 - Básico em Combate a Incêndio + NR 20 (Básico + Integração)</h1>
+        </header>
+
+        <section class="capa-cartao">
+            <img class="capa-imagem" src="/src/assets/img/capa de modulos/nr23+20.png" alt="Capa do curso NR 23 - Básico em Combate a Incêndio + NR 20 (Básico + Integração)">
+            <div class="capa-texto">
+                <h2>Objetivo do curso</h2>
+                <p>Capacitar os colaboradores visando o aprimoramento técnico, atendimento da legislação vigente de segurança e saúde ocupacional e garantir atualização continuada dos treinamentos nos temas específicos de acordo com a função a ser exercida.</p>
+            </div>
+        </section>
+
+        <form id="acesso-form" class="acesso-form" novalidate>
+
+            <p class="acesso-passos">Preencha seus dados e a senha do curso para começar a estudar. Depois, faça a prova online.</p>
+            <div class="campo">
+                <label for="acesso-nome">Nome completo</label>
+                <input type="text" id="acesso-nome" autocomplete="name" placeholder="Seu nome completo">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="acesso-cpf">CPF</label>
+                <input type="text" id="acesso-cpf" inputmode="numeric" placeholder="000.000.000-00">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="acesso-whatsapp">WhatsApp</label>
+                <input type="tel" id="acesso-whatsapp" autocomplete="tel-national" placeholder="(00) 00000-0000">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="acesso-empresa">Empresa onde trabalha <span class="campo-opcional">(opcional)</span></label>
+                <input type="text" id="acesso-empresa" autocomplete="organization" placeholder="Nome da empresa ou particular">
+                <p class="campo-erro" hidden></p>
+            </div>
+            <div class="campo">
+                <label for="acesso-senha">Senha do curso</label>
+                <div class="senha-caixa">
+                    <input type="password" id="acesso-senha" inputmode="numeric" autocomplete="off" placeholder="Só números">
+                    <button type="button" class="senha-olho" aria-label="Mostrar senha" aria-pressed="false"><svg class="olho-aberto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><svg class="olho-fechado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.1M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+                </div>
+                <p class="campo-erro" hidden></p>
+            </div>
+            <p id="acesso-aviso" class="acesso-aviso" role="alert" hidden></p>
+            <button type="submit" class="botao botao-principal botao-grande">Começar a estudar</button>
+
+        </form>
+    </main>
 </body>
-<style>
-    /* Estilos globais */
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-
-    h1 {
-        margin-top: 20px;
-        font-size: 2rem;
-    }
-
-    .div-father {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 20px;
-        gap: 20px;
-    }
-
-    p {
-            max-width: 400px;
-            text-align: justify;
-            margin: 0 auto 20px auto;
-            line-height: 1.6;
-        }
-
-    /* Responsividade: alinha imagem e formulário lado a lado em telas maiores */
-    @media (min-width: 768px) {
-        .div-father {
-            flex-direction: row;
-            justify-content: center;
-        }
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-        border-radius: 10px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    }
-
-    form {
-        display: flex;
-        flex-direction: column;
-        gap: 15px;
-        width: auto;
-        max-width: 400px;
-        border: 1px solid #ccc; /* Borda fina */
-        padding: 20px;
-        border-radius: 10px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    }
-
-    input[type="text"] {
-        padding: 10px;
-        font-size: 1rem;
-        border: 1px solid #ccc;
-        border-radius: 5px;
-        width: auto;
-    }
-
-    input[type="submit"] {
-        padding: 10px;
-        font-size: 1rem;
-        background-color: black; /* Botão preto */
-        color: white; /* Texto branco */
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-    }
-
-    input[type="submit"]:hover {
-        background-color: #333; /* Cor mais clara no hover */
-    }
-</style>
 </html>

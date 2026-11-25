@@ -1,605 +1,348 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-
+    <title>Estudo - EAR (NR 06) Equipamento Autônomo de Respiração</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1OWIkrnCTknr09zLoICPJVeNUIkfeMVa9/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">EAR (NR 06) Equipamento Autônomo de Respiração</h1>
+        </header>
 
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1OWIkrnCTknr09zLoICPJVeNUIkfeMVa9/preview" title="Vídeo do curso EAR (NR 06) Equipamento Autônomo de Respiração" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
 
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
 
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h3>CONTEÚDO PROGRAMÁTICO</h3>
+                <p>Medidas de controle coletivo e administrativo; Conhecendo os riscos; Efeitos dos contaminantes à saúde; Como se proteger dos contaminantes; Selecionando o respirador adequado; Como identificar um bom respirador; Como colocar adequadamente um respirador; Vida útil dos filtros e os respiradores utilizados; Cuidados com o respirador; Frequência do treinamento; Situações de Emergência; Estudos de Caso (Positivos e Negativos); Energias Perigosas relativas ao PPR (LOTO); Prevenção de acidentes; EPI específicos conforme atividade; NR 06 Treinamentos de Equipamentos Autônomos de Respiração – EAR e Ar Mandado; Procedimentos e noções de primeiros socorros; Percepção dos riscos e fatores que afetam as percepções das pessoas; Impacto e fatores comportamentais na segurança; Fator medo; Consequências da Habituação do risco; A importância do conhecimento da tarefa; Entendimentos sobre Ergonomia; Análise de posto de trabalho; Riscos ergonômicos; Avaliação Teórica e Prática e outros.</p>
+                <p>O equipamento autônomo de respiração é um aparelho de ar comprimido autossuficiente, desenvolvido com a finalidade de promover maior segurança aos profissionais em situações de emergência. Com as diversas versões disponíveis do equipamento autônomo de respiração IBR Fênix, desenvolvidas conforme a norma de segurança europeia – EN 137 e NBR 13716 com a mais alta tecnologia, é possível suprir a demanda de ar respirável com muito mais segurança. Além de máxima segurança, o equipamento autônomo de respiração apresenta inúmeras vantagens, como o conforto proporcionado pelo suporte anatômico, moldado para distribuição do peso; suporte anti-estático de alta resistência, capaz de evitar deterioração por agentes químicos ou orgânicos; manômetro de pressão fosforescente, que permite conferir de forma ágil a reserva de ar disponível; máscara facial panorama e redutor de pressão, fabricados com os mais rigorosos padrões de segurança.</p>
+                <p>É importante considerar alguns fatores para a escolha formal do equipamento autônomo de respiração: durabilidade, facilidade de operação, baixo custo de manutenção, conforto e confiabilidade, garantidos por empresas conceituadas no segmento e certificação.</p>
+                <p>A presença de gases é o maior risco para a segurança do trabalhador em ambientes fechados. E para garantir que os colaboradores possam desempenhar seu trabalho dentro desses locais, deve-se conhecer os riscos que eles poderão correr. No caso dos gases, é necessário saber quais tipos de gases oferecem quais riscos dentro do espaço confinado. Então separamos aqui uma tabela com a classificação dos riscos dos gases e quais são os mais perigosos.</p>
+                <h4>Quais os riscos classificados?</h4>
+                <p>Podemos classificar os gases que podem estar presentes em espaços confinados em três diferentes grupos. Esses grupos nós chamamos de T. I. A dos gases: Gases Tóxicos, Gases Inflamáveis e Gases Asfixiantes Simples, todos são gases perigosos. Para cada classificação existe um procedimento diferente de segurança. Portanto a empresa deve estar bem atenta para qual dos tipos irá enfrentar. É importante saber que os gases podem estar classificados em mais de uma categoria, porém deve se considerar previamente o primeiro risco, isto é, a situação na qual o gás será o perigo mais iminente à vida humana.</p>
+                <h4>Gases Tóxicos</h4>
+                <p>Os gases tóxicos são aqueles que em pequenas quantidades fazem mal ao ser humano. Esse tipo de gases perigosos podem estar presentes no espaço, porém em quantidades muito pequenas (pare se ter uma ideia, a medida utilizada é PPM, ou seja, partes por milhão), tendo que estar abaixo do chamado Limite de Tolerância. É possível consultar o LT de um gás dentro da NR15, anexo 11. Lá existe uma tabela com as informações sobre a composição e limite de exposição de cada gás. Monóxido de carbono e gás sulfídrico são alguns dos gases tóxicos mais comuns em ambientes confinados.</p>
+                <h4>Gases Inflamáveis</h4>
+                <p>Os gases inflamáveis são àqueles que quando atingem a mistura ideal entre oxigênio, gás e temperatura de ignição entram em combustão, existem vários fatores a serem considerados como Limite Inferior de inflamabilidade do gás, ponto de fulgor, ponto de ignição…. Cada gás tem suas características próprias, como por exemplo:</p>
+                <h4>Metano CH4</h4>
+                <p><strong>Limite Inferior de Inflamabilidade:</strong> 5,0 % em volume</p>
+                <p><strong>Temperatura de ignição:</strong> 540,4 °C</p>
+                <h4>Asfixiantes simples</h4>
+                <p>Asfixiantes Simples são aqueles que em pequenas quantidades não reagem no organismo, mas ao ganhar volume deslocam o ar, causando a asfixia, ou seja, o nível da presença deles no espaço que os determinam se são gases perigosos à vida humana ou não. Os gases mais comuns por essa reação são o Nitrogênio (N2) e Argônio (Ar).</p>
+                <p>SETORES AOS QUAIS SE DESTINA O USO DE EQUIPAMENTO AUTÔNOMO DE RESPIRAÇÃO O equipamento autônomo de respiração possui alta versatilidade de uso e operação, por isso destaca-se como um instrumento básico para as equipes de resgate, trabalhadores de espaços confinados e atmosferas IPVS e intervenções rotineiras em que os trabalhadores possam ser submetidos a longas jornadas de trabalho que acarretem deficiência de oxigênio ou expostos aos ambientes altamente contaminados, com grandes concentrações de substâncias químicas ou gases tóxicos.</p>
+                <p>O equipamento autônomo com respirador facial e cilindro nada mais é que uma espécie de colete com espaço para inserção de um cilindro de ar comprimido. Este, por sua vez, é acoplado a uma máscara para respiração.</p>
+                <p>O seu foco é proteger o seu usuário da inalação de ar contaminado ou deficiente em oxigênio, situação não incomum no trabalho em locais confinados, uma vez que não há circulação de ar suficiente para eliminação de toxinas, por exemplo.</p>
+                <p>Mais adiante nesse texto, falaremos ainda mais sobre os pormenores desse equipamento de proteção individual tão importante para o trabalhador. Curioso para aprender mais sobre o Respirador Autônomo? Continue lendo esse texto!</p>
+                <h4>O que compõe o respirador autônomo</h4>
+                <p>Primeiramente o equipamento autônomo é constituído por três peças fundamentais:</p>
+                <ul>
+                    <li>Suporte que é o que segura as peças do equipamento junto ao operador, pode ser confundida com um cinto de paraquedista</li>
+                    <li>Máscara facial completa que é responsável por proteger a face do indivíduo contra o contaminante externo (fumaça, por exemplo) ou somente concentrar o ar pressurizado para respiração</li>
+                </ul>
+                <p>Por fim, o Cilindro de ar pressurizado. Ele é responsável por armazenar o ar respirável para que o trabalhador possa entrar em um ambiente de risco.</p>
+                <p>Quanto aos equipamentos mais modernos, não raro, é possível encontrar um manômetro digital, este irá identificar a capacidade do cilindro e confrontar com o nível de respiração do indivíduo. Isso dá uma boa métrica para que um bombeiro saiba quanto tempo ele poderá continuar com a atividade em segurança.</p>
+                <p>Além do manômetro, existe também um sistema de comunicação por luzes que é integrado ao capacete. Ademais, a válvula de demanda de ar que entrega exatamente a quantidade que o indivíduo precisa, ou seja, quando mesmo exala a válvula se fecha, evitando desperdício de ar respirável.</p>
+                <p>A máscara em si é feita para permitir um amplo campo de visão (180o) o que proporciona uma visão panorâmica de toda a situação que o indivíduo está envolvido.</p>
+                <p>Não somente, também é integrado um sistema de comunicação eficiente para que o indivíduo possa se comunicar com a equipe externa, algo primordial para ação dos bombeiros, por exemplo.</p>
+                <p>Claro, isso irá variar de acordo com cada fabricante, contudo, isso é o que se tem de estado da arte.</p>
+                <h3>QUANDO UTILIZAR O EQUIPAMENTO AUTÔNOMO</h3>
+                <p>Diversas situações pedem o uso do equipamento autônomo, mas podemos ressaltar as seguintes: bombeiros militares; de brigadas industriais; civis; defesa civil. Esse é o equipamento de escolha para ser utilizado em ambientes com alto risco!</p>
+                <p>Em outras palavras, esse é o equipamento que configura o maior nível de proteção respiratória entre os Equipamentos de Proteção Individual (EPIs), para essa finalidade, disponíveis no mercado. Não existe contato com o ambiente contaminado, logo, não existe um risco direto causado pelo ar</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
 
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-EAR (NR 06) Equipamento Autônomo de Respiração
-Módulo 1
-CONTEÚDO PROGRAMÁTICO:
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <p>Equipamento de respiração autônoma preço O equipamento de respiração autônoma conta com arreios fabricados em poliamida e que são resistente a chamas. Esses arreios possuem faixas reflexivas, que permitem uma visualização mais fácil em ambientes pouco iluminados. Uma fabricação de qualidade garante que o produto não sofra deterioração por parte de produtos químicos e consegue suportar uma poss&amp;i…</p>
+                <h4>Máscara respiração autônoma</h4>
+                <h4>IBR BRASIL / Cotia – SP</h4>
+                <p>Funções da máscara de respiraçãoEm determinados ambientes a respiração se torna muito dificultosa e por isso o uso de equipamentos como a máscara respiração autônoma se fazem necessário, sua utilização é constantemente solicitada pela área de segurança do trabalho em diversas empresas.A mascara fornece qualidade e mais s…</p>
+                <p>Aparelho autônomo de respiração Funções do aparelhoExistem alguns locais e ocasiões nos quais a presença de oxigênio é deficiente, sendo insuficiente para uma respiração adequada. Nesses e em vários outros casos, recomenda-se o uso de um aparelho autônomo de respiração IBR Fenix, que é extremamente versátil.É importante considerar alguns fatores para a escolha formal do aparelho de respiração, que são basicamente: durabilidade, facilidade de operação, baixo custo de m…</p>
+                <p>Conjunto autônomo de respiração Sobre o conjunto de respiraçãoO conjunto autônomo de respiração é um equipamento de ar comprimido autossuficiente, amplamente solicitado por indústrias que visam a segurança de todos os trabalhadores que atuam em processos com substâncias que possam conter alguma toxicidade.Ele também é utilizado para a realização de serviços em locais onde h…</p>
+                <p>Conjunto autônomo de respiração preço Sobre o conjunto de respiraçãoO conjunto autônomo de respiração é um equipamento de ar comprimido autossuficiente, amplamente solicitado por indústrias que visam a segurança de todos os trabalhadores que atuam em processos com substâncias que possam conter alguma toxicidade.Ele também é utilizado para a realização de serviços em locais onde h…</p>
+                <h4>Respirador autônomo</h4>
+                <p>Sobre o conjunto de respiraçãoO conjunto autônomo de respiração é um equipamento de ar comprimido autossuficiente, amplamente solicitado por indústrias que visam a segurança de todos os trabalhadores que atuam em processos com substâncias que possam conter alguma toxicidade.Ele também é utilizado para a realização de serviços em locais onde h…</p>
+                <h4>Nota técnica</h4>
+                <h4>Cilindro</h4>
+                <p><strong>Existem dois tipos de cilindro:</strong> cilindro de aço e cilindro composto de fibra de carbono. Em ambos os casos há diferentes volumes, variando de 5, 6, 6.8 e 9lt. A pressão de funcionamento avaliada é de 30MPa. A carcaça da fibra cilíndrica do carbono impede que, ao usar o cilindro, tais fibras de carbono se quebrem. Uma vez encontrada alguma rachadura no cilindro, ele não deverá ser mais utilizado.</p>
+                <p>Verifique o termo de validade do cilindro antes de usá-lo. É proibido usar o mesmo se este se encontra fora da data de validade.</p>
+                <p>Testes hidrostáticos para cilindros devem ser realizado a cada três anos e refeito passados mais três anos. Somente quando a pressão da água estiver nos padrões, pode colocar o cilindro em uso. O termo de validade do cilindro super extensível é de 12 anos e do cilindro composto é de 15 anos.</p>
+                <h4>Válvula do cilindro</h4>
+                <p>A válvula do cilindro pode abrir e fechar a fonte de gás. Ela é equipada com um diafragma protetor de sobre tensão. Quando a pressão interna excede a pressão de trabalho estimada por volta de 25%, a pressão será automaticamente liberada.</p>
+                <p>Após todo o equipamento ser alimentado, o cilindro passa por um teste de compressão, de modo que cada conexão esteja comprimida. Não desmonte intencionalmente. Se for necessário desmontar parar reparos, 30MPa o teste de pressão de ar de deverá ser feito após a remontagem.</p>
+                <p>Quando o cilindro estiver sendo utilizado, para um suprimento suficiente de gás para o respirador, a manopla da válvula do cilindro deve ser girada em duas voltas.</p>
+                <p>2.2.3. Redutor de pressão a. A seguir a estrutura do redutor de pressão.</p>
+                <h4>Figura 2 – Estrutura do redutor</h4>
+                <p>4</p>
+                <ul>
+                    <li>Alarme</li>
+                    <li>2. Carcaça do redutor de pressão</li>
+                    <li>3. Almofada</li>
+                    <li>4. Assento da válvula</li>
+                    <li>5. Anel de vedação (O-ring)</li>
+                    <li>6. Anel de vedação (O-ring)</li>
+                    <li>7. Manopla</li>
+                    <li>8. Filtro de rede</li>
+                    <li>9. Tampa de borracha do redutor de pressão</li>
+                    <li>10. Arame superior</li>
+                    <li>11. Câmara da porca</li>
+                    <li>12. Anel de vedação (O-ring)</li>
+                    <li>13. Corpo principal</li>
+                    <li>14. Boca de cilindro do filtro de rede</li>
+                    <li>15. Porca conectora</li>
+                    <li>16. Manopla da porca conectora</li>
+                    <li>17. Arame superior</li>
+                    <li>18. Grande mola redutora de pressão</li>
+                    <li>19. Pequena mola redutora de pressão</li>
+                    <li>20. Tampa do redutor de pressão</li>
+                    <li>21. Manopla da porca da válvula</li>
+                    <li>22. Anel de vedação (O-ring)</li>
+                    <li>23. Almofada</li>
+                    <li>24. Pistão</li>
+                    <li>25. Anel de vedação (O-ring)</li>
+                    <li>26. Assento da válvula</li>
+                    <li>27. Almofada</li>
+                    <li>28. Bobina</li>
+                    <li>29. Almofada de nylon</li>
+                </ul>
+                <p>30. Válvula de segurança.</p>
+                <p>O redutor de pressão pode reduzir uma pressão alta de ar de 30MPa para uma pressão média de ar de 0,65 +/- 0,2MPa para o usuário. O redutor de pressão é também equipado com uma válvula de segurança de média pressão e alarme de pressão baixa.</p>
+                <p>b. Parâmetros técnicos do redutor de pressão 1. Pressão de entrada:</p>
+                <p>2. Pressão interna:</p>
+                <p>3. Pressão de saída:</p>
+                <ul>
+                    <li>4. Vazão máxima: </li>
+                </ul>
+                <p>5. Início de pressão da válvula de segurança:</p>
+                <p>6. Início de pressão do alarme:</p>
+                <p><strong>Obs.:</strong> Tom do alarme: .</p>
+                <p>c. Válvula de segurança A válvula de segurança tem por objetivo evitar o dano causado pela Vazão direta da alta pressão de ar cuja pressão não foi reduzida quando o 5 redutor de pressão não trabalhar apropriadamente (por exemplo, quando a mola do diafragma do redutor de pressão ou a válvula quebrarem). Sob condições normais, a pressão interna não pode ir além de , sendo então fechada a válvula de segurança. Quando o redutor de pressão não funcionar adequadamente, de modo que a pressão interna fique muito alta, a válvula de segurança irá abrir e soltar o ar automaticamente. Quando esse problema ocorrer, o redutor de pressão deve ser detectado.</p>
+                <p>d. Alarme</p>
+                <p>Quando o ar dentro do cilindro é totalizado em , o alarme soará com não menos que , tendo por finalidade avisar ao usuário que há somente de ar no cilindro pelo menos.</p>
+                <p>2.2.4. Aparato</p>
+                <p>O aparato consiste de um suporte para as costas, cinturão abdominal direito e esquerdo, cinturão para ombro direito e esquerdo e fixador de cilindros.</p>
+                <p>Estrutura completa do aparato pode ser vista na figura 3.</p>
+                <h4>Figura 3 – Estrutura do aparato</h4>
+                <ul>
+                    <li>I. Dobradiça</li>
+                    <li>II. Porca M5</li>
+                    <li>III. Levantador de cintura</li>
+                    <li>IV. Parafuso</li>
+                    <li>V. Porca M4</li>
+                    <li>VI. Porca </li>
+                    <li>VII. Suporte para as costas</li>
+                </ul>
+                <p>6</p>
+                <ul>
+                    <li>VIII. Fixador de cilindros</li>
+                    <li>IX. Cintos de ombro direito e esquerdo</li>
+                    <li>X. Cinto abdominal direito.</li>
+                </ul>
+                <p>a. Suporte para as costas</p>
+                <p>O suporte para as costas é a parte básica do aparato, cujas molduras e dispositivos fixos são soldados em aço inoxidável, de modo que tenha um bom ajuste e capacidade de suporte. Sua superfície, feita de borracha plástica, toca diretamente as costas do usuário, sendo ela muito macia e confortável. O suporte para as costas foi projetado com base nas características físicas do homem, podendo fazer com que o peso total fique concentrado principalmente nas nádegas, deixando os ombros e braços do usuário com movimentos livres.</p>
+                <p>b. Cinto abdominal direito e esquerdo</p>
+                <p>Os fixadores e conectores dos cintos são feitos de fibra leve de carbono, moldados pelo sistema de injeção, de maneira que tenham boa flexibilidade e ajuste. São elegantes e de bom gosto. O prender e o soltar do cinto abdominal podem ser ajustados livremente e convenientemente.</p>
+                <p>c. Cinto para ombros direito e esquerdo</p>
+                <p>Os cintos para os ombros são envoltos e delineados com travesseiros de borracha esponjosa, os quais distribuem a pressão de forma linear sobre os ombros. Os terminais consistem de anéis de aço inoxidável que fazem com que o ajuste do cinto seja feito de maneira mais simples e conveniente.</p>
+                <p>d. Fixador de cilindros</p>
+                <p>Os fixadores de cilindros consistem de cintos ajustáveis padrão e presilhas padrão. Estas presilhas são feitas de fibra de carbono leve, com molde por injeção. As presilhas estão equipadas com dispositivo auto-travante que são estreitos e firmes.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
 
-Medidas de controle coletivo e administrativo; Conhecendo os riscos; Efeitos dos contaminantes à saúde; Como se proteger dos contaminantes; Selecionando o respirador adequado; Como identificar um bom respirador; Como colocar adequadamente um respirador; Vida útil dos filtros e os respiradores utilizados; Cuidados com o respirador; Frequência do treinamento; Situações de Emergência; Estudos de Caso (Positivos e Negativos); Energias Perigosas relativas ao PPR (LOTO); Prevenção de acidentes; EPI específicos conforme atividade; NR 06 Treinamentos de Equipamentos Autônomos de Respiração – EAR e Ar Mandado; Procedimentos e noções de primeiros socorros; Percepção dos riscos e fatores que afetam as percepções das pessoas; Impacto e fatores comportamentais na segurança; Fator medo; Consequências da Habituação do risco; A importância do conhecimento da tarefa; Entendimentos sobre Ergonomia; Análise de posto de trabalho; Riscos ergonômicos; Avaliação Teórica e Prática e outros.
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <h4>Manômetro</h4>
+                <p>Constitui de manômetro que pode ser deslocado, permite uma leitura em vários ângulos, com fácil leitura e zeramento.</p>
+                <h4>2.2.6. Válvula de fornecimento</h4>
+                <p>O final da válvula de fornecimento para exalação conecta com a máscara facial e, o final da inalação conecta com o tubo de média pressão. A válvula de fornecimento pode suprir o usuário de ar cuja taxa de vazão de gás é acima de .</p>
+                <p>Quando inalando, o diafragma move-se para baixo, empurrando para baixo a peça que faz o balanço, deixando-a aberta, de forma que o pistão forneça o ar.</p>
+                <p>A manopla vermelha na entrada da válvula de fornecimento é o botão de emergência. Gire a manopla no sentido anti-horário até , uma vazão constante de ar de pelo menos deve ser conseguida. Sob condições normais, o botão deve ser fechado.</p>
+                <p>Atenção! Somente quando aparecer problema na válvula de fornecimento é que o botão deve ser aberto.</p>
+                <p>Dentro da válvula de fornecimento há uma válvula de ajuste, operada por um movimento de avanço e retorno do diafragma, que pode suprir o usuário com ar de acordo com a sua respiração.</p>
+                <h4>Máscara facial</h4>
+                <p>A máscara facial, feita de borracha de silicone, é flexível, confortável, veste muito bem no rosto e possibilita uma ampla visão.</p>
+                <h4>2.2.8. Tubo de média pressão e desconector rápido</h4>
+                <p>As duas extremidades do desconector rápido conectam-se com tubos de média pressão, A e B respectivamente. O desconector rápido é equipado com um dispositivo de travamento. Quando conectando, o travamento gira no sentido anti-horário e volta para a posição original. Depois de conectado, o travamento gira no sentido horário e volta para a posição original. Então durante o treinamento de utilização a segurança é reforçada.</p>
+                <p>2.2.9. Ar respirável</p>
+                <p>O ar no cilindro está conforme as exigências da EN132.</p>
+                <h3>TESTE ANTES DO USO</h3>
+                <ul>
+                    <li>I. Cheque a peça dos olhos da máscara, cintos, anéis de vedação, válvula de inalação, válvula de exalação e conexões de válvulas de fornecimento. Cada parte deve ser limpa de maneira que não esteja coberta de sujeira ou poluída por ácido, óleo, materiais nocivos. A peça dos olhos deve ser friccionada.</li>
+                    <li>II. Cheque a válvula de fornecimento para ver se a mesma pode abrir e fechar livremente e se a conexão com o tubo de pressão média está firme.</li>
+                    <li>III. Cheque a fonte de gás e o manômetro para ver se podem indicar a pressão normalmente.</li>
+                    <li>IV. Cheque o aparato para ver se está completo e também checar as costuras dos cintos, verificando se estão boas.</li>
+                    <li>V. Cheque os componentes do cilindro para ver se estão fixados firmemente, bem como as conexões e o redutor de pressão.</li>
+                    <li>VI. Abra a válvula do cilindro, com o aumento da pressão nos tubos e o redutor de pressão completamente aberto, pequenos sons podem ser ouvidos, a pressão interna deve estar na freqüência de</li>
+                    <li>VII. Cheque o ar de respirador. Abra a válvula do cilindro por volta de , então desligue-a. Observe o resultado do manômetro por , a queda na pressão deve ser menor que .</li>
+                    <li>VIII. Cheque a conexão entre a máscara facial e a válvula de fornecimento. Quando a máscara estiver prestes a ser usada, desligue a válvula de inalação e então respire profundamente. A válvula de inalação deve abrir-se automaticamente.</li>
+                    <li>IX. Os testes mencionados acima devem ser tomados regularmente de acordo com as condições atuais. Os testes mencionados</li>
+                </ul>
+                <p>9</p>
+                <ul>
+                    <li>V. Examine o respirador de acordo com as exigências da preparação de uso</li>
+                </ul>
+                <h4>VI. Maneiras de recarregar o cilindro</h4>
+                <p>a. Desligue a válvula do cilindro e retire o cilindro do aparato.</p>
+                <p>b. Conecte o cilindro na saída do conector do compressor de ar. Não se esqueça de checar os termos de pressão hidrostática do cilindro. Cheque para observar qualquer rachadura ou corte na superfície do cilindro. Não utilize o cilindro quando, qualquer defeito seja detectado ao menos que tenha sido reparado e passado por uma pós-avaliação.</p>
+                <p>c. Abra a válvula do cilindro e ligue do compressor de ar. A carga deve ser de d. Resfrie o cilindro no ar e recarregue-o a . Não faça demasiada pressão no cilindro.</p>
+                <p>e. Desligue a válvula do cilindro, solte o ar remanescente nos tubos e então remova o cilindro do aparelho de carga.</p>
+                <ul>
+                    <li>f. Instale o cilindro no aparato e guarde-o.</li>
+                    <li>g.</li>
+                </ul>
+                <h3>6. CHECAGEM E MANUTENÇÃO</h3>
+                <h4>6.1. Rotina de checagem e manutenção</h4>
+                <h4>6.1.1. Teste de resistência ao ar do conjunto</h4>
+                <p>Desligue a válvula de inalação da válvula de fornecimento, abra a válvula do cilindro por , então desligue a válvula. Observe a leitura do manômetro por , a queda de pressão deve ser inferior a . Se a queda for acima de em , o teste de resistência ao ar deve ser efetuado nas partes e conectores respectivamente.</p>
+                <p>6.1.2. Alarme de pressão Abra a válvula do cilindro e desligue a válvula quando a leitura no manômetro estiver acima de 7. Observe o manômetro, o alarme de pressão deve estar no intervalo . Se o alarme de pressão estiver fora deste intervalo, o alarme deve ser removido e cada parte deve ser checada. A parte deve ser substituída quando for detectada qualquer deterioração.</p>
+                <p>6.1.3. Teste de adequação da válvula de fornecimento e máscara facial</p>
+                <p>Desligue a válvula de inalação, vista a máscara e abra a válvula do cilindro. Um chiado pode ser ouvido enquanto se estiver inalando. Quando respirando e segurando a respiração, o fornecimento de ar deve parar e não se deve ouvir chiado. Isso demonstra o bom funcionamento da válvula de fornecimento e da máscara. Se o fornecimento de ar continuar ou se o chiado puder ainda ser ouvido, isso demonstra que a válvula de fornecimento não funciona bem com a máscara. A esse ponto, exames completos da válvula de fornecimento e da máscara devem ser efetuados, ou a válvula e a máscara devem ser trocadas.</p>
+                <h4>Atenção de rotina</h4>
+                <p>10</p>
+                <h4>6.1.4. Cilindro e válvula do cilindro</h4>
+                <ul>
+                    <li>I. Não bater, arranhar o cilindro. É proibido deixar o cilindro exposto ao sol, ou sob condições de frio e calor. Repintar a superfície caso a antiga pintura descascar. Isto previne contra formação de corrosão na parede externa do cilindro.</li>
+                    <li>II. O cilindro deve ser utilizado nos termos assinados. O usuário deve ter o cilindro examinado de acordo com as especificações, por pelo menos a cada três anos. Somente após passar por exames poderá colocá-lo para uso.</li>
+                    <li>III. Não utilize todo o ar do cilindro. O limite de pressão restante de deve ser mantido no cilindro.</li>
+                </ul>
+                <p>6.1.5. Quando a válvula do cilindro for reinstalada no cilindro, não a utilize, caso não tenha passado pelo exame de ar comprimido.</p>
+                <p>6.1.6. Redutor de pressão Não desmonte o redutor de pressão intencionalmente durante o período de uso. Quando a válvula de segurança vazar, o usuário deve ter a pressão interna do redutor de pressão e a válvula de segurança examinada.</p>
+                <h4>6.1.7. Máscara facial</h4>
+                <p>Quando o respirador estiver em desuso, coloque a máscara na embalagem. Não pode ser pressionada e deve ser guardada em lugar limpo e seco. É proibido a máscara ser deixada ao sol ou que seja poluída por sujeira e gás venenoso.</p>
+                <h4>6.1.8. Válvula de fornecimento</h4>
+                <p>Sob condições normais, é proibido desmontar a válvula de fornecimento.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
 
-O equipamento autônomo de respiração é um aparelho de ar comprimido autossuficiente, desenvolvido com a finalidade de promover maior segurança aos profissionais em situações de emergência. Com as diversas versões disponíveis do equipamento autônomo de respiração IBR Fênix, desenvolvidas conforme a norma de segurança europeia – EN 137 e NBR 13716 com a mais alta tecnologia, é possível suprir a demanda de ar respirável com muito mais segurança. Além de máxima segurança, o equipamento autônomo de respiração apresenta inúmeras vantagens, como o conforto proporcionado pelo suporte anatômico, moldado para distribuição do peso; suporte anti-estático de alta resistência, capaz de evitar deterioração por agentes químicos ou orgânicos; manômetro de pressão fosforescente, que permite conferir de forma ágil a reserva de ar disponível; máscara facial panorama e redutor de pressão, fabricados com os mais rigorosos padrões de segurança.
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <p>Após ser reparada, deve ser remontada de acordo com o exemplar. Não utilize, a menos que tenha passado por uma pós-avaliação.</p>
+                <h4>6.2. Questões que exigem atenção</h4>
+                <ul>
+                    <li>I. Proibido deixar o respirador no sol para evitar o envelhecimento da borracha</li>
+                    <li>II. Contaminação no respirador é estritamente proibida</li>
+                    <li>III. O armazenamento, manutenção e uso devem ser feitos com responsabilidade</li>
+                    <li>IV. Não carregue o cilindro com oxigênio ou irá explodir</li>
+                    <li>V. Um exame completo do respirador deve ser efetuado mensalmente</li>
+                    <li>VI. Não utilizar o respirador como equipamento de mergulho</li>
+                    <li>VII. Corrija o manômetro anualmente</li>
+                    <li>VIII. O ar comprimido para respiração deve ser limpo e estar de acordo com as exigências como segue:</li>
+                    <li>o Não mais que de CO</li>
+                    <li>o Não mais que de CO2</li>
+                    <li>o Não mais que de óleo</li>
+                </ul>
+                <p>o Não mais que de água.</p>
+                <p>11</p>
+                <h3>DECISÕES E LIBERAÇÕES DE PROBLEMAS</h3>
+                <p>Problemas Causas Procedimento de liberação A pressão do liquido quando a válvula de exalação é aberta além dos padrões ou acima da resistência durante a exalação.</p>
+                <p>O bloco da válvula de respiração ficar preso.</p>
+                <p>Limpe ou troque o bloco da válvula.</p>
+                <p>Vazamento no ponto de contato entre a válvula do cilindro e o redutor de pressão.</p>
+                <p>O filamento do conector solto, ou desgaste do anel lavador.</p>
+                <p>Aperte a manopla do redutor de pressão ou troque o anel lavador.</p>
+                <p>Vazamento no contato entre a válvula do cilindro e o cilindro.</p>
+                <p>Uso e desgaste ou envelhecimento do anel lavador.</p>
+                <p>Troque o anel lavador.</p>
+                <p>Vazamento de ar na válvula do cilindro.</p>
+                <p>Tampão da válvula estragado ou desgastado ou envelhecimento do anel.</p>
+                <p>Troque a válvula ou o anel lavador.</p>
+                <ul>
+                    <li>Manômetro fora de serviço. Manômetro ruim, com vazamento; tubo de alta pressão obstruído</li>
+                </ul>
+                <p>vazamento de ar no tubo de alta pressão.</p>
+                <p>Troque o manômetro; drene os tubos ou troque-os.</p>
+                <p>Vazamento no conector dos tubos de alta pressão e do manômetro.</p>
+                <p>Troque os lacres.</p>
+                <p>Vazamento no conector da válvula de fornecimento e da máscara.</p>
+                <p>Adesão de pó ou danos no lacre.</p>
+                <p>Limpe ou troque os lacres.</p>
+                <p>Vazamento da máscara. Envelhecimento do colágeno ou afrouxamento do conector.</p>
+                <p>Troque a máscara ou aperte o conector.</p>
+                <p>A válvula de fornecimento não pode ser aberta e fechada livremente.</p>
+                <p>Partes soltas ou danificadas. Limpe as partes ou substitua.</p>
+                <p><strong>Outro</strong> – Suporte das costas, cinturão, talabarte, fixação, etc.</p>
+                <p>Danificados Reparo ou substituí-las.</p>
+                <p>12</p>
+                <h3>PEÇAS VULNERÁVEIS</h3>
+                <p>A lista de peças vulneráveis segue logo abaixo.</p>
+                <h4>Número da peça Nome e padrão O equipamento</h4>
+                <p>MODELO 6/30-821 Grande válvula de bloqueio MODELO 6/30-8 Válvula de fornecimento</p>
+                <p>MODELO 6/30-822 Pequena válvula de bloqueio MODELO 6/30-8 Válvula de fornecimento</p>
+                <p>GB3452.1-92 O-ring 16×2.9 MODELO 6/30-11 Válvula do cilindro</p>
+                <p>GB3452.1-92 O-ring 5×1.8 MODELO 6/30-2 Redutor de pressão MODELO 6/30-21 Alarme sonoro</p>
+                <p>GB3452.1-92 O-ring 3.6×1.8 MODELO 6/30-2 Redutor de pressão GB3452.1-92 O-ring 12.5×2.5 MODELO 6/30-2 Redutor de pressão GB3452.1-92 O-ring 3.2×1.8 MODELO 6/30-2 Redutor de pressão GB3452.1-92 O-ring 10×1.8 MODELO 6/30-21 Alarme sonoro</p>
+                <p>GB3452.1-92 O-ring 11×1.8 MODELO 6/30-21 Alarme sonoro</p>
+                <p>GB3452.1-92 O-ring 7.6×1.8 MODELO 6/30-21 Alarme sonoro</p>
+                <p>GB3452.1-92 O-ring 8×1.8 MODELO 6/30-6 Interruptor rápido</p>
+                <p>GB3452.1-92 O-ring 3×1.8 MODELO 6/30-8 Válvula de fornecimento</p>
+                <p>GB3452.1-92 O-ring 9×1.8 MODELO 6/30-8 Válvula de fornecimento</p>
+                <p>GB3452.1-92 O-ring 10.6×1.8 MODELO 6/30-8 Válvula de fornecimento</p>
+                <h3>9. CONJUNTO COMPLETO DO RESPIRADOR DE AR</h3>
+                <h4>Conjunto completo</h4>
+                <ul>
+                    <li>a. 1 MODELO respirador de ar</li>
+                    <li>b. 1 embalagem de peça sobressalente</li>
+                    <li>c. 1 embalagem interna do respirador de ar</li>
+                    <li>d. 1 embalagem externa do respirador de ar</li>
+                </ul>
+                <p>e. 1 Direção do respirador de ar.</p>
+                <p>No. Código da peça Nome e padrão Quantidade Código da montagem</p>
+                <p>1 MODELO 6/30-01 Lavador do manômetro 2 MODELO 6/30</p>
+                <p>2 MODELO 6/30-02 Arruela de nylon 1 MODELO 6/30</p>
+                <p>3 MODELO 6/30-03 Arruela de nylon 1 MODELO 6/30</p>
+                <p>4 GB3452.1-92 O-ring 16×29 2 MODELO 6/30-11</p>
+                <p>5 GB3452.1-92 O-ring 9.5×1.8 2 MODELO 6/30-11</p>
+                <p>6 MODELO 6/30-111 fusível de válvula 1 MODELO 6/30-11</p>
+                <p>7 GB3452.1-92 O-ring 5×1.8 1 MODELO 6/30-11</p>
+                <h3>1 MODELO 6/30-21</h3>
+                <p>8 GB3452.1-92 O-ring 3.6×1.8 2 MODELO 6/30-2</p>
+                <p>9 GB3452.1-92 O-ring 12.5×2.5 2 MODELO 6/30-2</p>
+                <p>10 GB3452.1-92 O-ring 3.2×1.8 2 MODELO 6/30-2</p>
+                <p>11 GB3452.1-92 O-ring 10×1.8 2 MODELO 6/30-21</p>
+                <p>12 GB3452.1-92 O-ring 7.6×1.8 2 MODELO 6/30-21</p>
+                <p>13 GB3452.1-92 O-ring 8×1.8 2 MODELO 6/30-6</p>
+                <p>14 GB3452.1-92 O-ring 3×1.8 4 MODELO 6/30-8</p>
+                <p>15 GB3452.1-92 O-ring 9×1.8 2 MODELO 6/30-8</p>
+                <p>16 GB3452.1-92 O-ring 10.6×1.8 2 MODELO 6/30-8</p>
+                <p>17 GB3452.1-92 O-ring 11×1.8 2 MODELO 6/30-21</p>
+                <h3>TRANSPORTE E ARMAZENAGEM</h3>
+                <h4>10.1. Transporte</h4>
+                <p>Não deve ser exposto à chuva e luz do sol; não deve ser transportado junto com óleo, combustível e agentes corrosivos; levantar e abaixar delicadamente.</p>
+                <h4>10.2. Armazenagem</h4>
+                <p>O respirador de ar deve ser armazenado em ambiente seco e morno. A temperatura deve ser controlada entre e a umidade relativa deve ser inferior a .</p>
+                <p>A câmara de armazenamento não pode guardar corrosivos médios. A distância entre o respirador e fonte de calor deve ser maior que e a luz do sol direta é proibida.</p>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/ear.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
 
-É importante considerar alguns fatores para a escolha formal do equipamento autônomo de respiração: durabilidade, facilidade de operação, baixo custo de manutenção, conforto e confiabilidade, garantidos por empresas conceituadas no segmento e certificação.
-
-A presença de gases é o maior risco para a segurança do trabalhador em ambientes fechados. E para garantir que os colaboradores possam desempenhar seu trabalho dentro desses locais, deve-se conhecer os riscos que eles poderão correr. No caso dos gases, é necessário saber quais tipos de gases oferecem quais riscos dentro do espaço confinado. Então separamos aqui uma tabela com a classificação dos riscos dos gases e quais são os mais perigosos.
-
-Quais os riscos classificados?
-
-Podemos classificar os gases que podem estar presentes em espaços confinados em três diferentes grupos. Esses grupos nós chamamos de T. I. A dos gases: Gases Tóxicos, Gases Inflamáveis e Gases Asfixiantes Simples, todos são gases perigosos. Para cada classificação existe um procedimento diferente de segurança. Portanto a empresa deve estar bem atenta para qual dos tipos irá enfrentar. É importante saber que os gases podem estar classificados em mais de uma categoria, porém deve se considerar previamente o primeiro risco, isto é, a situação na qual o gás  será o perigo mais iminente à vida humana.
-
-Gases Tóxicos
-
-Os gases tóxicos são aqueles que em pequenas quantidades fazem mal ao ser humano. Esse tipo de gases perigosos podem estar presentes no espaço, porém em quantidades muito pequenas (pare se ter uma ideia, a medida utilizada é PPM, ou seja, partes por milhão), tendo que estar abaixo do chamado Limite de Tolerância. É possível consultar o LT de um gás dentro da NR15, anexo 11. Lá existe uma tabela com as informações sobre a composição e limite de exposição de cada gás. Monóxido de carbono e gás sulfídrico são alguns dos gases tóxicos mais comuns em ambientes confinados.
-
-Gases Inflamáveis
-
-Os gases inflamáveis são àqueles que quando atingem a mistura ideal entre oxigênio, gás e temperatura de ignição entram em combustão, existem vários fatores a serem considerados como Limite Inferior de inflamabilidade do gás, ponto de fulgor, ponto de ignição…. Cada gás tem suas características próprias, como por exemplo:
-Metano CH4
-Limite Inferior de Inflamabilidade: 5,0 % em volume
-Temperatura de ignição: 540,4 °C
-
-Asfixiantes simples:
-
-Asfixiantes Simples são aqueles que em pequenas quantidades não reagem no organismo, mas ao ganhar volume deslocam o ar, causando a asfixia, ou seja, o nível da presença deles no espaço que os determinam se são gases perigosos à vida humana ou não. Os gases mais comuns por essa reação são o Nitrogênio (N2) e Argônio (Ar).
-
- 
-
-SETORES AOS QUAIS SE DESTINA O USO DE EQUIPAMENTO AUTÔNOMO DE RESPIRAÇÃO
-O equipamento autônomo de respiração possui alta versatilidade de uso e operação, por isso destaca-se como um instrumento básico para as equipes de resgate, trabalhadores de espaços confinados e atmosferas IPVS e intervenções rotineiras em que os trabalhadores possam ser submetidos a longas jornadas de trabalho que acarretem deficiência de oxigênio ou expostos aos ambientes altamente contaminados, com grandes concentrações de substâncias químicas ou gases tóxicos.
-
- 
-
-O equipamento autônomo com respirador facial e cilindro nada mais é que uma espécie de colete com espaço para inserção de um cilindro de ar comprimido. Este, por sua vez, é acoplado a uma máscara para respiração.
-
-O seu foco é proteger o seu usuário da inalação de ar contaminado ou deficiente em oxigênio, situação não incomum no trabalho em locais confinados, uma vez que não há circulação de ar suficiente para eliminação de toxinas, por exemplo.
-
-Mais adiante nesse texto, falaremos ainda mais sobre os pormenores desse equipamento de proteção individual tão importante para o trabalhador. Curioso para aprender mais sobre o Respirador Autônomo? Continue lendo esse texto!
-
-O que compõe o respirador autônomo
-Primeiramente o equipamento autônomo é constituído por três peças fundamentais:
-
-Suporte que é o que segura as peças do equipamento junto ao operador, pode ser confundida com um cinto de paraquedista;
-Máscara facial completa que é responsável por proteger a face do indivíduo contra o contaminante externo (fumaça, por exemplo) ou somente concentrar o ar pressurizado para respiração;
-Por fim, o Cilindro de ar pressurizado. Ele é responsável por armazenar o ar respirável para que o trabalhador possa entrar em um ambiente de risco.
-Quanto aos equipamentos mais modernos, não raro, é possível encontrar um manômetro digital, este irá identificar a capacidade do cilindro e confrontar com o nível de respiração do indivíduo. Isso dá uma boa métrica para que um bombeiro saiba quanto tempo ele poderá continuar com a atividade em segurança.
-
-Além do manômetro, existe também um sistema de comunicação por luzes que é integrado ao capacete. Ademais, a válvula de demanda de ar que entrega exatamente a quantidade que o indivíduo precisa, ou seja, quando mesmo exala a válvula se fecha, evitando desperdício de ar respirável.
-
-A máscara em si é feita para permitir um amplo campo de visão (180o) o que proporciona uma visão panorâmica de toda a situação que o indivíduo está envolvido.
-
-Não somente, também é integrado um sistema de comunicação eficiente para que o indivíduo possa se comunicar com a equipe externa, algo primordial para ação dos bombeiros, por exemplo.
-
-Claro, isso irá variar de acordo com cada fabricante, contudo, isso é o que se tem de estado da arte.
-
-QUANDO UTILIZAR O EQUIPAMENTO AUTÔNOMO
-
-Diversas situações pedem o uso do equipamento autônomo, mas podemos ressaltar as seguintes: bombeiros militares; de brigadas industriais; civis; defesa civil. Esse é o equipamento de escolha para ser utilizado em ambientes com alto risco!
-
-Em outras palavras, esse é o equipamento que configura o maior nível de proteção respiratória entre os Equipamentos de Proteção Individual (EPIs), para essa finalidade, disponíveis no mercado. Não existe contato com o ambiente contaminado, logo, não existe um risco direto causado pelo ar
-                `,
-                2: ` <b>Módulo 2</b><br>
-                EAR (NR 06) Equipamento Autônomo de Respiração
-Módulo 2
-Equipamento de respiração autônoma preço
-O equipamento de respiração autônoma conta com arreios fabricados em poliamida e que são resistente a chamas. Esses arreios possuem faixas reflexivas, que permitem uma visualização mais fácil em ambientes pouco iluminados. Uma fabricação de qualidade garante que o produto não sofra deterioração por parte de produtos químicos e consegue suportar uma poss&i…
-
-Máscara respiração autônoma
-IBR BRASIL / Cotia – SP
-Funções da máscara de respiraçãoEm determinados ambientes a respiração se torna muito dificultosa e por isso o uso de equipamentos como a máscara respiração autônoma se fazem necessário, sua utilização é constantemente solicitada pela área de segurança do trabalho em diversas empresas.A mascara fornece qualidade e mais s…
-
-Aparelho autônomo de respiração
-Funções do aparelhoExistem alguns locais e ocasiões nos quais a presença de oxigênio é deficiente, sendo insuficiente para uma respiração adequada. Nesses e em vários outros casos, recomenda-se o uso de um aparelho autônomo de respiração IBR Fenix, que é extremamente versátil.É importante considerar alguns fatores para a escolha formal do aparelho de respiração, que são basicamente: durabilidade, facilidade de operação, baixo custo de m…
-
-Conjunto autônomo de respiração
-Sobre o conjunto de respiraçãoO conjunto autônomo de respiração é um equipamento de ar comprimido autossuficiente, amplamente solicitado por indústrias que visam a segurança de todos os trabalhadores que atuam em processos com substâncias que possam conter alguma toxicidade.Ele também é utilizado para a realização de serviços em locais onde h…
-
-Conjunto autônomo de respiração preço
-
-Sobre o conjunto de respiraçãoO conjunto autônomo de respiração é um equipamento de ar comprimido autossuficiente, amplamente solicitado por indústrias que visam a segurança de todos os trabalhadores que atuam em processos com substâncias que possam conter alguma toxicidade.Ele também é utilizado para a realização de serviços em locais onde h…
-
-Respirador autônomo
-Sobre o conjunto de respiraçãoO conjunto autônomo de respiração é um equipamento de ar comprimido autossuficiente, amplamente solicitado por indústrias que visam a segurança de todos os trabalhadores que atuam em processos com substâncias que possam conter alguma toxicidade.Ele também é utilizado para a realização de serviços em locais onde h…
-
-Nota técnica
-
- Cilindro
-
-Existem dois tipos de cilindro: cilindro de aço e cilindro composto de fibra
-de carbono. Em ambos os casos há diferentes volumes, variando de 5, 6, 6.8 e
-9lt. A pressão de funcionamento avaliada é de 30MPa. A carcaça da fibra
-cilíndrica do carbono impede que, ao usar o cilindro, tais fibras de carbono se
-quebrem. Uma vez encontrada alguma rachadura no cilindro, ele não deverá
-ser mais utilizado.
-Verifique o termo de validade do cilindro antes de usá-lo. É proibido usar
-o mesmo se este se encontra fora da data de validade.
-Testes hidrostáticos para cilindros devem ser realizado a cada três anos
-e refeito passados mais três anos. Somente quando a pressão da água estiver
-nos padrões, pode colocar o cilindro em uso. O termo de validade do cilindro
-super extensível é de 12 anos e do cilindro composto é de 15 anos.
-
-Válvula do cilindro
-
-A válvula do cilindro pode abrir e fechar a fonte de gás. Ela é equipada
-com um diafragma protetor de sobre tensão. Quando a pressão interna excede
-a pressão de trabalho estimada por volta de 25%, a pressão será
-automaticamente liberada.
-Após todo o equipamento ser alimentado, o cilindro passa por um teste
-de compressão, de modo que cada conexão esteja comprimida. Não desmonte
-intencionalmente. Se for necessário desmontar parar reparos, 30MPa o teste de
-pressão de ar de deverá ser feito após a remontagem.
-Quando o cilindro estiver sendo utilizado, para um suprimento suficiente
-de gás para o respirador, a manopla da válvula do cilindro deve ser girada em
-duas voltas.
-2.2.3. Redutor de pressão
-a. A seguir a estrutura do redutor de pressão.
-Figura 2 – Estrutura do redutor
-
-4
-Alarme;
-2. Carcaça do redutor de pressão;
-3. Almofada;
-4. Assento da válvula;
-5. Anel de vedação (O-ring);
-6. Anel de vedação (O-ring);
-7. Manopla;
-8. Filtro de rede;
-9. Tampa de borracha do redutor de pressão;
-10. Arame superior;
-11. Câmara da porca;
-12. Anel de vedação (O-ring);
-13. Corpo principal;
-14. Boca de cilindro do filtro de rede;
-15. Porca conectora;
-16. Manopla da porca conectora;
-17. Arame superior;
-18. Grande mola redutora de pressão;
-19. Pequena mola redutora de pressão;
-20. Tampa do redutor de pressão;
-21. Manopla da porca da válvula;
-22. Anel de vedação (O-ring);
-23. Almofada;
-24. Pistão;
-25. Anel de vedação (O-ring);
-26. Assento da válvula;
-27. Almofada;
-28. Bobina;
-29. Almofada de nylon;
-30. Válvula de segurança.
-O redutor de pressão pode reduzir uma pressão alta de ar de 30MPa
-para uma pressão média de ar de 0,65 +/- 0,2MPa para o usuário. O redutor de
-pressão é também equipado com uma válvula de segurança de média pressão
-e alarme de pressão baixa.
-b. Parâmetros técnicos do redutor de pressão
-1. Pressão de entrada:
-2. Pressão interna:
-3. Pressão de saída:
-4. Vazão máxima: ;
-5. Início de pressão da válvula de segurança:
-6. Início de pressão do alarme:
-Obs.: Tom do alarme: .
-c. Válvula de segurança
-A válvula de segurança tem por objetivo evitar o dano causado pela
-Vazão direta da alta pressão de ar cuja pressão não foi reduzida quando o
-5
-redutor de pressão não trabalhar apropriadamente (por exemplo, quando a mola
-do diafragma do redutor de pressão ou a válvula quebrarem). Sob condições
-normais, a pressão interna não pode ir além de , sendo então fechada a válvula
-de segurança. Quando o redutor de pressão não funcionar adequadamente, de
-modo que a pressão interna fique muito alta, a válvula de segurança irá abrir e
-soltar o ar automaticamente. Quando esse problema ocorrer, o redutor de
-pressão deve ser detectado.
-d. Alarme
-Quando o ar dentro do cilindro é totalizado em , o alarme soará com não
-menos que , tendo por finalidade avisar ao usuário que há somente de ar no
-cilindro pelo menos.
-2.2.4. Aparato
-O aparato consiste de um suporte para as costas, cinturão abdominal
-direito e esquerdo, cinturão para ombro direito e esquerdo e fixador de cilindros.
-Estrutura completa do aparato pode ser vista na figura 3.
-Figura 3 – Estrutura do aparato
-I. Dobradiça;
-II. Porca M5;
-III. Levantador de cintura;
-IV. Parafuso;
-V. Porca M4;
-VI. Porca ;
-VII. Suporte para as costas;
-
-6
-VIII. Fixador de cilindros;
-IX. Cintos de ombro direito e esquerdo;
-X. Cinto abdominal direito.
-a. Suporte para as costas
-O suporte para as costas é a parte básica do aparato, cujas molduras e
-dispositivos fixos são soldados em aço inoxidável, de modo que tenha
-um bom ajuste e capacidade de suporte. Sua superfície, feita de
-borracha plástica, toca diretamente as costas do usuário, sendo ela
-muito macia e confortável. O suporte para as costas foi projetado com
-base nas características físicas do homem, podendo fazer com que o peso total fique concentrado principalmente nas nádegas, deixando os
-ombros e braços do usuário com movimentos livres.
-b. Cinto abdominal direito e esquerdo
-Os fixadores e conectores dos cintos são feitos de fibra leve de carbono,
-moldados pelo sistema de injeção, de maneira que tenham boa
-flexibilidade e ajuste. São elegantes e de bom gosto. O prender e o
-soltar do cinto abdominal podem ser ajustados livremente e
-convenientemente.
-c. Cinto para ombros direito e esquerdo
-Os cintos para os ombros são envoltos e delineados com travesseiros de
-borracha esponjosa, os quais distribuem a pressão de forma linear sobre
-os ombros. Os terminais consistem de anéis de aço inoxidável que
-fazem com que o ajuste do cinto seja feito de maneira mais simples e
-conveniente.
-d. Fixador de cilindros
-Os fixadores de cilindros consistem de cintos ajustáveis padrão e
-presilhas padrão. Estas presilhas são feitas de fibra de carbono leve,
-com molde por injeção. As presilhas estão equipadas com dispositivo
-auto-travante que são estreitos e firmes.
-                `,
-                3: ` <b>Módulo 3</b><br>
-                EAR (NR 06) Equipamento Autônomo de Respiração
-Módulo 3
-Manômetro
-Constitui de manômetro que pode ser deslocado, permite uma leitura em
-vários ângulos, com fácil leitura e zeramento.
-2.2.6. Válvula de fornecimento
-O final da válvula de fornecimento para exalação conecta com a máscara
-facial e, o final da inalação conecta com o tubo de média pressão. A válvula de
-fornecimento pode suprir o usuário de ar cuja taxa de vazão de gás é acima de .
-Quando inalando, o diafragma move-se para baixo, empurrando para baixo a
-peça que faz o balanço, deixando-a aberta, de forma que o pistão forneça o ar.
-A manopla vermelha na entrada da válvula de fornecimento é o botão de
-emergência. Gire a manopla no sentido anti-horário até , uma vazão constante
-de ar de pelo menos deve ser conseguida. Sob condições normais, o botão
-deve ser fechado.
-
-Atenção! Somente quando aparecer problema na válvula de
-fornecimento é que o botão deve ser aberto.
-Dentro da válvula de fornecimento há uma válvula de ajuste, operada por
-um movimento de avanço e retorno do diafragma, que pode suprir o usuário
-com ar de acordo com a sua respiração.
-
-Máscara facial
-A máscara facial, feita de borracha de silicone, é flexível, confortável,
-veste muito bem no rosto e possibilita uma ampla visão.
-2.2.8. Tubo de média pressão e desconector rápido
-As duas extremidades do desconector rápido conectam-se com tubos de
-média pressão, A e B respectivamente. O desconector rápido é equipado com
-um dispositivo de travamento. Quando conectando, o travamento gira no sentido
-anti-horário e volta para a posição original. Depois de conectado, o travamento
-gira no sentido horário e volta para a posição original. Então durante o
-treinamento de utilização a segurança é reforçada.
-2.2.9. Ar respirável
-O ar no cilindro está conforme as exigências da EN132.
-
-TESTE ANTES DO USO
-I. Cheque a peça dos olhos da máscara, cintos, anéis de vedação,
-válvula de inalação, válvula de exalação e conexões de válvulas
-de fornecimento. Cada parte deve ser limpa de maneira que não
-esteja coberta de sujeira ou poluída por ácido, óleo, materiais
-nocivos. A peça dos olhos deve ser friccionada.
-II. Cheque a válvula de fornecimento para ver se a mesma pode
-abrir e fechar livremente e se a conexão com o tubo de pressão
-média está firme.
-III. Cheque a fonte de gás e o manômetro para ver se podem indicar
-a pressão normalmente.
-IV. Cheque o aparato para ver se está completo e também checar as
-costuras dos cintos, verificando se estão boas.
-V. Cheque os componentes do cilindro para ver se estão fixados
-firmemente, bem como as conexões e o redutor de pressão.
-VI. Abra a válvula do cilindro, com o aumento da pressão nos tubos e
-o redutor de pressão completamente aberto, pequenos sons
-podem ser ouvidos, a pressão interna deve estar na freqüência de
-VII. Cheque o ar de respirador. Abra a válvula do cilindro por volta de ,
-então desligue-a. Observe o resultado do manômetro por , a
-queda na pressão deve ser menor que .
-VIII. Cheque a conexão entre a máscara facial e a válvula de
-fornecimento. Quando a máscara estiver prestes a ser usada,
-desligue a válvula de inalação e então respire profundamente. A
-válvula de inalação deve abrir-se automaticamente.
-IX. Os testes mencionados acima devem ser tomados regularmente
-de acordo com as condições atuais. Os testes mencionados
-9
-V. Examine o respirador de acordo com as exigências da preparação
-de uso;
-VI. Maneiras de recarregar o cilindro:
-a. Desligue a válvula do cilindro e retire o cilindro do aparato.
-b. Conecte o cilindro na saída do conector do compressor de ar. Não
-se esqueça de checar os termos de pressão hidrostática do
-cilindro. Cheque para observar qualquer rachadura ou corte na
-superfície do cilindro. Não utilize o cilindro quando, qualquer
-defeito seja detectado ao menos que tenha sido reparado e
-passado por uma pós-avaliação.
-c. Abra a válvula do cilindro e ligue do compressor de ar. A carga
-deve ser de
-d. Resfrie o cilindro no ar e recarregue-o a . Não faça demasiada
-pressão no cilindro.
-e. Desligue a válvula do cilindro, solte o ar remanescente nos tubos
-e então remova o cilindro do aparelho de carga.
-f. Instale o cilindro no aparato e guarde-o.
-g.
-6. CHECAGEM E MANUTENÇÃO
-6.1. Rotina de checagem e manutenção
-6.1.1. Teste de resistência ao ar do conjunto
-Desligue a válvula de inalação da válvula de fornecimento, abra a válvula
-do cilindro por , então desligue a válvula. Observe a leitura do manômetro por ,
-a queda de pressão deve ser inferior a . Se a queda for acima de em , o teste
-de resistência ao ar deve ser efetuado nas partes e conectores
-respectivamente.
-6.1.2. Alarme de pressão
-Abra a válvula do cilindro e desligue a válvula quando a leitura no
-manômetro estiver acima de 7. Observe o manômetro, o alarme de pressão
-deve estar no intervalo . Se o alarme de pressão estiver fora deste intervalo, o
-alarme deve ser removido e cada parte deve ser checada. A parte deve ser
-substituída quando for detectada qualquer deterioração.
-6.1.3. Teste de adequação da válvula de fornecimento e
-máscara facial
-Desligue a válvula de inalação, vista a máscara e abra a válvula do
-cilindro. Um chiado pode ser ouvido enquanto se estiver inalando. Quando
-respirando e segurando a respiração, o fornecimento de ar deve parar e não se
-deve ouvir chiado. Isso demonstra o bom funcionamento da válvula de
-fornecimento e da máscara. Se o fornecimento de ar continuar ou se o chiado
-puder ainda ser ouvido, isso demonstra que a válvula de fornecimento não
-funciona bem com a máscara. A esse ponto, exames completos da válvula de
-fornecimento e da máscara devem ser efetuados, ou a válvula e a máscara
-devem ser trocadas.
-Atenção de rotina
-
-10
-6.1.4. Cilindro e válvula do cilindro
-I. Não bater, arranhar o cilindro. É proibido deixar o cilindro
-exposto ao sol, ou sob condições de frio e calor. Repintar a
-superfície caso a antiga pintura descascar. Isto previne
-contra formação de corrosão na parede externa do cilindro.
-II. O cilindro deve ser utilizado nos termos assinados. O
-usuário deve ter o cilindro examinado de acordo com as
-especificações, por pelo menos a cada três anos. Somente
-após passar por exames poderá colocá-lo para uso.
-III. Não utilize todo o ar do cilindro. O limite de pressão
-restante de deve ser mantido no cilindro.
-6.1.5. Quando a válvula do cilindro for reinstalada no cilindro, não a
-utilize, caso não tenha passado pelo exame de ar comprimido.
-6.1.6. Redutor de pressão
-Não desmonte o redutor de pressão intencionalmente durante o período
-de uso. Quando a válvula de segurança vazar, o usuário deve ter a pressão
-interna do redutor de pressão e a válvula de segurança examinada.
-6.1.7. Máscara facial
-Quando o respirador estiver em desuso, coloque a máscara na
-embalagem. Não pode ser pressionada e deve ser guardada em lugar limpo e
-seco. É proibido a máscara ser deixada ao sol ou que seja poluída por sujeira e
-gás venenoso.
-6.1.8. Válvula de fornecimento
-Sob condições normais, é proibido desmontar a válvula de fornecimento.
-                `,
-                4: ` <b>Módulo 4</b><br>
-                EAR (NR 06) Equipamento Autônomo de Respiração
-Módulo 4
-Após ser reparada, deve ser remontada de acordo com o exemplar. Não utilize,
-a menos que tenha passado por uma pós-avaliação.
-6.2. Questões que exigem atenção
-I. Proibido deixar o respirador no sol para evitar o
-envelhecimento da borracha;
-II. Contaminação no respirador é estritamente proibida;
-III. O armazenamento, manutenção e uso devem ser feitos
-com responsabilidade;
-IV. Não carregue o cilindro com oxigênio ou irá explodir;
-V. Um exame completo do respirador deve ser efetuado
-mensalmente;
-VI. Não utilizar o respirador como equipamento de mergulho;
-VII. Corrija o manômetro anualmente;
-VIII. O ar comprimido para respiração deve ser limpo e estar de
-acordo com as exigências como segue:
-o Não mais que de CO;
-o Não mais que de CO2;
-o Não mais que de óleo;
-o Não mais que de água.
-
-11
-DECISÕES E LIBERAÇÕES DE PROBLEMAS
-Problemas Causas Procedimento de liberação
-A pressão do liquido quando a
-válvula de exalação é aberta além
-dos padrões ou acima da resistência
-durante a exalação.
-O bloco da válvula de
-respiração ficar preso.
-Limpe ou troque o bloco da válvula.
-Vazamento no ponto de contato
-entre a válvula do cilindro e o
-redutor de pressão.
-O filamento do conector
-solto, ou desgaste do anel
-lavador.
-Aperte a manopla do redutor de
-pressão ou troque o anel lavador.
-Vazamento no contato entre a
-válvula do cilindro e o cilindro.
-Uso e desgaste ou
-envelhecimento do anel
-lavador.
-Troque o anel lavador.
-Vazamento de ar na válvula do
-cilindro.
-Tampão da válvula estragado
-ou desgastado ou
-envelhecimento do anel.
-Troque a válvula ou o anel lavador.
-Manômetro fora de serviço. Manômetro ruim, com
-vazamento; tubo de alta
-pressão obstruído;
-vazamento de ar no tubo de
-alta pressão.
-Troque o manômetro; drene os tubos
-ou troque-os.
-Vazamento no conector dos
-tubos de alta pressão e do
-manômetro.
-Troque os lacres.
-Vazamento no conector da válvula
-de fornecimento e da máscara.
-Adesão de pó ou danos no
-lacre.
-Limpe ou troque os lacres.
-Vazamento da máscara. Envelhecimento do colágeno
-ou afrouxamento do
-conector.
-Troque a máscara ou aperte o
-conector.
-A válvula de fornecimento não
-pode ser aberta e fechada
-livremente.
-Partes soltas ou danificadas. Limpe as partes ou substitua.
-Outro – Suporte das costas,
-cinturão, talabarte, fixação, etc.
-Danificados Reparo ou substituí-las.
-12
-PEÇAS VULNERÁVEIS
-A lista de peças vulneráveis segue logo abaixo.
-Número da peça Nome e padrão O equipamento
-MODELO 6/30-821 Grande válvula de bloqueio MODELO 6/30-8 Válvula de fornecimento
-MODELO 6/30-822 Pequena válvula de bloqueio MODELO 6/30-8 Válvula de fornecimento
-GB3452.1-92 O-ring 16×2.9 MODELO 6/30-11 Válvula do cilindro
-GB3452.1-92 O-ring 5×1.8 MODELO 6/30-2 Redutor de pressão
-MODELO 6/30-21 Alarme sonoro
-GB3452.1-92 O-ring 3.6×1.8 MODELO 6/30-2 Redutor de pressão
-GB3452.1-92 O-ring 12.5×2.5 MODELO 6/30-2 Redutor de pressão
-GB3452.1-92 O-ring 3.2×1.8 MODELO 6/30-2 Redutor de pressão
-GB3452.1-92 O-ring 10×1.8 MODELO 6/30-21 Alarme sonoro
-GB3452.1-92 O-ring 11×1.8 MODELO 6/30-21 Alarme sonoro
-GB3452.1-92 O-ring 7.6×1.8 MODELO 6/30-21 Alarme sonoro
-GB3452.1-92 O-ring 8×1.8 MODELO 6/30-6 Interruptor rápido
-GB3452.1-92 O-ring 3×1.8 MODELO 6/30-8 Válvula de fornecimento
-GB3452.1-92 O-ring 9×1.8 MODELO 6/30-8 Válvula de fornecimento
-GB3452.1-92 O-ring 10.6×1.8 MODELO 6/30-8 Válvula de fornecimento
-9. CONJUNTO COMPLETO DO RESPIRADOR DE AR
-Conjunto completo:
-a. 1 MODELO respirador de ar;
-b. 1 embalagem de peça sobressalente;
-c. 1 embalagem interna do respirador de ar;
-d. 1 embalagem externa do respirador de ar;
-e. 1 Direção do respirador de ar.
-No. Código da peça Nome e padrão Quantidade Código da montagem
-1 MODELO 6/30-01 Lavador do manômetro 2 MODELO 6/30
-2 MODELO 6/30-02 Arruela de nylon 1 MODELO 6/30
-3 MODELO 6/30-03 Arruela de nylon 1 MODELO 6/30
-4 GB3452.1-92 O-ring 16×29 2 MODELO 6/30-11
-5 GB3452.1-92 O-ring 9.5×1.8 2 MODELO 6/30-11
-6 MODELO 6/30-111 fusível de válvula 1 MODELO 6/30-11
-7 GB3452.1-92 O-ring 5×1.8 1 MODELO 6/30-11
-1 MODELO 6/30-21
-8 GB3452.1-92 O-ring 3.6×1.8 2 MODELO 6/30-2
-9 GB3452.1-92 O-ring 12.5×2.5 2 MODELO 6/30-2
-10 GB3452.1-92 O-ring 3.2×1.8 2 MODELO 6/30-2
-11 GB3452.1-92 O-ring 10×1.8 2 MODELO 6/30-21
-12 GB3452.1-92 O-ring 7.6×1.8 2 MODELO 6/30-21
-13 GB3452.1-92 O-ring 8×1.8 2 MODELO 6/30-6
-14 GB3452.1-92 O-ring 3×1.8 4 MODELO 6/30-8
-15 GB3452.1-92 O-ring 9×1.8 2 MODELO 6/30-8
-16 GB3452.1-92 O-ring 10.6×1.8 2 MODELO 6/30-8
-17 GB3452.1-92 O-ring 11×1.8 2 MODELO 6/30-21
-
-TRANSPORTE E ARMAZENAGEM
-10.1. Transporte
-Não deve ser exposto à chuva e luz do sol; não deve ser transportado
-junto com óleo, combustível e agentes corrosivos; levantar e abaixar
-delicadamente.
-10.2. Armazenagem
-O respirador de ar deve ser armazenado em ambiente seco e morno. A
-temperatura deve ser controlada entre e a umidade relativa deve ser inferior a .
-A câmara de armazenamento não pode guardar corrosivos médios. A distância
-entre o respirador e fonte de calor deve ser maior que e a luz do sol direta é
-proibida.
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/ear.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

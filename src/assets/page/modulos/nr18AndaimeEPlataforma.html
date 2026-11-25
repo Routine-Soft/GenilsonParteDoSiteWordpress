@@ -1,265 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-
+    <title>Estudo - NR 18 - Montagem e Desmontagem de Andaime e Plataformas</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1f0GlO1dHeoanTtOXYfbczNpEbHBwRANM/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">NR 18 - Montagem e Desmontagem de Andaime e Plataformas</h1>
+        </header>
 
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1f0GlO1dHeoanTtOXYfbczNpEbHBwRANM/preview" title="Vídeo do curso NR 18 - Montagem e Desmontagem de Andaime e Plataformas" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
 
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
 
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h4>Objetivo do Curso</h4>
+                <p>Capacitar os participantes para prevenção em acidentes na montagem e desmontagem de andaimes, com o intuito de atender os requisitos mínimos de segurança, previstos na NR-18, NR-34, NBR 6494 (Segurança em Andaimes) e NBR 7678 (Segurança na execução de Obras).</p>
+                <h4>Conhecimentos Adquiridos</h4>
+                <ul>
+                    <li>Conhecer o campo de aplicação</li>
+                    <li>• Conhecer critérios para projeto</li>
+                    <li>• Conhecer características dos materiais de andaime</li>
+                    <li>• Compreender critérios para montagem e/ou desmontagem</li>
+                    <li>• Noções de dimensões da plataforma de serviço</li>
+                    <li>• Cuidados com ferramentas</li>
+                    <li>• Redes elétricas</li>
+                    <li>• Montagem / desmontagem permitida sobre o mar</li>
+                    <li>• Andaimes dentro de colunas e outros espaços confinados</li>
+                    <li>• Andaimes simplesmente apoiados</li>
+                    <li>• Andaimes suspensos, mecânicos e leves</li>
+                    <li>• Utilização de cadeira suspensa</li>
+                    <li>• Segurança na utilização de andaimes</li>
+                    <li>• Critério de segurança.</li>
+                </ul>
+                <p>Responsabilidade Técnica. (Do engenheiro responsável nos casos previstos nesta NR – Legalmente Habilitado) . Os andaimes devem ser dimensionados e construídos de modo a suportar, com segurança, as cargas de trabalho a que estarão sujeitos. Somente empresas regularmente inscritas no CREA, com profissional legalmente habilitado pertencente ao seu quadro de empregados ou societário, podem fabricar andaimes completos ou quaisquer componentes estruturais. 1</p>
+                <p>Para fins da aplicação desta NR, são considerados trabalhadores habilitados aqueles que comprovem perante o empregador e a inspeção do trabalho uma das seguintes condições: a) capacitação, mediante curso específico do sistema oficial de ensino; b) capacitação, mediante curso especializado ministrado por centros de treinamento e reconhecido pelo sistema oficial de ensino.</p>
+                <p>Devem ser gravados nos painéis, tubos, pisos e contraventamentos dos andaimes, de forma aparente e indelével, a identificação do fabricante, referência do tipo, lote e ano de fabricação. É vedada a utilização de andaimes sem as gravações previstas no item. As montagens de andaimes dos tipos fachadeiros, suspensos e em balanço devem ser precedidas de projeto elaborado por profissional legalmente habilitado. 18.15 Andaimes e Plataformas de Trabalho 18.15 Andaimes e Plataformas de Trabalho 18.</p>
+                <p>Os fabricantes dos andaimes devem ser identificados e fornecer instruções técnicas por meio de manuais que contenham, dentre outras informações: a) especificação de materiais, dimensões e posições de ancoragens e estroncamentos; e b) detalhes dos procedimentos seqüenciais para as operações de montagem e desmontagem.</p>
+                <p>Andaimes e Plataformas de Trabalho 18.15 Andaimes e Plataformas de Trabalho 18.15.2.7 Nas atividades de montagem e desmontagem de andaimes, deve-se observar que: a) todos os trabalhadores sejam qualificados e recebam treinamento específico para o tipo de andaime em operação; b) é obrigatório o uso de cinto de segurança tipo paraquedista e com duplo talabarte que possua ganchos de abertura mínima de cinquenta milímetros e dupla trava; c) as ferramentas utilizadas devem ser exclusivamente manuais e com amarração que impeça sua queda acidental; e d) os trabalhadores devem portar crachá de identificação e qualificação, do qual conste a data de seu último exame médico ocupacional e treinamento.</p>
+                <p>Devem ser inseridas as precauções que devem ser tomadas na montagem, desmontagem e movimentação de andaimes próximos às redes elétricas. 18.15 Andaimes e Plataformas de Trabalho . Acidente: Durante reforma de posto de combustível os trabalhadores ao movimentar o andaime para mudar de posição não perceberam a presença dos fios de alta tensão e encostaram o andaime no mesmo sendo eletrocutados. . 18.15.6 Os andaimes devem dispor de sistema guarda-corpo e rodapé, inclusive nas cabeceiras, em todo o perímetro, conforme subitem 18.13.5, com exceção do lado da face de trabalho. A proteção contra quedas, quando constituída de anteparos rígidos, em sistema de guarda-corpo e rodapé, deve atender aos seguintes requisitos: . a) ser construída com altura de 1,20m (um metro e vinte centímetros) para o travessão superior e 0,70m (setenta centímetros) para o travessão intermediário; . b) ter rodapé com altura de 0,20m (vinte centímetros); . c) ter vãos entre travessas preenchidos com tela ou outro dispositivo que garanta o fechamento seguro da abertura. 18.15 Andaimes e Plataformas de Trabalho .</p>
+                <p>Responsabilidades .</p>
+                <p><strong>Cabe ao empregador:</strong> . a) garantir a implementação das medidas de proteção estabelecidas nesta Norma; . b) assegurar a realização da Análise de Risco – AR e, quando aplicável, a emissão da Permissão de Trabalho – PT; . c) desenvolver procedimento operacional para as atividades rotineiras de trabalho em altura; . d) assegurar a realização de avaliação prévia das condições no local do trabalho em altura, pelo estudo, planejamento e implementação das ações e das medidas complementares de segurança aplicáveis; . e) adotar as providências necessárias para acompanhar o cumprimento das medidas de proteção estabelecidas nesta Norma pelas empresas contratadas; . f) garantir aos trabalhadores informações atualizadas sobre os riscos e as medidas de controle; . g) garantir que qualquer trabalho em altura só se inicie depois de adotadas as medidas de proteção definidas nesta Norma; . h) assegurar a suspensão dos trabalhos em altura quando verificar situação ou condição de risco não prevista, cuja eliminação ou neutralização imediata não seja possível; . i) estabelecer uma sistemática de autorização dos trabalhadores para trabalho em altura; . j) assegurar que todo trabalho em altura seja realizado sob supervisão, cuja forma será definida pela análise de riscos de acordo com as peculiaridades da atividade; . k) assegurar a organização e o arquivamento da documentação prevista nesta Norma.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
 
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <h3>ANDAIMES SIMPLESMENTE APOIADOS .</h3>
+                <p>Os montantes dos andaimes devem ser apoiados em sapatas sobre base sólida e nivelada capazes de resistir aos esforços solicitantes e às cargas transmitidas. É proibido trabalho em andaimes apoiados sobre cavaletes que possuam altura superior a 2,00m (dois metros) e largura inferior a 0,90m (noventa centímetros). É proibido o trabalho em andaimes na periferia da edificação sem que haja proteção tecnicamente adequada, fixada a estrutura da mesma. .</p>
+                <p>É proibido o deslocamento das estruturas dos andaimes com trabalhadores sobre os mesmos. Os andaimes cujos pisos de trabalho estejam situados a mais de um metro de altura devem possuir escadas ou rampas.</p>
+                <p>O ponto de instalação de qualquer aparelho de içar materiais deve ser escolhido, de modo a não comprometer a estabilidade e segurança do andaime.</p>
+                <p>Os andaimes de madeira somente podem ser utilizados em obras de até três pavimentos ou altura equivalente e devem ser projetados por profissional legalmente habilitado. . 18.15.17 O andaime deve ser fixado à estrutura da construção, edificação ou instalação, por meio de amarração e estroncamento, de modo a resistir aos esforços a que estará sujeito.</p>
+                <p>As torres de andaimes não podem exceder, em altura, quatro vezes a menor dimensão da base de apoio, quando não estaiadas. Andaimes apoiados .</p>
+                <h3>ANDAIMES FACHADEIROS .</h3>
+                <p>Os andaimes fachadeiros não devem receber cargas superiores às especificadas pelo fabricante. Sua carga deve ser distribuída de modo uniforme, sem obstruir a circulação de pessoas e ser limitada pela resistência da forração da plataforma de trabalho. . 18.15.20 Os acessos verticais ao andaime fachadeiro devem ser feitos em escada incorporada a sua própria estrutura ou por meio de torre de acesso. movimentação vertical de componentes e acessórios para a montagem e/ou desmontagem de andaime fachadeiro deve ser feita por meio de cordas ou por sistema próprio de içamento. Os montantes do andaime fachadeiro devem ter seus encaixes travados com parafusos, contrapinos, braçadeiras ou similar. .</p>
+                <h3>ANDAIMES MÓVEIS .</h3>
+                <p>Os rodízios dos andaimes devem ser providos de travas, de modo a evitar deslocamentos acidentais. . Os andaimes tubulares móveis podem ser utilizados somente sobre superfície plana, que resista a seus esforços e permita a sua segura movimentação através de rodízios. 18.15 Andaimes e Plataformas de Trabalho .</p>
+                <h3>ANDAIMES EM BALANÇO .</h3>
+                <p>Os andaimes em balanço devem ter sistema de fixação à estrutura da edificação capaz de suportar três vezes os esforços solicitantes.</p>
+                <p>A estrutura do andaime deve ser convenientemente contraventada e ancorada, de tal forma a eliminar quaisquer oscilações</p>
+                <p>O curso tem como objetivo desenvolver competência para verificar o sistema elétrico de segurança em máquinas e equipamentos e subsidiar a elaboração do plano de ação para adequação e conservação deste, em atendimento à norma NR 12.</p>
+                <p>A importância da utilização segura destas ferramentas, utilização de equipamentos de, segurança individual ( EPI ) e de sistemas de proteção de campo que garantam a segurança para as pessoas e equipamentos. . Assim os aplicadores destes conceitos estarão operando estas ferramentas com maior segurança, eficiência. . Distância de Segurança: mínima distância necessária para impedir o acesso à zona de perigo. Movimento de Risco: movimento de partes da máquina que podem causar danos pessoais. . Proteções: dispositivos mecânicos que impedem o acesso às áreas de movimentos de risco.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
 
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <h4>Proteções Fixas</h4>
+                <p>proteções fixadas mecanicamente, cuja remoção ou deslocamento só é possível com o auxílio de ferramentas. . Proteções Móveis: proteções móveis que impedem o acesso à área dos movimentos de risco quando fechadas. . Segurança Mecânica: dispositivo que, quando acionado, impede mecanicamente o movimento da máquina. . Segurança Elétrica: dispositivo que, quando acionado, impede eletricamente o movimento da máquina.</p>
+                <p>Acidentes, independentemente de sua gravidade, pois além de gerarem prejuízos com afastamento e / ou indenizações trabalhistas, geram um ambiente inseguro quanto a integridade física e psicológica dos operadores a qual não tem preço. . Todos estes cuidados podem aumentar ou até diminuir a produtividade de uma empresa, sendo necessário toda segurança com ferramentas rotativas conforme nr-12 Pontos de perigo característicos de movimentos de máquina e equipamento Retilíneo recíproco horizontal ou vertical – Movimentos retilíneos recíprocos são os movimentos alternativos lineares característicos de mesas móveis de máquinas, que ocorrem em plainas de mesa, cabeçotes móveis verticais/ horizontais, sistemas de movimentação lineares de peças por meio mecânico, hidráulico ou pneumático, martelos de prensa vertical, lâminas de guilhotina e ferramental de usinagem por brochamento.</p>
+                <p>Pontos de perigo característicos de movimentos de máquina e equipamento Movimento Radial – São os movimentos realizados por robôs e braços de movimentação automatizados, os quais podem desenvolver movimentos radiais, verticais e horizontais ou também movimentos oscilantes e pendulares.</p>
+                <p>A largura mínima útil da plataforma de trabalho dos andaimes suspensos deve ser de sessenta e cinco centímetros. . 18.15.43.1 A largura máxima útil da plataforma de trabalho dos andaimes suspensos, quando utilizado um guincho em cada armação, deve ser de noventa centímetros. Os estrados dos andaimes suspensos mecânicos podem ter comprimento máximo de 8,00 (oito metros). . Quando utilizado apenas um guincho de sustentação por armação é obrigatório o uso de um cabo de segurança adicional de aço, ligado a dispositivo de bloqueio mecânico automático, observando-se a sobrecarga indicada pelo fabricante do equipamento. .</p>
+                <h3>ANDAIMES SUSPENSOS MOTORIZADOS.</h3>
+                <p>Na utilização de andaimes suspensos motorizados deverá ser observada a instalação dos seguintes dispositivos: . a) cabos de alimentação de dupla isolação; . b) plugs/tomadas blindadas; . c) aterramento elétrico; . d) dispositivo Diferencial Residual (DR); e, . e) fim de curso superior e batente. O conjunto motor deve ser equipado com dispositivo mecânico de emergência, que acionará automaticamente em caso de pane elétrica de forma a manter a plataforma de trabalho parada em altura e, quando acionado, permitir a descida segura até o ponto de apoio inferior. . 18.15.45.2 Os andaimes motorizados devem ser dotados de dispositivos que impeçam sua movimentação, quando sua inclinação for superior a 15º (quinze graus), devendo permanecer nivelados no ponto de trabalho. . 18.15.45.3 O equipamento deve ser desligado e protegido quando fora de serviço. . De acordo com as estatísticas um dos principais motivos de óbitos entre os trabalhadores são as quedas de altura.</p>
+                <p>A Norma 35 criada em 2012 compreende a “Gestão” em atividades no Trabalho em Altura, determinando requisitos mínimos aplicáveis para estas atividades enquadrando os envolvidos direta ou indiretamente nessas atividades. . 35.1.2 Considera-se trabalho em altura toda atividade executada acima de 2,00 m (dois metros) do nível inferior, onde haja risco de queda. A utilização de qualquer tipo de andaime demanda o atendimento a Norma 35, devem existir procedimentos de execução para todas as atividades que fazem parte dos processos de trabalho da empresa (habituais).</p>
+                <p>Os procedimentos operacionais devem ser documentados, divulgados, conhecidos, entendidos e cumpridos por todos os trabalhadores e demais pessoas envolvidas. . As atividades não rotineiras de trabalho em altura devem possuir sistemática de permissão de trabalho 35.4.7 e todas as etapas devem ser previstas na Análise de Riscos, inclusive montagem, acesso aos andaimes etc. . Todo trabalho em altura deve ser precedido de Análise de Risco, que deve ser adequadamente elaborada, divulgada e conhecida, atenção ao tipo de andaime utilizado, a tarefa a ser executada, materiais empregados, trabalhadores etc.</p>
+                <p>As atividades em altura devem ser supervisionadas, sendo definida a maneira na análise de riscos observando obrigatoriamente as peculiaridades de cada atividade. Supervisor . Capacitação e autorização do Trabalhador. . Quem pode realizar atividades em altura? . Quem pode trabalhar em andaimes? . Quem está autorizado? . Considera-se trabalhador autorizado para trabalho em altura aquele capacitado, cujo estado de saúde foi avaliado, tendo sido considerado apto para executar essa atividade e que possua anuência formal da empresa. .</p>
+                <h4>A Norma 18 estabelece requisitos de capacitação</h4>
+                <p>Nas atividades de montagem e desmontagem de andaimes, deve-se observar que: . a) todos os trabalhadores sejam qualificados e recebam treinamento específico para o tipo de andaime em operação; . b) é obrigatório o uso de cinto de segurança tipo paraquedista e com duplo talabarte que possua ganchos de abertura mínima de cinquenta milímetros e dupla trava; . c) as ferramentas utilizadas devem ser exclusivamente manuais e com amarração que impeça sua queda acidental; e . d) os trabalhadores devem portar crachá de identificação e qualificação, do qual conste a data de seu último exame médico ocupacional e treinamento.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
 
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-NR 18 Montagem e Desmontagem de
-Andaime e Plataformas
-Módulo 1
- 
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <p>Para fins da aplicação desta NR, são considerados trabalhadores qualificados aqueles que comprovem perante o empregador e a inspeção do trabalho uma das seguintes condições: a) capacitação mediante treinamento na empresa; b) capacitação mediante curso ministrado por instituições privadas ou públicas, desde que conduzido por profissional habilitado; c) ter experiência comprovada em Carteira de Trabalho de pelo menos 6 (seis) meses na função.</p>
+                <p>O empregador deve realizar treinamento periódico bienal e sempre que ocorrer quaisquer das seguintes situações: . a) mudança nos procedimentos, condições ou operações de trabalho; . b) evento que indique a necessidade de novo treinamento; . c) retorno de afastamento ao trabalho por período superior a noventa dias; . d) mudança de empresa. . Devem ser atendidas vários requisitos nas análises de riscos, nas permissões de trabalho e nos procedimentos visando a correta utilização dos mecanismos de segurança para as atividades em altura comtemplando os três principais elementos que estabelecem um sistema de segurança contra quedas em altura. Cinturão PQD Um elo entre o cinturão e um ponto de ancoragem Pontos de ancoragem confiáveis. . O fator de queda deve ser corretamente avaliado nas atividades de acordo com os cenários diferentes, visando estabelecer o tipo de equipamento à ser utilizado, métodos de trabalho e demais fatores que podem existir no locais de trabalho.</p>
+                <p>35.6. Emergência e Salvamento .</p>
+                <p>O empregador deve disponibilizar equipe para respostas em caso de emergências para trabalho em altura. A equipe pode ser própria, externa ou composta pelos próprios trabalhadores que executam o trabalho em altura, em função das características das atividades.</p>
+                <p>O empregador deve assegurar que a equipe possua os recursos necessários para as respostas a emergências. . 35.6.3 As ações de respostas às emergências que envolvam o trabalho em altura devem constar do plano de emergência da empresa. O plano de emergências é um conjunto de ações, consignados num documento, contendo os procedimentos para contingências de ordem geral, que os trabalhadores autorizados deverão conhecer e estar aptos a adotar nas circunstâncias em que se fizerem necessárias. Este plano deve estar articulado com as medidas estabelecidas na análise de risco.(MTE) .</p>
+                <p>As pessoas responsáveis pela execução das medidas de salvamento devem estar capacitadas a executar o resgate, prestar primeiros socorros e possuir aptidão física e mental compatível com a atividade a desempenhar.</p>
+                <p>O empregador deve assegurar que os integrantes da equipe de resgate estejam preparados e aptos a realizar as condutas mais adequadas para os possíveis cenários de situações de emergência em suas atividades.</p>
+                <p>A capacitação prevista neste item não compreende a referida no item 35.3.2, que estabelece o conteúdo e a carga horária para trabalhadores que executam atividades em altura. Se a empresa, de acordo com o seu plano de emergência, tiver ou necessitar de equipe própria ou formada pelos próprios trabalhadores para executar o resgate e prestar primeiros socorros, os membros desta equipe devem possuir treinamento adequado através de simulações periódicas, como se fossem um caso real, para estar preparados a dar uma pronta e adequada resposta.</p>
+                <p>A SEGURANÇA DEVE SER APLICADA SEMPRE, MAS PARA SER APLICADA DEVE SER DIVULGADA E CONHECIDA. . OBRIGADO PELA PARTICIPAÇÃO DE TODO.</p>
+                <h4>Check liste de andaime</h4>
+                <p>Os colaboradores que irão montar o andaime estão portando crachá de identificação e qualificação com as datas de exame médico e treinamento realizados?</p>
+                <p>Estão em bom estado de conservação, isentas de corrosão, trincas ou qualquer outro tipo de deformação?</p>
+                <p>Possui (nos painéis, travas, piso e tubos) identificação indelével e aparente, com as informações do fabricante, referência do tipo, lote e ano de fabricação?</p>
+                <p>São dimensionados e construídos de modo a suportar, com segurança, as cargas de trabalho a que estarão sujeitos?</p>
+                <p>Se utilizada madeira como piso, a mesma é de boa qualidade, está seca, sem nós ou rachaduras e não estão pintadas?</p>
+                <p>A madeira utilizada possui espessura adequada (mínimo de 4 cm) e travas que não permitam seu deslocamento?</p>
+                <p>O piso possui forração completa, com material antiderrapante, devidamente nivelado e fixado (ou travado)que não permitam seu deslocamento?</p>
+                <p>As sapatas estão bem fixadas e o piso onde será montado o andaime está nivelado e sólido (resistente)?</p>
+                <p>Possuindo rodízios (somente em condições especiais), os mesmos possuem travas e estão funcionando adequadamente (efetuar testes quando houver)?</p>
+                <p>A base do andaime possui duas travas retas e trava na diagonal?</p>
+                <p>A partir do próximo modulo, estão montadas travas intercaladas em sentidos opostos?</p>
+                <p>Dispõe em cada piso de guarda-corpo com altura mínima de 1,20 mts e travessão intermediário de 0,70 mts?</p>
+                <p>Dispõe em cada piso de rodapé com altura mínima de 20 cm, como proteção para eventuais quedas de ferramentas ou objetos?</p>
+                <p>Possui escada incorporada ou acoplada aos painéis com dimensão mínima de 40 cm da largura e distância entre degraus uniforme e compreendida entre 25 e 35 cm?</p>
+                <p>Possui escada tipo marinheiro, montada externamente à estrutura do andaime em conformidade com os itens 18.12.5.10 e 18.12.5.10.1 da NR 18 (vide campo observações abaixo)? Possui escada para uso coletivo, montada interna ou externamente ao andaime, com largura mínima de 80 cm, corrimão e degraus antiderrapantes?</p>
+                <p>A partir de 4mts, foi adequadamente amarrado junto a uma estrutura resistente ?</p>
+                <p>Existe projeto do andaime aprovado juntamente com ART recolhida por um engenheiro Os fixadores dos montantes/módulos foram devidamente apertados?</p>
+                <p>O ponto de instalação de qualquer meio para içar materiais, não compromete a estabilidade do andaime e a segurança na operação?</p>
+                <p>As torres do andaime não excedem em altura, quatro vezes a menor dimensão da base de apoio, quando não estaiadas?</p>
+                <p>APR/ATR/PSS emitida ,liberada e assinada pela fiscalização ,responsável da atividade e colaboradores envolvidos no processo de montagem?</p>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/nr18-montegem-andaime.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
 
-Objetivo do Curso
-Capacitar os participantes para prevenção em acidentes na montagem e desmontagem de andaimes, com o intuito de atender os requisitos mínimos de segurança, previstos na NR-18, NR-34, NBR 6494 (Segurança em Andaimes) e NBR 7678 (Segurança na execução de Obras).
-
-Conhecimentos Adquiridos
-Conhecer o campo de aplicação;
-• Conhecer critérios para projeto;
-• Conhecer características dos materiais de andaime;
-• Compreender critérios para montagem e/ou desmontagem;
-• Noções de dimensões da plataforma de serviço;
-• Cuidados com ferramentas;
-• Redes elétricas;
-• Montagem / desmontagem permitida sobre o mar;
-• Andaimes dentro de colunas e outros espaços confinados;
-• Andaimes simplesmente apoiados;
-• Andaimes suspensos, mecânicos e leves;
-• Utilização de cadeira suspensa;
-• Segurança na utilização de andaimes;
-• Critério de segurança.
-       Responsabilidade Técnica. (Do engenheiro responsável nos casos previstos nesta NR – Legalmente Habilitado) . Os andaimes devem ser dimensionados e construídos de modo a suportar, com segurança, as cargas de trabalho a que estarão sujeitos. Somente empresas regularmente inscritas no CREA, com profissional legalmente habilitado pertencente ao seu quadro de empregados ou societário, podem fabricar andaimes completos ou quaisquer componentes estruturais. 1
-
-Para fins da aplicação desta NR, são considerados trabalhadores habilitados aqueles que comprovem perante o empregador e a inspeção do trabalho uma das seguintes condições: a) capacitação, mediante curso específico do sistema oficial de ensino; b) capacitação, mediante curso especializado ministrado por centros de treinamento e reconhecido pelo sistema oficial de ensino.
-
-Devem ser gravados nos painéis, tubos, pisos e contraventamentos dos andaimes, de forma aparente e indelével, a identificação do fabricante, referência do tipo, lote e ano de fabricação. É vedada a utilização de andaimes sem as gravações previstas no item. As montagens de andaimes dos tipos fachadeiros, suspensos e em balanço devem ser precedidas de projeto elaborado por profissional legalmente habilitado. 18.15 Andaimes e Plataformas de Trabalho 18.15 Andaimes e Plataformas de Trabalho 18.
-
-Os fabricantes dos andaimes devem ser identificados e fornecer instruções técnicas por meio de manuais que contenham, dentre outras informações: a) especificação de materiais, dimensões e posições de ancoragens e estroncamentos; e b) detalhes dos procedimentos seqüenciais para as operações de montagem e desmontagem.
-
-Andaimes e Plataformas de Trabalho 18.15 Andaimes e Plataformas de Trabalho 18.15.2.7 Nas atividades de montagem e desmontagem de andaimes, deve-se observar que: a) todos os trabalhadores sejam qualificados e recebam treinamento específico para o tipo de andaime em operação; b) é obrigatório o uso de cinto de segurança tipo paraquedista e com duplo talabarte que possua ganchos de abertura mínima de cinquenta milímetros e dupla trava; c) as ferramentas utilizadas devem ser exclusivamente manuais e com amarração que impeça sua queda acidental; e d) os trabalhadores devem portar crachá de identificação e qualificação, do qual conste a data de seu último exame médico ocupacional e treinamento.
-
-Devem ser inseridas as precauções que devem ser tomadas na montagem, desmontagem e movimentação de andaimes próximos às redes elétricas. 18.15 Andaimes e Plataformas de Trabalho . Acidente: Durante reforma de posto de combustível os trabalhadores ao movimentar o andaime para mudar de posição não perceberam a presença dos fios de alta tensão e encostaram o andaime no mesmo sendo eletrocutados. . 18.15.6 Os andaimes devem dispor de sistema guarda-corpo e rodapé, inclusive nas cabeceiras, em todo o perímetro, conforme subitem 18.13.5, com exceção do lado da face de trabalho. A proteção contra quedas, quando constituída de anteparos rígidos, em sistema de guarda-corpo e rodapé, deve atender aos seguintes requisitos: . a) ser construída com altura de 1,20m (um metro e vinte centímetros) para o travessão superior e 0,70m (setenta centímetros) para o travessão intermediário; . b) ter rodapé com altura de 0,20m (vinte centímetros); . c) ter vãos entre travessas preenchidos com tela ou outro dispositivo que garanta o fechamento seguro da abertura. 18.15 Andaimes e Plataformas de Trabalho  .
-
-Responsabilidades .
-
-Cabe ao empregador: . a) garantir a implementação das medidas de proteção estabelecidas nesta Norma; . b) assegurar a realização da Análise de Risco – AR e, quando aplicável, a emissão da Permissão de Trabalho – PT; . c) desenvolver procedimento operacional para as atividades rotineiras de trabalho em altura; . d) assegurar a realização de avaliação prévia das condições no local do trabalho em altura, pelo estudo, planejamento e implementação das ações e das medidas complementares de segurança aplicáveis; . e) adotar as providências necessárias para acompanhar o cumprimento das medidas de proteção estabelecidas nesta Norma pelas empresas contratadas; . f) garantir aos trabalhadores informações atualizadas sobre os riscos e as medidas de controle; . g) garantir que qualquer trabalho em altura só se inicie depois de adotadas as medidas de proteção definidas nesta Norma; . h) assegurar a suspensão dos trabalhos em altura quando verificar situação ou condição de risco não prevista, cuja eliminação ou neutralização imediata não seja possível; . i) estabelecer uma sistemática de autorização dos trabalhadores para trabalho em altura; . j) assegurar que todo trabalho em altura seja realizado sob supervisão, cuja forma será definida pela análise de riscos de acordo com as peculiaridades da atividade; . k) assegurar a organização e o arquivamento da documentação prevista nesta Norma.
-                `,
-                2: ` <b>Módulo 2</b><br>
-                NR 18 Montagem e Desmontagem de
-Andaime e Plataformas
-Módulo 2
-ANDAIMES SIMPLESMENTE APOIADOS .
-
- Os montantes dos andaimes devem ser apoiados em sapatas sobre base sólida e nivelada capazes de resistir aos esforços solicitantes e às cargas transmitidas. É proibido trabalho em andaimes apoiados sobre cavaletes que possuam altura superior a 2,00m (dois metros) e largura inferior a 0,90m (noventa centímetros). É proibido o trabalho em andaimes na periferia da edificação sem que haja proteção tecnicamente adequada, fixada a estrutura da mesma. .
-
-É proibido o deslocamento das estruturas dos andaimes com trabalhadores sobre os mesmos. Os andaimes cujos pisos de trabalho estejam situados a mais de um metro de altura devem possuir escadas ou rampas. 
-
-O ponto de instalação de qualquer aparelho de içar materiais deve ser escolhido, de modo a não comprometer a estabilidade e segurança do andaime.
-
-Os andaimes de madeira somente podem ser utilizados em obras de até três pavimentos ou altura equivalente e devem ser projetados por profissional legalmente habilitado. . 18.15.17 O andaime deve ser fixado à estrutura da construção, edificação ou instalação, por meio de amarração e estroncamento, de modo a resistir aos esforços a que estará sujeito.  
-
-As torres de andaimes não podem exceder, em altura, quatro vezes a menor dimensão da base de apoio, quando não estaiadas. Andaimes apoiados .
-
-ANDAIMES FACHADEIROS .
-
- Os andaimes fachadeiros não devem receber cargas superiores às especificadas pelo fabricante. Sua carga deve ser distribuída de modo uniforme, sem obstruir a circulação de pessoas e ser limitada pela resistência da forração da plataforma de trabalho. . 18.15.20 Os acessos verticais ao andaime fachadeiro devem ser feitos em escada incorporada a sua própria estrutura ou por meio de torre de acesso. movimentação vertical de componentes e acessórios para a montagem e/ou desmontagem de andaime fachadeiro deve ser feita por meio de cordas ou por sistema próprio de içamento.  Os montantes do andaime fachadeiro devem ter seus encaixes travados com parafusos, contrapinos, braçadeiras ou similar. .
-
-ANDAIMES MÓVEIS .
-
-Os rodízios dos andaimes devem ser providos de travas, de modo a evitar deslocamentos acidentais. . Os andaimes tubulares móveis podem ser utilizados somente sobre superfície plana, que resista a seus esforços e permita a sua segura movimentação através de rodízios. 18.15 Andaimes e Plataformas de Trabalho .
-
-ANDAIMES EM BALANÇO .
-
-Os andaimes em balanço devem ter sistema de fixação à estrutura da edificação capaz de suportar três vezes os esforços solicitantes.
-
-A estrutura do andaime deve ser convenientemente contraventada e ancorada, de tal forma a eliminar quaisquer oscilações
-
-O curso tem como objetivo desenvolver competência para verificar o sistema elétrico de segurança em máquinas e equipamentos e subsidiar a elaboração do plano de ação para adequação e conservação deste, em atendimento à norma NR 12.   
-
-A importância da utilização segura destas ferramentas, utilização de equipamentos de, segurança individual ( EPI ) e de sistemas de proteção de campo que garantam a segurança para as pessoas e equipamentos.  . Assim os aplicadores destes conceitos estarão operando estas ferramentas com maior segurança, eficiência.  .  Distância de Segurança: mínima distância necessária para impedir o acesso à zona de perigo.  Movimento de Risco: movimento de partes da máquina que podem causar danos pessoais.  . Proteções: dispositivos mecânicos que impedem o acesso às áreas de movimentos de risco.
-                `,
-                3: ` <b>Módulo 3</b><br>
-                NR 18 Montagem e Desmontagem de
-Andaime e Plataformas
-Módulo 3
-Proteções Fixas:
-
-proteções fixadas mecanicamente, cuja remoção ou deslocamento só é possível com o auxílio de ferramentas.  . Proteções Móveis: proteções móveis que impedem o acesso à área dos movimentos de risco quando fechadas.  . Segurança Mecânica: dispositivo que, quando acionado, impede mecanicamente o movimento da máquina.  . Segurança Elétrica: dispositivo que, quando acionado, impede eletricamente o movimento da máquina. 
-
-Acidentes, independentemente de sua gravidade, pois além de gerarem prejuízos com afastamento e / ou indenizações trabalhistas, geram um ambiente inseguro quanto a integridade física e psicológica dos operadores a qual não tem preço.  . Todos estes cuidados podem aumentar ou até diminuir a produtividade de uma empresa, sendo necessário toda segurança com ferramentas rotativas conforme nr-12  Pontos de perigo característicos de movimentos de máquina e equipamento Retilíneo recíproco horizontal ou vertical – Movimentos retilíneos recíprocos são os movimentos alternativos lineares característicos de mesas móveis de máquinas, que ocorrem em plainas de mesa, cabeçotes móveis verticais/ horizontais, sistemas de movimentação lineares de peças por meio mecânico, hidráulico ou pneumático, martelos de prensa vertical, lâminas de guilhotina e ferramental de usinagem por brochamento. 
-
-Pontos de perigo característicos de movimentos de máquina e equipamento Movimento Radial – São os movimentos realizados por robôs e braços de movimentação automatizados, os quais podem desenvolver movimentos radiais, verticais e horizontais ou também movimentos oscilantes e pendulares. 
-
-A largura mínima útil da plataforma de trabalho dos andaimes suspensos deve ser de sessenta e cinco centímetros. . 18.15.43.1 A largura máxima útil da plataforma de trabalho dos andaimes suspensos, quando utilizado um guincho em cada armação, deve ser de noventa centímetros. Os estrados dos andaimes suspensos mecânicos podem ter comprimento máximo de 8,00 (oito metros). .  Quando utilizado apenas um guincho de sustentação por armação é obrigatório o uso de um cabo de segurança adicional de aço, ligado a dispositivo de bloqueio mecânico automático, observando-se a sobrecarga indicada pelo fabricante do equipamento. .
-
-ANDAIMES SUSPENSOS MOTORIZADOS.
-
- Na utilização de andaimes suspensos motorizados deverá ser observada a instalação dos seguintes dispositivos: . a) cabos de alimentação de dupla isolação; . b) plugs/tomadas blindadas; . c) aterramento elétrico; . d) dispositivo Diferencial Residual (DR); e, . e) fim de curso superior e batente.  O conjunto motor deve ser equipado com dispositivo mecânico de emergência, que acionará automaticamente em caso de pane elétrica de forma a manter a plataforma de trabalho parada em altura e, quando acionado, permitir a descida segura até o ponto de apoio inferior. . 18.15.45.2 Os andaimes motorizados devem ser dotados de dispositivos que impeçam sua movimentação, quando sua inclinação for superior a 15º (quinze graus), devendo permanecer nivelados no ponto de trabalho. . 18.15.45.3 O equipamento deve ser desligado e protegido quando fora de serviço. . De acordo com as estatísticas um dos principais motivos de óbitos entre os trabalhadores são as quedas de altura.
-
-A Norma 35 criada em 2012 compreende a “Gestão” em atividades no Trabalho em Altura, determinando requisitos mínimos aplicáveis para estas atividades enquadrando os envolvidos direta ou indiretamente nessas atividades. . 35.1.2 Considera-se trabalho em altura toda atividade executada acima de 2,00 m (dois metros) do nível inferior, onde haja risco de queda. A utilização de qualquer tipo de andaime demanda o atendimento a Norma 35, devem existir procedimentos de execução para todas as atividades que fazem parte dos processos de trabalho da empresa (habituais).
-
-Os procedimentos operacionais devem ser documentados, divulgados, conhecidos, entendidos e cumpridos por todos os trabalhadores e demais pessoas envolvidas. . As atividades não rotineiras de trabalho em altura devem possuir sistemática de permissão de trabalho 35.4.7 e todas as etapas devem ser previstas na Análise de Riscos, inclusive montagem, acesso aos andaimes etc. . Todo trabalho em altura deve ser precedido de Análise de Risco, que deve ser adequadamente elaborada, divulgada e conhecida, atenção ao tipo de andaime utilizado, a tarefa a ser executada, materiais empregados, trabalhadores etc.
-
-As atividades em altura devem ser supervisionadas, sendo definida a maneira na análise de riscos observando obrigatoriamente as peculiaridades de cada atividade. Supervisor . Capacitação e autorização do Trabalhador. . Quem pode realizar atividades em altura? . Quem pode trabalhar em andaimes? . Quem está autorizado? . Considera-se trabalhador autorizado para trabalho em altura aquele capacitado, cujo estado de saúde foi avaliado, tendo sido considerado apto para executar essa atividade e que possua anuência formal da empresa. .
-
-A Norma 18 estabelece requisitos de capacitação:
-
-Nas atividades de montagem e desmontagem de andaimes, deve-se observar que: . a) todos os trabalhadores sejam qualificados e recebam treinamento específico para o tipo de andaime em operação; . b) é obrigatório o uso de cinto de segurança tipo paraquedista e com duplo talabarte que possua ganchos de abertura mínima de cinquenta milímetros e dupla trava; . c) as ferramentas utilizadas devem ser exclusivamente manuais e com amarração que impeça sua queda acidental; e . d) os trabalhadores devem portar crachá de identificação e qualificação, do qual conste a data de seu último exame médico ocupacional e treinamento.
-                `,
-                4: ` <b>Módulo 4</b><br>
-                NR 18 Montagem e Desmontagem de
-Andaime e Plataformas
-Módulo 4
-Para fins da aplicação desta NR, são considerados trabalhadores qualificados aqueles que comprovem perante o empregador e a inspeção do trabalho uma das seguintes condições: a) capacitação mediante treinamento na empresa; b) capacitação mediante curso ministrado por instituições privadas ou públicas, desde que conduzido por profissional habilitado; c) ter experiência comprovada em Carteira de Trabalho de pelo menos 6 (seis) meses na função.
-
- 
-
-O empregador deve realizar treinamento periódico bienal e sempre que ocorrer quaisquer das seguintes situações: . a) mudança nos procedimentos, condições ou operações de trabalho; . b) evento que indique a necessidade de novo treinamento; . c) retorno de afastamento ao trabalho por período superior a noventa dias; . d) mudança de empresa. . Devem ser atendidas vários requisitos nas análises de riscos, nas permissões de trabalho e nos procedimentos visando a correta utilização dos mecanismos de segurança para as atividades em altura comtemplando os três principais elementos que estabelecem um sistema de segurança contra quedas em altura. Cinturão PQD Um elo entre o cinturão e um ponto de ancoragem Pontos de ancoragem confiáveis. . O fator de queda deve ser corretamente avaliado nas atividades de acordo com os cenários diferentes, visando estabelecer o tipo de equipamento à ser utilizado, métodos de trabalho e demais fatores que podem existir no locais de trabalho.
-
-35.6. Emergência e Salvamento .
-
- 
-
-O empregador deve disponibilizar equipe para respostas em caso de emergências para trabalho em altura. A equipe pode ser própria, externa ou composta pelos próprios trabalhadores que executam o trabalho em altura, em função das características das atividades.
-
-O empregador deve assegurar que a equipe possua os recursos necessários para as respostas a emergências. . 35.6.3 As ações de respostas às emergências que envolvam o trabalho em altura devem constar do plano de emergência da empresa. O plano de emergências é um conjunto de ações, consignados num documento, contendo os procedimentos para contingências de ordem geral, que os trabalhadores autorizados deverão conhecer e estar aptos a adotar nas circunstâncias em que se fizerem necessárias. Este plano deve estar articulado com as medidas estabelecidas na análise de risco.(MTE) .
-
-As pessoas responsáveis pela execução das medidas de salvamento devem estar capacitadas a executar o resgate, prestar primeiros socorros e possuir aptidão física e mental compatível com a atividade a desempenhar.
-
- 
-
-O empregador deve assegurar que os integrantes da equipe de resgate estejam preparados e aptos a realizar as condutas mais adequadas para os possíveis cenários de situações de emergência em suas atividades.
-
-A capacitação prevista neste item não compreende a referida no item 35.3.2, que estabelece o conteúdo e a carga horária para trabalhadores que executam atividades em altura. Se a empresa, de acordo com o seu plano de emergência, tiver ou necessitar de equipe própria ou formada pelos próprios trabalhadores para executar o resgate e prestar primeiros socorros, os membros desta equipe devem possuir treinamento adequado através de simulações periódicas, como se fossem um caso real, para estar preparados a dar uma pronta e adequada resposta.
-
-A SEGURANÇA DEVE SER APLICADA SEMPRE, MAS PARA SER APLICADA DEVE SER DIVULGADA E CONHECIDA. . OBRIGADO PELA PARTICIPAÇÃO DE TODO.
-
- 
-
-Check liste de andaime
-
- 
-
-Os colaboradores que irão montar o andaime estão portando crachá de identificação e qualificação com as datas de exame médico e treinamento realizados?
-Estão em bom estado de conservação, isentas de corrosão, trincas ou qualquer outro tipo de deformação?      
-Possui (nos painéis, travas, piso e tubos) identificação indelével e aparente, com as informações do fabricante, referência do tipo, lote e ano de fabricação?
-São dimensionados e construídos de modo a suportar, com segurança, as cargas de trabalho a que estarão sujeitos?
-Se utilizada madeira como piso, a mesma é de boa qualidade, está seca, sem nós ou rachaduras e não estão pintadas?
-A madeira utilizada possui espessura adequada (mínimo de 4 cm) e travas que não permitam seu deslocamento?
-O piso possui forração completa, com material antiderrapante, devidamente nivelado e fixado (ou travado)que não permitam seu deslocamento?
-As sapatas estão bem fixadas e o piso onde será montado o andaime está nivelado e sólido (resistente)?
-Possuindo rodízios (somente em condições especiais), os mesmos possuem travas e estão funcionando adequadamente (efetuar testes quando houver)?
-A base do andaime possui duas travas retas e trava na diagonal?
-A partir do próximo modulo, estão montadas travas intercaladas em sentidos opostos?
-Dispõe em cada piso de guarda-corpo com altura mínima de 1,20 mts e travessão intermediário de 0,70 mts?
-Dispõe em cada piso de rodapé com altura mínima de 20 cm, como proteção para eventuais quedas de ferramentas ou objetos?
-Possui escada incorporada ou acoplada aos painéis com dimensão mínima de 40 cm da largura e distância entre degraus uniforme e compreendida entre 25 e 35 cm?
-Possui escada tipo marinheiro, montada externamente à estrutura do andaime em conformidade com os itens 18.12.5.10 e 18.12.5.10.1 da NR 18 (vide campo observações abaixo)? Possui escada para uso coletivo, montada interna ou externamente ao andaime, com largura mínima de 80 cm, corrimão e degraus antiderrapantes?
-A partir de 4mts, foi adequadamente amarrado junto a uma estrutura resistente ?
-Existe projeto do andaime aprovado juntamente com ART recolhida por um engenheiro Os fixadores dos montantes/módulos foram devidamente apertados?
-O ponto de instalação de qualquer meio para içar materiais, não compromete a estabilidade do andaime e a segurança na operação?
-As torres do andaime não excedem em altura, quatro vezes a menor dimensão da base de apoio, quando não estaiadas?
-APR/ATR/PSS emitida ,liberada e assinada pela fiscalização ,responsável da atividade e colaboradores envolvidos no processo de montagem?
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/nr18-montegem-andaime.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

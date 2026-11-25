@@ -1,413 +1,254 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-
+    <title>Estudo - Lei Lucas</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1XNtfpoVhYjEflmmZteBUT9Y3DLIeAjbx/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">Lei Lucas</h1>
+        </header>
 
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1XNtfpoVhYjEflmmZteBUT9Y3DLIeAjbx/preview" title="Vídeo do curso Lei Lucas" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
 
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
 
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h4>Visão geral</h4>
+                <p>A LEI LUCAS é uma legislação Federal – Lei no 13.722 de 2018, que torna obrigatória a capacitação em Noções Básicas de Primeiros Socorros para Professores e Funcionários de Estabelecimentos de Ensino Públicos e Privados de Educação Básica e de estabelecimentos de recreação infantil.</p>
+                <p>Todo estabelecimento de ensino ou recreação que reúna crianças e adolescentes, seja ele público ou privado, deve ter por objetivo garantir não somente a aplicação de uma formação educacional de qualidade, quanto proporcionar a manutenção da integridade física e psíquica de seus tutelados e alunos.</p>
+                <h3>PÚBLICO ALVO</h3>
+                <p>Professores e Funcionários de ensino de educação básica e recreação infantil, babás e outros profissionais que prestam atendimento a crianças na faixa etária de 0 a 17 anos, além de qualquer pessoa que se interesse por saúde.</p>
+                <p>O certificado de conclusão emitido pela CEST assessoria também são válidos para:</p>
+                <ul>
+                    <li> Extensão universitária (horas extracurriculares)</li>
+                    <li> Enriquecer seu currículo (melhorar as suas chances de conseguir um bom emprego)</li>
+                    <li> Avaliações de empresas em processos de recrutamento e seleção</li>
+                    <li> Avaliações para promoções internas</li>
+                    <li> Gratificações adicionais conforme plano de carreira</li>
+                    <li> Concursos públicos (mediante verificação do edital)</li>
+                    <li> Provas de títulos (mediante verificação do edital)</li>
+                </ul>
+                <p> Seleções de mestrado e doutorado (mediante verificação com a instituição de ensino).</p>
+                <h3>OBJETIVO</h3>
+                <p>O objetivo deste curso é esclarecer de forma sucinta os primeiros atendimentos a serem realizados em situações de emergência, visando a manutenção da vida, até a chegada do socorro especializado.</p>
+                <h3>CONTEÚDO PROGRAMÁTICO</h3>
+                <ul>
+                    <li> Conceitos de Primeiros Socorros e Características do Socorrista</li>
+                    <li> Mitos e Crenças limitantes dos Primeiros Socorros</li>
+                    <li> Segurança Avaliação da Cena</li>
+                    <li> Estabilização da Vítima</li>
+                    <li> XABCDE do trauma</li>
+                    <li> Traumas: Quedas, Queimaduras, Fraturas e Luxações, Ferimentos, Hemorragias e Choque Elétrico</li>
+                    <li> Bandagens e Controle de Hemorragias</li>
+                    <li> Ressuscitação Cardio Pulmonar – RCP</li>
+                    <li> Epistaxe (sangramento do nariz)</li>
+                    <li> Intoxicação</li>
+                    <li> Convulsões</li>
+                    <li> Tontura e desmaio</li>
+                    <li> Afogamento</li>
+                    <li> Asfixia/ Sufocação / Engasgo</li>
+                    <li> Desmaios</li>
+                    <li> Envenenamento</li>
+                </ul>
+                <p> Suporte Básico de Vida no Lactente/Criança.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
 
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <p><strong>Lei Lucas:</strong> Uma legislação em resposta a uma fatalidade!</p>
+                <p>Passa a ser obrigatório o Curso de Primeiros Socorros para as escolas!</p>
+                <p>Você já ouviu falar na Lei Lucas? Muitas pessoas não conhecem essa lei que tem por objetivo primordial proteger as crianças do ensino infantil e básico de acidentes comuns que podem ocorrer em ambientes escolares. A lei torna obrigatória a aplicação de cursos que preparem os professores e funcionários de escolas, públicas e privadas, de ensino infantil e básico no atendimento de primeiros socorros ao estudante.</p>
+                <p>A necessidade dessa lei ocorreu devido a um acidente que ocorreu com Lucas</p>
+                <p>Begalli, uma criança de apenas 10 anos de idade, que perdeu a vida em um simples passeio escolar. Essa fatalidade poderia ter sido evitada se houvesse preparo sobre primeiros socorros pelas pessoas responsáveis pelo evento.</p>
+                <p>Neste artigo, você vai conhecer um pouco mais da história do menino Lucas e o que impulsionou sua mãe, Alessandra, a lutar pela criação de uma lei que evitasse que outras crianças passassem pelo mesmo que ela passou ao perder seu único filho. Saberá ainda sobre a importância de cobrar das autoridades leis que tragam benefícios e direitos aos cidadãos.</p>
+                <h4>O que aconteceu com Lucas Begalli?</h4>
+                <p>Lucas Begalli tinha apenas 10 anos quando perdeu a vida em uma excursão da escola que frequentava, em Campinas. Motivo: asfixia mecânica que ocorreu em questão de minutos. Ou seja, ele se engasgou com um pedaço de salsicha do cachorro quente que serviram no lanche. Mas não recebeu os primeiros socorros de forma rápida e adequada.</p>
+                <p>Lucas chegou a transferido em uma UTI móvel para o hospital, mas acabou falecendo. Ele sofreu sete paradas cardíacas em 50 minutos de tentativas de ressuscitação.</p>
+                <p>É possível que, se houvesse tentativas de reanimá-lo antes da chegada da UTI móvel, talvez ele estivesse vivo — o tempo nesses casos é um dos mais importantes fatores para a sobrevivência do paciente, pois os primeiros minutos são decisivos.</p>
+                <p>Como começou o alerta de Alessandra pela segurança das crianças nas escolas?</p>
+                <p>Por causa do seu filho único, a Lei Lucas se tornou o motivo para Alessandra</p>
+                <ul>
+                    <li>Begalli, a mãe do menino, se manter viva mesmo sem a presença da criança</li>
+                </ul>
+                <p>afinal, ela continuou lutando por uma causa até então inexistente na legislação brasileira. Ela não se conformou com a situação de morte do filho. Afinal, se houvesse pessoas treinadas na escola — pelo menos para os primeiros socorros — ele poderia ter sido salvo.</p>
+                <p>Para começar sua trajetória de alertar a sociedade sobre a importância de capacitar profissionais que atuam com crianças a agirem nos primeiros socorros, Alessandra e sua irmã criaram uma página no Facebook.</p>
+                <p>Foi dessa forma que elas divulgaram o caso e começaram a luta por uma legislação para esses casos. Ou seja, para que os pais e mães se sentissem mais seguros em deixar seus filhos aos cuidados das instituições de ensino.</p>
+                <h4>O que diz a Lei Lucas?</h4>
+                <p>Lei Lucas (13.722/18) foi sancionada dia 04/10/2018. Ela obriga as escolas, públicas e privadas, de educação infantil e básica, a se prepararem para atendimentos de primeiros socorros.</p>
+                <p>As instituições de ensino devem ministrar cursos que capacitem professores e funcionários em noções básicas de primeiros socorros. Tal obrigação se estende aos estabelecimentos de recreação infantil (clique e entenda a importância do preparo em primeiros socorros dos professores).</p>
+                <p>Segundo a deputada Pollyana Gama, o curso deverá ser ofertado a cada dois anos. E vale ressaltar que haverá penalidades para quem não cumprir a lei. A punição começa pela notificação do descumprimento da lei. Após isso, pode haver multa e até mesmo a cassação do alvará ou responsabilização patrimonial.</p>
+                <p>O objetivo é garantir que todos saibam agir nos primeiros socorros até que a assistência médica especializada chegue ao local.</p>
+                <p>Conclusão Como você pode ver, existem formas de manter os locais que frequentamos mais seguros. Principalmente ao capacitar os funcionários para atendimentos de primeiros socorros até que chegue um atendimento médico. Logo, é importante que a lei seja seguida pelas instituições de ensino. É nelas que as nossas crianças permanecem por grande parte do tempo.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
 
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <p>Quando de agravo à saúde de uma criança no ambiente escolar aprioridade deve ser garantir o seu atendimento.</p>
+                <ul>
+                    <li>1. Informação aos pais/responsáveis como será o atendimento à saúde de seus filhos no ambiente escolar a partir de agora</li>
+                    <li>2. Cada escola deve ter uma ficha simplificada de saúde de cada criança contendo basicamente informações vacinais, doenças crônicas, uso de medicação contínua e alergias</li>
+                    <li>3. Atentar para as crianças que já chegam doentes, solicitar a presença dos pais (evitar risco de disseminação de doenças infecto- contagiosas na escola)</li>
+                    <li>4. Estabelecer responsáveis na escola pelas crianças vitimadas (atendimento inicial/acompanhamento). COLABORADOR designado pela escola, responsável pelo atendimento inicial da criança e acionamento da Central de Regulação e LOCAL ADEQUADO</li>
+                    <li>5. Ter sempre as informações completas das crianças (nome, idade, ocorrência, dados de saúde) – utilizar ficha de ocorrência (servirá como guia de chamado e como registro da ocorrência)</li>
+                    <li>6. Chamar os pais ou responsáveis sempre, porém não retardar a atendimento da criança por suas ausências</li>
+                    <li>7. Fazer o atendimento inicial; normatizar os atendimentos conforme capacitações</li>
+                    <li>8. Não oferecer qualquer bebida/comida para as crianças acidentadas ou doentes até que haja avaliação da situação</li>
+                    <li>9. Identificar a Unidade de Saúde Básica mais próxima da escola, que deverá ser a referência de atendimento às crianças vitimadas da escola</li>
+                    <li>10. Orientar professoras para que acatem as orientações médicas fornecidas pela Central de Regulação</li>
+                    <li>11. Registrar sempre a ocorrência na agenda da criança</li>
+                </ul>
+                <p>12. Problemas clínicos sempre entrar em contato com a Central de Regulação (SAMU ou SOS).</p>
+                <h4>Prevenção deve ser nosso objetivo!!</h4>
+                <p>SOCORRISTA – colaborador da escola responsável pelo atendimento inicial das crianças vítimas.</p>
+                <ul>
+                    <li>• Equilíbrio Emocional</li>
+                    <li>• Conhecimento</li>
+                    <li>• Habilidade</li>
+                    <li>• Manter a calma</li>
+                    <li>• Ter ordem de segurança</li>
+                    <li>• Verificar riscos no local</li>
+                    <li>• Manter o bom senso</li>
+                    <li>• Ter espírito de liderança</li>
+                    <li>• Distribuir tarefas</li>
+                    <li>• Evitar atitudes intempestivas</li>
+                    <li>• Dar assistência à vítima que corre o maior risco de morte</li>
+                    <li>• Seja socorrista e não herói</li>
+                    <li>• Pedir auxílio: telefonar para atendimento de urgência</li>
+                </ul>
+                <h3>PROCEDIMENTOS INICIAIS</h3>
+                <p>1. Pessoa responsável – ACOLHIMENTO</p>
+                <h4>2. Avaliação e procedimentos iniciais</h4>
+                <p>3. Decisão – Postos de saúde ou SAMU/SOS Unimed (permanecer SEMPRE ao lado da criança).</p>
+                <h3>ATIVAÇÃO DO SERVIÇO PRÉ-HOSPITALAR</h3>
+                <p>1. Após avaliar a situação, acionar serviço pré-hospitalar: 192 (0800</p>
+                <ul>
+                    <li>645 4747 poderá ser acionado para orientação apenas)</li>
+                    <li>2. TARM: atenderá a ligação, identificar-se e fornecer as informações do nome do paciente, idade, endereço da escola e queixa principal</li>
+                </ul>
+                <p>3. MÉDICO REGULADOR: a partir de algumas perguntas avaliará a queixa e definirá qual o recurso necessário para cada caso, variando de uma orientação, medicação por telefone até o envio da ambulância.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
 
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-Visão geral
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <h3>ATENDIMENTO INICIAL</h3>
+                <h3>FERIMENTOS</h3>
+                <h3>ACOLHIMENTO</h3>
+                <p>11.. FFEERRIIMMEENNTTOO AABBEERRTTOO o Exponha o local ferido, respeitando intimidade da criança.</p>
+                <p>o Limpe o ferimento com soro ou água limpa e sabão neutro (líquido ou em barra – pedaços utilizados devem ser desprezados), retirando toda a sujeira.</p>
+                <p>o Avalie o tamanho (em cm) e profundidade da ferida (aparecimento de tecido gorduroso ou não).</p>
+                <ul>
+                    <li>o Controle o sangramento com compressão local e gelo.</li>
+                    <li>o Cubra o ferimento com gaze ou pano limpo.</li>
+                    <li>o MANTENHA A CRIANÇA TRANQUILA e em local apropriado.</li>
+                </ul>
+                <p>o Ferimento leve (arranhões, superficiais sem aparecimento de tecido gorduroso) orientar pais sobre manter limpeza local em casa e observar.</p>
+                <p>o Ferimento extenso, com aparecimento de tecido gorduroso ou sangramento mantido acionar serviço de pré-hospitalar ou encaminhar a criança a Unidade de Saúde mais próxima para orientação e conduta.</p>
+                <h3>2. FERIMENTO FECHADO</h3>
+                <ul>
+                    <li> Coloque a criança em local tranquilo, em repouso.</li>
+                    <li> Proteja a pele local com um pano fino e limpo.</li>
+                    <li> Coloque gelo sobre o pano por 20 minutos. Reavalie após.</li>
+                </ul>
+                <p> Inchaço leve, movimentos preservados, pouca dor, orientar pais a manter gelo local e se houver dor em casa levar a criança a uma Unidade de Saúde.</p>
+                <p> Inchaço importante, dor aos movimentos, encaminhar a criança a Unidade de Saúde mais próxima ou ao Pronto Socorro do Hospital</p>
+                <p>Santo Antônio.</p>
+                <h3>ATENDIMENTO INICIAL</h3>
+                <h3>ACOLHIMENTO</h3>
+                <ul>
+                    <li>1. Colocar a criança em local tranqüilo com cuidado.</li>
+                    <li>2. Avaliar o tipo de lesão, desvio do membro e sintoma de dor.</li>
+                </ul>
+                <p>3. IMOBILIZAR O LOCAL COM SUSPEITA DE LESÃO, com o intuito de diminuir a dor, prevenir aumento das lesões. Sempre imobilizar uma articulação acima e outra abaixo no local da lesão.</p>
+                <ul>
+                    <li>4. Colocar gelo no local da lesão por 20 minutos.</li>
+                    <li>5. Deixar a criança com o membro elevado.</li>
+                </ul>
+                <h3>6. ENCAMINHAR A CRIANÇA A UNIDADE DE SAÚDE MAIS PRÓXIMA</h3>
+                <h3>OU ACIONAR PRÉ-HOSPITALAR (SAMU).</h3>
+                <h3>ATENDIMENTO INICIAL</h3>
+                <h3>TRAUMATISMO CRANIANO</h3>
+                <h3>“CRIANÇA BATEU A CABEÇA!”</h3>
+                <h3>ACOLHIMENTO</h3>
+                <ul>
+                    <li> Tranqüilizar a criança.</li>
+                    <li> Avaliar perda de consciência (desmaio) ou outros sintomas.</li>
+                    <li> Gelo no local – proteger a pele.</li>
+                </ul>
+                <p> Observar a criança por 20-30 minutos. DOR NO LOCAL É NORMAL.</p>
+                <p> Sem sintomas deixar na escola e orientar pais para observação por 24 a 48 horas.</p>
+                <p> Sintomas após 20-30 minutos (vômitos, sonolência, desorientação)</p>
+                <p>referenciar a criança para a Unidade de Saúde mais próxima ou acionar pré-hospitalar (SAMU).</p>
+                <p> Pupilas iguais (―menina dos olhos‖)</p>
+                <p> Movimentos dos membros normais</p>
+                <p> Vômitos, sonolência</p>
+                <p> Desmaio</p>
+                <p> Lucidez, respostas coerentes</p>
+                <h3>ATENDIMENTO INICIAL</h3>
+                <h3>QUEIMADURA</h3>
+                <h3>ACOLHIMENTO</h3>
+                <ul>
+                    <li>1. Apague o fogo (por abafamento – não correr)</li>
+                    <li>2. Retire as roupas, sapatos e outros adereços, respeitando a intimidade da criança</li>
+                    <li>3. Avalie o padrão respiratório (verificar a freqüência de respiração e esforço respiratório)</li>
+                    <li>4. Lave a área queimada com água limpa, cobrindo-a com gaze ou pano limpo</li>
+                </ul>
+                <p>5. Acionar pré-hospitalar (SAMU-SOS) para orientação e conduta.</p>
+                <h3>―NÃO USE QUALQUER MEDICAMENTO NO LOCAL‖</h3>
+                <h3>DOR NO PEITO</h3>
+                <p> Mal comum</p>
+                <p> Idade</p>
+                <p> Histórico Médico</p>
+                <p> Ligar para serviço de Urgência (SOS UNIMED)</p>
+                <h3>CONDUTA</h3>
+                <ul>
+                    <li>1. Tranquilizar a pessoa</li>
+                    <li>2. Deitar a pessoa com pernas elevadas</li>
+                    <li>3. Avaliar histórico de saúde</li>
+                </ul>
+                <h4>4. Ligar para serviço de emergência</h4>
+                <h4>Intoxicação- Envenenamento</h4>
+                <ul>
+                    <li>1. Manter a calma</li>
+                    <li>2. Verificar a substância envolvida e o tempo decorrido desde a exposição</li>
+                    <li>3. Não provocar o vômito ou administrar substância via oral</li>
+                    <li>4. Não tomar medidas sem consultar profissional</li>
+                </ul>
+                <p>5. Acionar serviço médico de urgência.</p>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/leidelucas.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
 
-A LEI LUCAS é uma legislação Federal – Lei no 13.722 de 2018, que torna obrigatória
-a capacitação em Noções Básicas de Primeiros Socorros para Professores e
-Funcionários de Estabelecimentos de Ensino Públicos e Privados de Educação Básica e
-de estabelecimentos de recreação infantil.
-Todo estabelecimento de ensino ou recreação que reúna crianças e adolescentes, seja ele
-público ou privado, deve ter por objetivo garantir não somente a aplicação de uma
-formação educacional de qualidade, quanto proporcionar a manutenção da integridade
-física e psíquica de seus tutelados e alunos.
-
-PÚBLICO ALVO
-Professores e Funcionários de ensino de educação básica e recreação infantil, babás e
-outros profissionais que prestam atendimento a crianças na faixa etária de 0 a 17
-anos, além de qualquer pessoa que se interesse por saúde.
-O certificado de conclusão emitido pela CEST assessoria também são válidos para:
- Extensão universitária (horas extracurriculares);
- Enriquecer seu currículo (melhorar as suas chances de conseguir um bom
-emprego);
- Avaliações de empresas em processos de recrutamento e seleção;
- Avaliações para promoções internas;
- Gratificações adicionais conforme plano de carreira;
- Concursos públicos (mediante verificação do edital);
- Provas de títulos (mediante verificação do edital);
- Seleções de mestrado e doutorado (mediante verificação com a instituição de
-ensino).
-
-OBJETIVO
-O objetivo deste curso é esclarecer de forma sucinta os primeiros atendimentos a serem
-realizados em situações de emergência, visando a manutenção da vida, até a chegada do
-socorro especializado.
-
-CONTEÚDO PROGRAMÁTICO
- Conceitos de Primeiros Socorros e Características do Socorrista;
- Mitos e Crenças limitantes dos Primeiros Socorros;
- Segurança Avaliação da Cena;
- Estabilização da Vítima;
- XABCDE do trauma;
- Traumas: Quedas, Queimaduras, Fraturas e Luxações, Ferimentos, Hemorragias
-e Choque Elétrico;
- Bandagens e Controle de Hemorragias;
- Ressuscitação Cardio Pulmonar – RCP;
- Epistaxe (sangramento do nariz);
- Intoxicação;
- Convulsões;
- Tontura e desmaio;
- Afogamento;
- Asfixia/ Sufocação / Engasgo;
- Desmaios;
- Envenenamento;
- Suporte Básico de Vida no Lactente/Criança.
-                `,
-                2: ` <b>Módulo 2</b><br>
-                Lei Lucas: Uma legislação em resposta a uma fatalidade!
-Passa a ser obrigatório o Curso de Primeiros Socorros para as escolas!
-
-Você já ouviu falar na Lei Lucas? Muitas pessoas não conhecem essa lei que
-tem por objetivo primordial proteger as crianças do ensino infantil e básico de
-acidentes comuns que podem ocorrer em ambientes escolares. A lei torna
-obrigatória a aplicação de cursos que preparem os professores e funcionários
-de escolas, públicas e privadas, de ensino infantil e básico no atendimento de
-primeiros socorros ao estudante.
-A necessidade dessa lei ocorreu devido a um acidente que ocorreu com Lucas
-Begalli, uma criança de apenas 10 anos de idade, que perdeu a vida em um
-simples passeio escolar. Essa fatalidade poderia ter sido evitada se houvesse
-preparo sobre primeiros socorros pelas pessoas responsáveis pelo evento.
-Neste artigo, você vai conhecer um pouco mais da história do menino Lucas e
-o que impulsionou sua mãe, Alessandra, a lutar pela criação de uma lei que
-evitasse que outras crianças passassem pelo mesmo que ela passou ao
-perder seu único filho. Saberá ainda sobre a importância de cobrar das
-autoridades leis que tragam benefícios e direitos aos cidadãos.
-
-
-O que aconteceu com Lucas Begalli?
-Lucas Begalli tinha apenas 10 anos quando perdeu a vida em uma excursão da
-escola que frequentava, em Campinas. Motivo: asfixia mecânica que ocorreu
-em questão de minutos. Ou seja, ele se engasgou com um pedaço de salsicha
-do cachorro quente que serviram no lanche. Mas não recebeu os primeiros
-socorros de forma rápida e adequada.
-Lucas chegou a transferido em uma UTI móvel para o hospital, mas acabou
-falecendo. Ele sofreu sete paradas cardíacas em 50 minutos de tentativas de
-ressuscitação.
-É possível que, se houvesse tentativas de reanimá-lo antes da chegada da UTI
-móvel, talvez ele estivesse vivo — o tempo nesses casos é um dos mais
-importantes fatores para a sobrevivência do paciente, pois os primeiros minutos
-são decisivos.
-
-Como começou o alerta de Alessandra pela segurança das
-crianças nas escolas?
-Por causa do seu filho único, a Lei Lucas se tornou o motivo para Alessandra
-Begalli, a mãe do menino, se manter viva mesmo sem a presença da criança;
-afinal, ela continuou lutando por uma causa até então inexistente na legislação
-brasileira. Ela não se conformou com a situação de morte do filho. Afinal, se
-houvesse pessoas treinadas na escola — pelo menos para os primeiros
-socorros — ele poderia ter sido salvo.
-Para começar sua trajetória de alertar a sociedade sobre a importância de
-capacitar profissionais que atuam com crianças a agirem nos primeiros
-socorros, Alessandra e sua irmã criaram uma página no Facebook.
-Foi dessa forma que elas divulgaram o caso e começaram a luta por uma
-legislação para esses casos. Ou seja, para que os pais e mães se sentissem
-mais seguros em deixar seus filhos aos cuidados das instituições de ensino.
-
-
-O que diz a Lei Lucas?
-Lei Lucas (13.722/18) foi sancionada dia 04/10/2018. Ela obriga as escolas,
-públicas e privadas, de educação infantil e básica, a se prepararem para
-atendimentos de primeiros socorros.
-As instituições de ensino devem ministrar cursos que capacitem professores e
-funcionários em noções básicas de primeiros socorros. Tal obrigação se
-estende aos estabelecimentos de recreação infantil (clique e entenda a
-importância do preparo em primeiros socorros dos professores).
-Segundo a deputada Pollyana Gama, o curso deverá ser ofertado a cada dois
-anos. E vale ressaltar que haverá penalidades para quem não cumprir a lei. A
-punição começa pela notificação do descumprimento da lei. Após isso, pode
-haver multa e até mesmo a cassação do alvará ou responsabilização
-patrimonial.
-O objetivo é garantir que todos saibam agir nos primeiros socorros até que a
-assistência médica especializada chegue ao local.
-
-
-Conclusão
-Como você pode ver, existem formas de manter os locais que frequentamos
-mais seguros. Principalmente ao capacitar os funcionários para atendimentos
-de primeiros socorros até que chegue um atendimento médico. Logo, é
-importante que a lei seja seguida pelas instituições de ensino. É nelas que as
-nossas crianças permanecem por grande parte do tempo.
-                `,
-                3: ` <b>Módulo 3</b><br>
-                Quando de agravo à saúde de uma criança no ambiente escolar
-aprioridade deve ser garantir o seu atendimento.
-
-1. Informação aos pais/responsáveis como será o atendimento
-à
-saúde de seus filhos no ambiente escolar a partir de agora;
-2. Cada escola deve ter uma ficha simplificada de saúde de
-cada
-criança contendo basicamente informações vacinais, doenças
-crônicas, uso de medicação contínua e alergias;
-3. Atentar para as crianças que já chegam doentes, solicitar a
-presença dos pais (evitar risco de disseminação de doenças
-
-infecto-
-contagiosas na escola);
-
-4. Estabelecer responsáveis na escola pelas crianças vitimadas
-(atendimento inicial/acompanhamento). COLABORADOR
-designado
-pela escola, responsável pelo atendimento inicial da criança e
-acionamento da Central de Regulação e LOCAL ADEQUADO;
-5. Ter sempre as informações completas das crianças (nome,
-idade,
-ocorrência, dados de saúde) – utilizar ficha de ocorrência (servirá
-como guia de chamado e como registro da ocorrência);
-6. Chamar os pais ou responsáveis sempre, porém não
-retardar
-a atendimento da criança por suas ausências;
-7. Fazer o atendimento inicial; normatizar os atendimentos
-conforme capacitações;
-8. Não oferecer qualquer bebida/comida para as crianças
-acidentadas ou doentes até que haja avaliação da situação;
-9. Identificar a Unidade de Saúde Básica mais próxima da
-escola,
-que deverá ser a referência de atendimento às crianças vitimadas
-da
-escola;
-
-10. Orientar professoras para que acatem as orientações
-médicas fornecidas pela Central de Regulação;
-11. Registrar sempre a ocorrência na agenda da criança;
-12. Problemas clínicos sempre entrar em contato com a Central de
-Regulação (SAMU ou SOS).
-
-Prevenção deve ser nosso objetivo!!
-SOCORRISTA – colaborador da escola responsável pelo
-atendimento
-inicial das crianças vítimas.
-• Equilíbrio Emocional
-• Conhecimento
-• Habilidade
-• Manter a calma
-• Ter ordem de segurança
-• Verificar riscos no local
-• Manter o bom senso
-• Ter espírito de liderança
-• Distribuir tarefas
-• Evitar atitudes intempestivas
-• Dar assistência à vítima que corre o maior risco de
-morte
-• Seja socorrista e não herói
-• Pedir auxílio: telefonar para atendimento de urgência
-PROCEDIMENTOS INICIAIS
-1. Pessoa responsável – ACOLHIMENTO
-2. Avaliação e procedimentos iniciais
-3. Decisão – Postos de saúde ou SAMU/SOS Unimed
-(permanecer SEMPRE ao lado da criança).
-ATIVAÇÃO DO SERVIÇO PRÉ-HOSPITALAR
-1. Após avaliar a situação, acionar serviço pré-hospitalar: 192 (0800
-645 4747 poderá ser acionado para orientação apenas);
-2. TARM: atenderá a ligação, identificar-se e fornecer as informações
-do nome do paciente, idade, endereço da escola e queixa principal;
-3. MÉDICO REGULADOR: a partir de algumas perguntas avaliará a
-queixa e definirá qual o recurso necessário para cada caso,
-variando de uma
-orientação, medicação por telefone até o envio da
-ambulância.
-                `,
-                4: ` <b>Módulo 4</b><br>
-                ATENDIMENTO INICIAL
-FERIMENTOS
-ACOLHIMENTO
-
-11.. FFEERRIIMMEENNTTOO AABBEERRTTOO
-o Exponha o local ferido, respeitando intimidade da criança.
-o Limpe o ferimento com soro ou água limpa e sabão neutro
-(líquido ou em barra – pedaços utilizados devem ser
-desprezados), retirando toda a sujeira.
-o Avalie o tamanho (em cm) e profundidade da ferida
-(aparecimento de tecido gorduroso ou não).
-o Controle o sangramento com compressão local e gelo.
-o Cubra o ferimento com gaze ou pano limpo.
-o MANTENHA A CRIANÇA TRANQUILA e em local apropriado.
-o Ferimento leve (arranhões, superficiais sem aparecimento de
-tecido gorduroso) orientar pais sobre manter limpeza local em
-casa e observar.
-o Ferimento extenso, com aparecimento de tecido gorduroso ou
-sangramento mantido acionar serviço de pré-hospitalar ou
-encaminhar a criança a Unidade de Saúde mais próxima para
-orientação e conduta.
-2. FERIMENTO FECHADO
- Coloque a criança em local tranquilo, em repouso.
- Proteja a pele local com um pano fino e limpo.
- Coloque gelo sobre o pano por 20 minutos. Reavalie após.
- Inchaço leve, movimentos preservados, pouca dor, orientar pais a
-manter gelo local e se houver dor em casa levar a criança a uma
-Unidade de Saúde.
- Inchaço importante, dor aos movimentos, encaminhar a criança a
-Unidade de Saúde mais próxima ou ao Pronto Socorro do Hospital
-Santo Antônio.
-
-ATENDIMENTO INICIAL
-ACOLHIMENTO
-1. Colocar a criança em local tranqüilo com cuidado.
-2. Avaliar o tipo de lesão, desvio do membro e sintoma de dor.
-3. IMOBILIZAR O LOCAL COM SUSPEITA DE LESÃO, com o intuito de
-diminuir a dor, prevenir aumento das lesões. Sempre imobilizar uma
-articulação acima e outra abaixo no local da lesão.
-4. Colocar gelo no local da lesão por 20 minutos.
-5. Deixar a criança com o membro elevado.
-6. ENCAMINHAR A CRIANÇA A UNIDADE DE SAÚDE MAIS PRÓXIMA
-OU ACIONAR PRÉ-HOSPITALAR (SAMU).
-ATENDIMENTO INICIAL
-TRAUMATISMO CRANIANO
-
-“CRIANÇA BATEU A CABEÇA!”
-ACOLHIMENTO
- Tranqüilizar a criança.
- Avaliar perda de consciência (desmaio) ou outros sintomas.
- Gelo no local – proteger a pele.
- Observar a criança por 20-30
-minutos. DOR NO LOCAL É NORMAL.
- Sem sintomas deixar na escola e orientar pais para observação por 24
-a 48 horas.
- Sintomas após 20-30 minutos (vômitos, sonolência, desorientação)
-referenciar a criança para a Unidade de Saúde mais próxima ou
-acionar pré-hospitalar (SAMU).
- Pupilas iguais (―menina dos
-olhos‖)
- Movimentos dos membros
-normais
- Vômitos, sonolência
- Desmaio
- Lucidez, respostas coerentes
-
-ATENDIMENTO INICIAL
-QUEIMADURA
-ACOLHIMENTO
-1. Apague o fogo (por abafamento – não correr);
-2. Retire as roupas, sapatos e outros adereços, respeitando a intimidade
-da criança;
-3. Avalie o padrão respiratório (verificar a freqüência de respiração e
-esforço respiratório);
-4. Lave a área queimada com água limpa, cobrindo-a com gaze ou pano
-limpo;
-5. Acionar pré-hospitalar (SAMU-SOS) para orientação e
-conduta.
-―NÃO USE QUALQUER MEDICAMENTO NO LOCAL‖
-DOR NO PEITO
- Mal comum
- Idade
- Histórico Médico
- Ligar para serviço de Urgência (SOS UNIMED)
-CONDUTA:
-1. Tranquilizar a pessoa;
-2. Deitar a pessoa com pernas elevadas;
-3. Avaliar histórico de saúde;
-4. Ligar para serviço de emergência
-Intoxicação- Envenenamento
-1. Manter a calma;
-2. Verificar a substância envolvida e o tempo decorrido desde a
-exposição;
-3. Não provocar o vômito ou administrar substância via oral;
-4. Não tomar medidas sem consultar profissional;
-5. Acionar serviço médico de urgência.
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/leidelucas.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

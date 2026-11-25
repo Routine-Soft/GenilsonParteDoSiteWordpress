@@ -18,8 +18,9 @@ Custom pages embedded in the WordPress website of **CEST Segurança do Trabalho*
 ## Features
 
 - **Online exams** for more than 40 courses, such as NR-5 (CIPA), NR-10 (electrical safety), NR-11 (forklifts, cranes, heavy machinery), NR-12, NR-18, NR-20, NR-35 (work at height), first aid, fire brigade and defensive driving.
-- **Automatic grading:** shows whether the student passed, with name and document, ready to print.
-- **Student registration**, **access** with a password released by the company and **attendance** pages.
+- **Automatic grading:** shows whether the student passed and marks right and wrong answers.
+- **Exam certificate (PDF):** after passing, the student downloads a one-page receipt with the logo, name, CPF, company, contact, exam, date, score and every answer, to send to their employer.
+- **Course covers**, **study modules**, **exam access** with a password released by the company and an **attendance** page with a PDF receipt.
 - **Results saved** in the training API (student history).
 
 ## Tech stack
@@ -28,7 +29,7 @@ Custom pages embedded in the WordPress website of **CEST Segurança do Trabalho*
 |---|---|
 | Pages | Plain HTML blocks pasted into WordPress pages |
 | Styles | Plain CSS |
-| Scripts | Vanilla JavaScript + axios |
+| Scripts | Vanilla JavaScript (fetch) + html2pdf.js (CDN) |
 | Backend | Training API ([`genilson-next`](../genilson-next)) |
 
 ## Prerequisites
@@ -51,10 +52,10 @@ There are no environment variables. These pages run in the public website and **
 
 ## Usage
 
-- **Edit an exam:** change its file in `src/provas/` and test it in the browser.
+- **Edit an exam:** change its file in `src/provas/` and test it in the browser. Each exam holds only its questions; the look and the grading for every exam live in `src/assets/css/site.css` and `src/assets/js/prova.js` (see `src/modules/atualizacoes.md`).
 - **Publish:** copy the HTML into the matching WordPress page (Custom HTML block) and update the page.
-- **New exam:** copy an existing file from `src/provas/`, change the questions and answers, and create a new WordPress page for it.
-- `src/modules/atualizacoes.md` keeps the checklist of changes applied to every exam page.
+- **New exam:** copy an existing file from `src/provas/` and change the title, questions and answers (the right one has `value="certa"`).
+- `src/modules/atualizacoes.md` explains the exam file format and the certificate.
 
 ## Folder structure
 
@@ -63,8 +64,14 @@ GenilsonParteDoSiteWordpress/
 ├── robots.txt
 └── src/
     ├── provas/           # One HTML file per course exam (+ provas-racs/)
-    ├── modules/          # Registration, access, attendance pages and shared data (dados.js)
-    └── assets/           # Images
+    ├── modules/          # Attendance page (presenca.html) and the site guide (atualizacoes.md)
+    └── assets/
+        ├── acessos/      # Exam access pages
+        ├── page/         # Course covers, study modules, RAC pages and lists
+        ├── css/          # site.css (every page) and index.css (home)
+        ├── js/           # acesso.js, modulo.js, prova.js, pdf.js, presenca.js
+        ├── img/          # Images
+        └── pdf/          # Course handouts
 ```
 
 ## Deployment

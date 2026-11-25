@@ -1,589 +1,452 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+    <title>Estudo - Primeiros Socorros</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1WhP_HadoZ86Ol3qjyUEVU4QThkTcTQEH/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
-
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
-
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
-
-
-
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
-
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: `
-<b>Primeiros Socorros
-Módulo 1</b>
-Primeiros Socorros Avançados
-
-(CADERNO DO ALUNO – CONTEÚDO PROGRAMáTICO)
-
-Os acidentes representam um dos mais sérios problemas de saúde pública, constituindo-se na principal causa de mortes e invalidez entre jovens e crianças. Os acidentes destroem a saúde, a vida e a família de milhões de pessoas.
-
-Qualidades de um bom Socorrista:
-
-Capacidade de improvisação.
-Compromisso com a Vida.
-Bom senso.p
-Reconhecer seus limites.
-Saber o que fazer, e o que não fazer.
-Paciência e calma.
-Determinação.
-Seria muito bom ter todas essas qualidades ao mesmo tempo, sei que é difícil, mas para começar é indispensável o compromisso com a VIDA, o restante pode ser adquirido e aprimorado com o tempo.
-
-Suporte Básico de Vida (RCP e DEA).
-Ressuscitação Cardiopulmonar (RCP) – Quando há uma parada cardíaca, poucos minutos após, o paciente poderá morrer, a menos que a circulação (fluxo sanguíneo) retorne ou é restaurada. Proporcionar a ressuscitação cardiopulmonar (RCP) é uma maneira de manter a circulação até que a ajuda especializada chegue.
-Comprimindo o peito do paciente e permitindo que o tórax ajude a manter uma quantidade de sangue através do coração,  pulmões, e nas artérias principais do corpo (incluindo o cérebro). Essas compressões no peito possivelmente combinado com a respiração “boca a boca” é a denominada Ressuscitação Cardiopulmonar Básica (RCP). Os desfibriladores automáticos externos (DEAs) tornaram-se parte dos esforços da RCP.
-
-Realização da RCP (Ressuscitação Cardiopulmonar)
-
- 
-
-Pedir ajuda. Ativar o sistema de Emergência discando 192, e que alguém traga o DEA se estiver disponível.
-
-Após a confirmação de que o paciente não responde e está inconsciente, verifique se o paciente está respirando, se não estiver, abra as vias aéreas delicadamente levantando o queixo para cima e inicie imediatamente a RCP pela administração de duas respirações e início de compressões torácicas.
-
-Coloque a palma de uma mão no meio do esterno e a outra mão em cima, pressione com força para baixo, comprimindo o tórax cerca de 4 a 5 cm, a cerca de 100 vezes por minuto.
-
-Realizar ciclos de compressão torácica-ventilação 30:2, ou seja, 30 compressões alternadas com 2 ventilações. Essa orientação aplica-se desde socorristas leigos até profissionais de saúde treinada e objetiva uniformizar o atendimento para todos os socorristas.
-
-Se você tem acesso imediato a um Desfibrilador Automático Externo (DEA), aplique os adesivos do DEA no peito do paciente, seguindo o desenho na caixa. Ligue o interruptor, o DEA vai analisar o ritmo cardíaco do paciente, ouça e siga as instruções do DEA. Se o DEA administra um choque, mas o paciente não recupera a consciência, retornar imediatamente as compressões torácicas por 2 minutos e após, aplicação do DEA novamente, e deste modo repetir o ciclo até que cheque a ajuda dos profissionais treinados.
-
-A RCP melhoram as chances de sobrevivência de uma parada cardiopulmonar fora do hospital.
-
-Desfibrilador Externo Automático (DEA) – Diagnóstica o ritmo elétrico do coração e sugere a aplicação do choque, guia a sequência, procedimentos do suporte básico da vida e desfibrilação e usa comandos verbais e de sinais luminoso-sonoros.
-Para que serve: Emite choques elétricos que recompõem os batimentos cardíacos em situações de arritmia.
-
-Como funciona: Aplicado no paciente faz um eletrocardiograma instantâneo e, em caso de diagnóstico de arritmia, aplica os choques. São aparelhos capazes de identificar, através de pás adesivas colocadas no tórax, alterações do ritmo do coração (que quase na totalidade das vezes, acima de 95%, são responsáveis pelas paradas cardíacas em adultos), e de liberar uma corrente elétrica capaz de reverter esse ritmo fatal. Quem pode operar: Qualquer pessoa, desde que siga corretamente as instruções.
-
-Onde encontrar: Órgãos públicos como prefeituras, academias de ginástica (é comum alguém ter problema de coração ao fazer exercícios físicos), hotéis, shopping centers e locais de grande movimentação.
-
-Como Usar:
-
-Ao deparar com uma pessoa caída no chão, veja as condições de segurança do local em volta. Por exemplo, se é uma rua movimentada de veículos ou se há muitas pessoas nas proximidades.
-
-É preciso verificar se a pessoa está consciente. Bata levemente nos ombros e grite próximo ao ouvido “você está bem?” por cerca de três vezes, aumentando gradativamente o tom da voz. Se ela não reagir, chame a ambulância pelo número 192 e peça para alguém buscar o AED, caso haja algum por perto.
-
-Se a vítima não estiver respirando, é preciso fazer respiração artificial e massagem até que o aparelho chegue.
-
-O desfibrilador vem dentro de um estojo com o aparelho principal e dois conjuntos de dois eletrodos em forma de apliques, um para crianças até 25 quilos e outro para pessoas acima desse peso. Os apliques infantis são menores e soltam uma carga inferior.
-
-Ligue o cabo dos diodos no aparelho, no canto superior esquerdo. Toda a sequência para fazer o DEA funcionar pode ser conferido no manual que vem no estojo.
-
-Os diodos devem ser aplicados diretamente na pele. Se a pessoa estiver molhada, é aconselhável secá-la antes. A vítima também não pode estar usando acessórios de metal, como relógios ou correntes.
-
-Um dos apliques adesivos deve ser colocado um pouco abaixo do ombro direito. O outro deve estar posicionado abaixo do peito esquerdo, deixando o coração entre eles. Há ilustrações nos apliques mostrando o posicionamento correto.
-
-Ligue o aparelho. O próprio AED, através dos diodos, faz uma avaliação da necessidade ou não do choque. Se for preciso, apertar o botão, ocorre a descarga elétrica. Preste atenção para que ninguém esteja tocando a vítima nessa hora.
-
-Novos processos alternados de respiração e massagem cardíaca podem ser feitos até a chegada da ambulância.
-
-O DEA não toma decisão! Quem toma a decisão é o socorrista!
-
-Atendendo a uma Emergência
-Manter a vítima deitada, só removê-la do local em alguns casos;
-Verificar os sinais vitais do acidentado: pulso, respiração e pupilas;
-Dar prioridade ao atendimento da parada cardiorrespiratória;
-Manter vias aéreas superiores livres;
-Investigar a existência de hemorragias, queimaduras, ferimentos, fraturas, envenenamentos;
-Observar o nível de consciência;
-Em caso de amputação, recolher a parte seccionada, envolvendo-a em pano limpo;
-Afrouxar roupas e cintos;
-Agir com calma e segurança;
-Afastar os curiosos;
-Não medicar a vítima sem prescrição médica
-Mantenha a calma.
-Tenha em mente a seguinte ordem de segurança quando você estiver prestando socorro:
-
-PRIMEIRO EU (o socorrista)
-
-DEPOIS MINHA EQUIPE (Incluindo os transeuntes)
-
-E POR ÚLTIMO A VÍTIMA
-
-Isto parece ser contraditório a primeira vista, mas tem o intuito básico de não gerar novas vítimas.
-
-Ao prestar socorro, é fundamental ligar para o atendimento pré-hospitalar de imediato ao chegar ao local do acidente. Sempre verifique se há riscos no local, para você e sua equipe, antes de agir no acidente.
-
-Mantenha sempre o bom senso.
-
-Mantenha o espírito de liderança, pedindo ajuda e afastando os curiosos.
-
-Distribua tarefas, assim os transeuntes que poderiam atrapalhar lhe ajudarão e se sentirão mais úteis.
-
-Evite manobras intempestivas (realizadas de forma imprudente, com pressa).
-                `,
-                2: `
-                <b>Primeiros Socorros
-Módulo 2</b>
-Em caso de múltiplas vítimas dê preferência àquelas que correm maior risco de morte como, por exemplo, vítimas em parada cardiorrespiratória ou que estejam sangrando muito.
-
-Seja socorrista e não herói.
-
-Avaliação da Vítima
-Verifique se a vítima está consciente.
-Diga “Você está me ouvindo?” ou “Abra os olhos!” Sacuda levemente seus ombros. Se ela estiver inconsciente, não haverá resposta.
-
-Se estiver inconsciente, desobstrua a passagem de ar.
-Remova qualquer obstrução visível da boca da vítima. Coloque dois dedos debaixo da ponta do queixo e erga o maxilar. Ao mesmo tempo, coloque sua outra mão na testa da vítima e incline a cabeça para trás.
-
-Verifique a respiração.
-Colocando a cabeça perto da boca e nariz da vítima: – Olhe para o peito para ver se há movimento. – Procure ouvir o som da respiração. – Tente sentir a respiração da vítima na sua face. Observe por 5 segundos antes de certificar-se de que não há respiração.
-
-Verifique o pulso.
-Mantendo a cabeça da vítima inclinada para trás, procure com dois dedos o pomo-de-adão. Deslize os dedos para trás até encontrar a depressão entre a traqueia e o músculo ao lado. Mantendo os dedos nesta posição, procure detectar a pulsação da artéria carótida.
-
-Posição de Recuperação
-A posição de recuperação:
-
-Permite que a vítima respire livremente;
-Protege as vias aéreas da vítima. Permite que os fluídos como vômito e sangue drenem de maneira que a vítima não se engasgue ou se afogue com eles;
-Promove uma boa circulação;
-Apoia, dá suporte ao corpo;
-Coloca a vítima em uma posição confortável.
-Para colocar a pessoa na posição de recuperação:
-
-Ajoelhe-se ao seu lado, incline a cabeça da vítima para trás e levante o queixo para desobstruir as vias respiratórias. Depois de certificar-se de que as pernas estão esticadas, dobre o braço que estiver mais próximo de você, formando um ângulo reto em relação ao corpo. A palma da mão deve estar voltada para cima.
-Dobre o outro braço da vítima sobre o peito e coloque a mão contra o rosto, com a palma virada para fora. Com a sua outra mão, pegue a coxa que esta mais afastada de você e dobre o joelho da vítima. Mantenha o pé apoiado no chão.
- Mantendo a mão da vítima contra o rosto, use a outra a mão para pegar a perna e puxá-la delicadamente em sua direção.
-Incline a cabeça da vítima para trás para manter a passagem de ar livre. Acomode a mão para que a cabeça fique bem apoiada. Ajuste a posição da perna que está em cima, de modo que o quadril e o joelho formem um ângulo reto. Verifique a respiração e o pulso regularmente.
-Engasgamento (Vítima Consciente)
-Se a pessoa está consciente, não consegue falar, tem dificuldades respiratórias, mas consegue tossir, observa se que a obstrução é parcial. Neste caso o procedimento adequado é:
-
-Colocar a vítima de pé;
-Estimular a vitima a tossir e observando atentamente as suas tentativas de expelir o corpo estranho.
-Se apesar deste procedimento a vítima continuar engasgada realize a Manobra de Heimlich.
-
-Fique de pé ao lado e ligeiramente atrás da vítima;
-Coloque a sua mão fechada com o polegar para dentro, contra o abdômen da vítima, ligeiramente acima do umbigo e abaixo do limite das costelas. Agarre firmemente o pulso com a outra mão e exerça um rápido puxão para cima;
-Faça entre 6 a 10 compressões rápidas.
-Se não obtiver sucesso repita a sequência.
-No caso de indivíduos obesos e gestantes as compressões devem ser realizadas no osso esterno.
-Se a vítima for uma criança pequena ou mesmo um bebê os procedimentos adotados serão diferentes:
-
-Coloque a criança deitada de bruços (decúbito ventral) apoiada no seu antebraço, com a cabeça mais baixa que o tronco.
-Efetue 4 a 10 talonagens na parte superior e ao centro das costas (entre as escápulas);
-Caso não tenha ocorrido à desobstrução, vire a criança de costas (decúbito dorsal), apóie 2 ou 3 dedos em seu abdômen;
-Realize entre 4 a 10 compressões;
-Se necessário, repetir o procedimento.
-Ataque Cardíaco e Dor Torácica
-Um ataque cardíaco ocorre quando o fornecimento de sangue a uma parte do músculo cardíaco é reduzido drasticamente ou cessa, devido a uma obstrução em uma das artérias coronarianas, que fornecem sangue ao coração. Depósito de gordura ao longo da parede interna da artéria coronariana é uma das razões da obstrução. O suprimento de sangue também poderá ser reduzido se a artéria entrar com espasmos.
-
-Sinais e Sintomas
-
-Ataques cardíacos são difíceis de determinar. Se você suspeitar por qualquer motivo que está diante de alguém que esteja sofrendo um ataque cardíaco, procure ajuda médica imediatamente ao invés de esperar.
-
-Pressão desconfortável, sensação de estar cheio, aperto, ou dor no centro do peito com duração de 2 minutos ou mais, podendo iniciar e parar;
-A dor pode espalhar-se para um dos ombros, pescoço, mandíbula inferior ou braços;
-Fraqueza, Tontura, Suor, Náusea, Respiração Curta.
-Prevenção contra Transmissão de Doenças
-Infecções transmitidas pelo sangue
-
-As doenças transmissíveis pelo sangue são caracterizadas pela presença de micro-organismos que podem estar presentes em seres humanos. Dessas doenças, duas são significativamente preocupantes: Hepatite B (HBV) e a AIDS (HIV).
-
-Procedimento:
-
-Mantenha os cortes abertos cobertos com bandagem, tecidos ou plásticos evitando contato com o sangue da vítima;
-Use luvas de látex para evitar contato direto com o sangue ou fluídos corporais da vítima;
-Se não houver disponibilidade de conseguir luvas de látex, pode-se utilizar sacos plásticos;
-Aplique a respiração boca a boca, utilizando alguma proteção para evitar o contato direto com a boca da vítima. Não existe qualquer evidência de que a AIDS seja transmissível pela saliva.
-Em contato com o sangue:
-
-Caso o socorrista tenha sido exposto ao sangue e fluídos deve:
-
-Lavar imediatamente o local com água corrente e sabão, enxaguando vigorosamente a região;
-Comunicar o incidente imediatamente à autoridade sanitária de sua região;
-Procurar atendimento médico especializado.
-Sangramentos e Ferimentos
-A maioria das hemorragias envolvem mais do que um tipo de vaso sanguíneo. O sangue que sai das artérias é vermelho vivo e esguicha por isso as hemorragias arteriais são as mais perigosas e difíceis de controlar. O sangue que sai das veias flui uniformemente possui coloração escura. Quando sai dos capilares o sangue flui bem devagar. Dessa forma, cada tipo de vaso sanguíneo contém sangue com diferentes tonalidades de vermelho. As hemorragias estão basicamente divididas em internas e externas.
-
-Hemorragias Externas
-
-Sangramento de estruturas superficiais com exteriorização do sangramento. Podem ser controlados utilizando técnicas básicas de primeiros socorros.
-
-Hemorragias Internas
-
-Sangramento de estruturas profundas, pode ser oculto ou se exteriorizar (por exemplo, hemorragia do estômago). As medidas básicas de socorro não funcionam. A vítima deve ser tratada no hospital.
-
-Sinais e Sintomas
-
-Sangue pela boca (junto com o vômito ou saliva), nas fezes e na urina;
-Sangue pela vagina ou ânus;
-Pulso rápido;
-Frio e pele úmida;
-Pupilas dilatadas;
-Vômito e náuseas;
-Ferimentos
-
-Em ferimentos superficiais (escoriações), lavar com água e sabão ou água corrente.
-Em ferimentos mais profundos, estancar através de compressão local a hemorragia evitando o choque.
-Cobrir o ferimento com gaze limpa ou pano com certeza que esteja limpo
-Estado de Choque
-O choque ocorre quando o sistema circulatório falha em mandar sangue para as diversas partes do corpo.
-
-Tipos de Choques:
-
-Hipovolêmico, cardiogênico, neurogênico, anafilático e séptico.
-
-Hipovolêmico
-
-O choque hipovolêmico resulta da perda de líquidos e fluídos corporais, quando relacionado com perda de sangue, é conhecido como Choque Hemorrágico.
-
-Sinais e Sintomas
-
-Respiração e pulso rápido;
-Palidez ou pele azulada;
-Lentidão no repreenchimento capilar;
-Pele úmida e fria;
-Transpiração forte;
-Pupilas dilatadas;
-Olhos escuros e fundos;
-Ânsia, vômito e náusea;
-Perda da consciência em choque profundo.
-Primeiros Socorros       
-
-Mesmo que os sinais do estado de choque ainda não tenham aparecido numa vítima, trate-a apropriadamente.
-Socorristas podem prevenir o estado de choque, mas não podem revertê-lo.
-                `,
-                3: `
-                Primeiros Socorros
-Módulo 3
-Anafilático
-
-Este processo ocorre em questão de minutos ou em segundos, causando inclusive a morte de vítima, caso ela não seja assistida imediatamente.
-
-Uma das causas mais comuns de morte por cheque anafilático, e que representa 24% do total, é a insuficiência de circulação de sangue no corpo devido à obstrução dos vasos sanguíneos.
-
-Sinais  e Sintomas
-
-Tosse e espirros;
-Dificuldade para respirar;
-Aperto e inchaço na garganta;
-Aperto no peito;
-Coceira, queimação, empolação, erupção severa ou vermelhidão;
-Face, pálpebras, língua e boca inchadas;
-Tontura, náusea e vômito;
-Cãibras abdominais.
-Desmaio
-
-Embora não seja considerado um choque, o desmaio caracteriza-se por uma perda repentina de consciência. Ocorre quando o fluxo sanguíneo para o cérebro é interrompido. Muitas são as causas que geram esta interrupção.
-
-Sinais e Sintomas
-
-O desmaio pode ocorrer repentinamente ou precedido de sinais de aviso, que pode ser um ou todos os seguintes:
-
-Tontura;
-Ver pontos escuros;
-Náuseas;
-Palidez;
- 
-Queimaduras
-Queimadura é a lesão causada por ação de calor ou de outras radiações sobre o organismo. As queimaduras, além de provocarem intensa dor local, podem causar choque e levar a vítima à morte, dependendo do estado e da extensão da área atingida.
-
-Os seguintes agentes podem causar queimaduras:
-
-Líquidos ferventes, contato direto com chama, sólidos superaquecidos ou incandescentes, vapores quentes, substâncias químicas, radiações infravermelhas e ultravioletas naturais, emanações radiativas e eletricidade.
-
-Classificação:
-
-As queimaduras externas podem ser superficiais, quando atingem apenas camadas da superfície da pele, ou profundas, quando há destruição da pele na área atingida.
-
-A classificação das queimaduras em graus é uma classificação prática, que indica apenas a profundidade da lesão.
-
-Queimaduras de todos os graus podem apresentar-se no mesmo paciente.
-
-1º Grau:
-
-Caracteriza a lesão superficial da pele, sem formação de bolhas. Forma-se somente eritema, isto é, vermelhidão. A dor é suportável. E o caso das queimaduras causadas pelos raios solares e por radioatividade.
-
-2º Grau:
-
-Atinge a epiderme e a derme, caracteriza-se por muita dor, com formação de flictenas (bolhas). Por vezes extensas, por desprendimento das camadas superficiais.
-
-3 º Grau:
-
-Atinge todas as camadas (tecidos) de revestimento do corpo, incluindo o tecido gorduroso, os músculos, vasos e nervos, podendo chegar até os ossos. É a mais grave quanto à profundidade da lesão. Caracteriza-se por pouca dor, devido à destruição das terminações nervosas da sensibilidade, pele seca, dura e escurecida ou esbranquiçada.
-
-Lesões Graves
-Fratura
-
-Rompimento total ou parcial de qualquer osso.
-
-Sinais e Sintomas:
-
-Dor;
-Deformidade do local;
-Movimento anormal ou falta de movimento;
-Impotência funcional em algum membro ou extremidade.
-Tipos:
-
-Fechada: Há fratura com integridade da pele;
-
-Aberta: Há lesão exposta.
-
-Procedimentos:
-
-Informe o que planeja fazer;
-Exponha o local;
-Imobilizar a região da fratura;
-Estancar hemorragia, quando houver;
-Procurar um serviço médico.
-Fratura da Coluna Vertebral
-
-Sintomas:
-
-Dor local após forte traumatismo;
-Dormência dos membros;
- 
-Procedimentos:
-
-Manter a vítima em repouso absoluto;
-Evite o estado de choque;
-Utilize uma superfície dura para o transporte do acidentado;
-Movimentar o acidentado deslocando todo corpo ao mesmo tempo.
-Lesões em Ossos, Articulações e Músculos
-Manter a vítima agasalhada e imóvel;
-Não mexer nem deixar ninguém tocar na vítima até a chegada de socorro;
-Não virar a vítima;
-Observar a respiração e estar pronto para iniciar a respiração boca a boca.
-Na Falta de Socorro:
-
-Transportar o paciente em maca ou padiola;
-Evitar abalos no transporte, para não agravar as lesões;
-Imobilizar com coleiras as lesões no pescoço;
-Deite a vitima em decúbito dorsal (barriga para cima) colocando por baixo do pescoço e cintura, um travesseiro ou toalha dobrada, de forma que se eleve.
-Males Súbitos
-Derrame (Ave)
-
-Derrame também é conhecido como Acidente Vascular Encefálico (AVE). Um derrame ocorre quando um vaso sanguíneo cerebral rompe, privando parte do cérebro de receber o fluxo sanguíneo necessário.
-
-Derrames constituem a terceira maior causa de mortes nos EUA, é também uma das causas principais de incapacitação física.
-
-Sinais e Sintomas:
-
-Os sinais e sintomas de um derrame dependem da área do cérebro atingida:
-
-Fraqueza ou torpor súbitos na face, braço e perna de um lado do corpo e perda da consciência;
-Perda, dificuldade para falar ou para entender palavras;
-Diminuição ou perda da visão, particularmente em um só olho; pupilas desiguais;
-Tontura, falta de firmeza ou quedas súbitas;
-Dor de cabeça repentina muito forte.
-Envenenamentos e Intoxicações
-Vias de Penetração: Oral, Respiratória, Pele.
-
-Cuidados Gerais:
-
-Conhecer todas as substâncias químicas utilizadas;
-Conhecer os antídotos e mantê-los na caixa de primeiros socorros.
-Intoxicação Oral:
-
-Procedimentos:
-
-Retirar o intoxicado do local;
-Manter as vias aéreas superiores desobstruídas;
-Cuidados com a parada cardiorrespiratória;
-Administrar o antídoto se disponível.
-Intoxicação Respiratória:
-
-Procedimentos:
-
-Retirar o intoxicado do local;
-Controlar a respiração;
-Cuidados com a parada cardiorrespiratória;
-Dar o antídoto se disponível.
-Intoxicação Cutânea:
-
-Procedimentos:
-
-Retirar o intoxicado do local;
-Retirar a roupa do acidentado;
-Lavar com água o local do contato;
-Administrar o antídoto se indicado.
-Acidentes com Animais Peçonhentos
-
-Os acidentes mais comuns são causados por picadas de cobras, aranhas ou escorpiões.
-
-A identificação do animal que causou o acidente é importante, pois o tratamento vai variar conforme o tipo de veneno. Mas não se deve correr risco para a captura do animal e também não deixar que essa tarefa atrase o socorro à vítima.
-
-As reações aos venenos são variáveis, pois vão depender do tipo de veneno e da própria vítima, mas em geral os sintomas são: dor local, edema, vermelhidão, às vezes bolhas, abscessos ou necrose do local, e ainda nos casos mais graves, dificuldade respiratória, convulsões, diminuição da pressão arterial e dos batimentos cardíacos.
-
-Cuidados:
-
-Manter a vítima deitada, acalmando-a e não deixando que se movimente;
-Retire anéis, pulseiras, relógios e adereços que estejam nos locais da picada, devido ao risco de garroteamento após a instalação do edema;
-Lavar o local com bastante água;
-Sempre que possível manter o local da picada abaixo do nível do coração;
-                `,
-                4: `
-                Primeiros Socorros
-Módulo 4
-Não de bebidas alcoólicas a vitima;
-Não faça torniquete e nem incisão do local da picada;
-Não tente aspirar o veneno pela boca;
-Remova a vítima para o hospital mais rapidamente possível.
-Emergências Relacionadas a Frio e Calor
-Grande parte de nosso organismo é composta por água, que se encontra em diversos fluidos corporais. Todos estes fluidos estão em balanço. A perda de fluido de qualquer fonte é refletida nos níveis de todos os outros fluidos corporais. Por exemplo, sudorese profusa vai resultar em uma diminuição do volume de sangue. Se uma vítima perde muito fluido, por qualquer meio – por hemorragia, suando, vomitando ou por diarreia – o resultado final é o mesmo: desidratação e, potencialmente, choque hipovolêmico.
-
-Se uma pessoa está perdendo fluidos (por diarreia ou vomitando), então você está com uma verdadeira emergência nas mãos. Trate a causa da perda de fluidos da melhor maneira possível e hidrate a vítima. Evacue-a o mais rápido possível.
-
-Prevenir a desidratação é muito mais fácil do que tratá-la. Portanto, é importante que todos os membros de seu grupo bebam água regularmente, na quantidade adequada, para repor a perda de fluidos.  O corpo absorve líquidos melhor  quando bebemos pequenas quantidades e com frequência, do que quando bebemos grandes quantidades de uma só vez. Comer enquanto bebemos também ajuda na absorção. Se não tivermos comida, colocar uma pitada de sal e de açúcar também ajuda.
-
-Não espere ficar com sede para beber água. Ficamos com sede quando já estamos com uma grande perda de fluidos corporais. O melhor indicador do nível de fluidos é a cor e quantidade de urina. Quanto mais urina e quanto mais clara for sua coloração, melhor. Isto indica que o corpo está com o nível de fluidos elevado. Porém, urina escura indica que o corpo está com baixa quantidade de água, e está tentando conservar o pouco que tem. Isto faz com que a urina fique mais concentrada, portanto, mais escura.
-
-A Hipotermia é uma condição médica na qual a temperatura corporal da vítima abaixou significativamente abaixo do normal e seu metabolismo começou a ser prejudicado. Isso ocorre quando a temperatura corporal fica abaixo do 35 graus Celsius. Se a temperatura corporal ficar abaixo de 32 graus Celsius a condição pode ficar crítica e até fatal. Temperaturas abaixo de 27 graus são quase sempre fatais, embora pessoas tenham sobrevivido com temperatura de 14 graus.
-
-Por razões desconhecidas, em casos raros, pessoas que ficam criticamente inconscientes e aparentemente mortas em águas muito frias são ressuscitadas, ainda que fosse esperada a morte por afogamento ou hipotermia.
-
-Tipos de hipotermia
-
-Há três tipos de hipotermia: Aguda, Subaguda e Crônica.
-
-Hipotermia aguda é a mais perigosa; a temperatura corporal cai muito rapidamente, geralmente em segundos ou minutos, como quando a vítima cai em um lago coberto por gelo.
-Hipotermia subaguda ocorre em escala de horas, mais comumente por permanecer em ambiente frio por muito tempo.
-Hipotermia crônica é tipicamente causada por alguma enfermidade. 
-Tratamento da hipotermia
-
-O tratamento da hipotermia envolve aumentar a temperatura corporal da vítima. Porém, os primeiros socorros a alguém com hipotermia devem ser feitos com cuidado.
-
-Não massageie ou esfregue a vítima.
-Não dê álcool.
-Não trate qualquer ulceração causada pelo frio.
-Não deixe que o corpo fique na vertical.
-Qualquer uma dessas ações irá desviar o sangue dos órgãos internos críticos e agravarão a situação.
-
-O que você deve fazer:
-
-Chame os serviços de emergência.
-Leve a vítima a um abrigo.
-Se possível, coloque a pessoa de roupas numa banheira com temperatura média.
-Coloque garrafas de água quente enroladas em meias de algodão nas axilas e as pernas da vítima.
-Dê comida e bebida quente.
-Monitore a vítima e esteja preparado para a ressuscitação cardio-pulmonária.
-Remova a roupa molhada somente se tiver outra para colocar no seu lugar.
-Se a hipotermia ficou severa, notavelmente se a pessoas está incoerente ou inconsciente, reaquecimento deve ser feito sob circunstâncias estritamente controladas em um hospital. Leigos devem apenas remover a vítima do ambiente gelado, dar bebida quente (não muito quente porque poderia ocasionar choque de temperatura) e levar a pessoa para o cuidado médico o mais rápido possível. Na hipotermia o reaquecimento rápido pode causar arritmia cardíaca.
-
-Transporte e Remoção de Vítimas
-Como regra básica, não se deve mover uma vítima do local do acidente até que todo o processo de remoção tenha sido devidamente organizado. No entanto a remoção deverá ser feita se:
-
-Houver perigo de incêndio;
-Houver materiais perigosos ou explosivos;
-O local do acidente oferecer perigo à vítima ou ao socorrista;
-A ambulância não puder chegar ao local.
-Uma vítima de ataque cardíaco provavelmente não necessitará ser removida, a menos que seja para posicioná-la no chão ou assoalho, visto que, a RCP deve ser realizada sobre uma superfície sólida.
-
-Quando for necessário remover uma vítima, a velocidade de remoção dependerá do motivo, tal como:
-
-Remoção de emergência. Se houver fogo, afaste a vítima da área o mais rápido possível;
-Remoção sem emergência. Se a vítima precisar ser removida para ter acesso a um veículo.
-Considere criteriosamente as lesões antes e durante a movimentação.
-A remoção ou movimentação de um acidentado deve ser feita com um máximo de cuidado, a fim de não agravar as lesões existentes. Antes da remoção da vítima, devem-se tomar as seguintes providências:
-
-Se houver suspeita de fraturas no pescoço e nas costas, evite mover a pessoa.
-Para puxá-la para um local seguro, mova-a de costas, no sentido do comprimento com o auxílio de um casaco ou cobertor.
-Para erguê-la, você e mais duas pessoas devem apoiar todo o corpo e colocá-la numa tábua ou maca, lembrando que a maca é o melhor jeito de se transportar uma vítima. Se precisar improvisar uma maca, use pedaços de madeira, amarrando cobertores ou paletós.
-Apoie sempre a cabeça, impedindo-a de cair para trás.
-Na presença de hemorragia abundante, a movimentação da vítima podem levar rapidamente ao estado de choque.
-Se houver parada respiratória, inicie imediatamente a respiração boca-a-boca e faça massagem cardíaca.
-Imobilize todos os pontos suspeitos de fratura.
-Se houver suspeita de fraturas, amarre os pés do acidentado e o erga em posição horizontal, como um só bloco, levando até a sua maca.
-No caso de uma pessoa inconsciente, mas sem evidência de fraturas, duas pessoas bastam para o levantamento e o transporte.
-Lembre-se sempre de não fazer movimentos bruscos.
-Atenção: – Movimente o acidentado o menos possível.
-
-Evite arrancadas bruscas ou paradas súbitas durante o transporte.
-O transporte deve ser feito sempre em baixa velocidade, por ser mais seguro e mais cômodo para a vítima.
-Não interrompa, sob nenhum pretexto, a respiração artificial ou a massagem cardíaca, se estas forem necessárias. Nem mesmo durante o transporte.
-                `
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">Primeiros Socorros</h1>
+        </header>
+
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1WhP_HadoZ86Ol3qjyUEVU4QThkTcTQEH/preview" title="Vídeo do curso Primeiros Socorros" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
+
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <p>Primeiros Socorros Avançados (CADERNO DO ALUNO – CONTEÚDO PROGRAMáTICO)</p>
+                <p>Os acidentes representam um dos mais sérios problemas de saúde pública, constituindo-se na principal causa de mortes e invalidez entre jovens e crianças. Os acidentes destroem a saúde, a vida e a família de milhões de pessoas.</p>
+                <h4>Qualidades de um bom Socorrista</h4>
+                <ul>
+                    <li>Capacidade de improvisação.</li>
+                    <li>Compromisso com a Vida.</li>
+                    <li>Bom senso.</li>
+                    <li>Reconhecer seus limites.</li>
+                    <li>Saber o que fazer, e o que não fazer.</li>
+                    <li>Paciência e calma.</li>
+                    <li>Determinação.</li>
+                </ul>
+                <p>Seria muito bom ter todas essas qualidades ao mesmo tempo, sei que é difícil, mas para começar é indispensável o compromisso com a VIDA, o restante pode ser adquirido e aprimorado com o tempo.</p>
+                <p>Suporte Básico de Vida (RCP e DEA).</p>
+                <p><strong>Ressuscitação Cardiopulmonar (RCP)</strong> – Quando há uma parada cardíaca, poucos minutos após, o paciente poderá morrer, a menos que a circulação (fluxo sanguíneo) retorne ou é restaurada. Proporcionar a ressuscitação cardiopulmonar (RCP) é uma maneira de manter a circulação até que a ajuda especializada chegue.</p>
+                <p>Comprimindo o peito do paciente e permitindo que o tórax ajude a manter uma quantidade de sangue através do coração, pulmões, e nas artérias principais do corpo (incluindo o cérebro). Essas compressões no peito possivelmente combinado com a respiração “boca a boca” é a denominada Ressuscitação Cardiopulmonar Básica (RCP). Os desfibriladores automáticos externos (DEAs) tornaram-se parte dos esforços da RCP.</p>
+                <h4>Realização da RCP (Ressuscitação Cardiopulmonar)</h4>
+                <p>Pedir ajuda. Ativar o sistema de Emergência discando 192, e que alguém traga o DEA se estiver disponível.</p>
+                <p>Após a confirmação de que o paciente não responde e está inconsciente, verifique se o paciente está respirando, se não estiver, abra as vias aéreas delicadamente levantando o queixo para cima e inicie imediatamente a RCP pela administração de duas respirações e início de compressões torácicas.</p>
+                <p>Coloque a palma de uma mão no meio do esterno e a outra mão em cima, pressione com força para baixo, comprimindo o tórax cerca de 4 a 5 cm, a cerca de 100 vezes por minuto.</p>
+                <p>Realizar ciclos de compressão torácica-ventilação 30:2, ou seja, 30 compressões alternadas com 2 ventilações. Essa orientação aplica-se desde socorristas leigos até profissionais de saúde treinada e objetiva uniformizar o atendimento para todos os socorristas.</p>
+                <p>Se você tem acesso imediato a um Desfibrilador Automático Externo (DEA), aplique os adesivos do DEA no peito do paciente, seguindo o desenho na caixa. Ligue o interruptor, o DEA vai analisar o ritmo cardíaco do paciente, ouça e siga as instruções do DEA. Se o DEA administra um choque, mas o paciente não recupera a consciência, retornar imediatamente as compressões torácicas por 2 minutos e após, aplicação do DEA novamente, e deste modo repetir o ciclo até que cheque a ajuda dos profissionais treinados.</p>
+                <p>A RCP melhoram as chances de sobrevivência de uma parada cardiopulmonar fora do hospital.</p>
+                <p><strong>Desfibrilador Externo Automático (DEA)</strong> – Diagnóstica o ritmo elétrico do coração e sugere a aplicação do choque, guia a sequência, procedimentos do suporte básico da vida e desfibrilação e usa comandos verbais e de sinais luminoso-sonoros.</p>
+                <p><strong>Para que serve:</strong> Emite choques elétricos que recompõem os batimentos cardíacos em situações de arritmia.</p>
+                <p><strong>Como funciona:</strong> Aplicado no paciente faz um eletrocardiograma instantâneo e, em caso de diagnóstico de arritmia, aplica os choques. São aparelhos capazes de identificar, através de pás adesivas colocadas no tórax, alterações do ritmo do coração (que quase na totalidade das vezes, acima de 95%, são responsáveis pelas paradas cardíacas em adultos), e de liberar uma corrente elétrica capaz de reverter esse ritmo fatal. Quem pode operar: Qualquer pessoa, desde que siga corretamente as instruções.</p>
+                <p><strong>Onde encontrar:</strong> Órgãos públicos como prefeituras, academias de ginástica (é comum alguém ter problema de coração ao fazer exercícios físicos), hotéis, shopping centers e locais de grande movimentação.</p>
+                <h4>Como Usar</h4>
+                <p>Ao deparar com uma pessoa caída no chão, veja as condições de segurança do local em volta. Por exemplo, se é uma rua movimentada de veículos ou se há muitas pessoas nas proximidades.</p>
+                <p>É preciso verificar se a pessoa está consciente. Bata levemente nos ombros e grite próximo ao ouvido “você está bem?” por cerca de três vezes, aumentando gradativamente o tom da voz. Se ela não reagir, chame a ambulância pelo número 192 e peça para alguém buscar o AED, caso haja algum por perto.</p>
+                <p>Se a vítima não estiver respirando, é preciso fazer respiração artificial e massagem até que o aparelho chegue.</p>
+                <p>O desfibrilador vem dentro de um estojo com o aparelho principal e dois conjuntos de dois eletrodos em forma de apliques, um para crianças até 25 quilos e outro para pessoas acima desse peso. Os apliques infantis são menores e soltam uma carga inferior.</p>
+                <p>Ligue o cabo dos diodos no aparelho, no canto superior esquerdo. Toda a sequência para fazer o DEA funcionar pode ser conferido no manual que vem no estojo.</p>
+                <p>Os diodos devem ser aplicados diretamente na pele. Se a pessoa estiver molhada, é aconselhável secá-la antes. A vítima também não pode estar usando acessórios de metal, como relógios ou correntes.</p>
+                <p>Um dos apliques adesivos deve ser colocado um pouco abaixo do ombro direito. O outro deve estar posicionado abaixo do peito esquerdo, deixando o coração entre eles. Há ilustrações nos apliques mostrando o posicionamento correto.</p>
+                <p>Ligue o aparelho. O próprio AED, através dos diodos, faz uma avaliação da necessidade ou não do choque. Se for preciso, apertar o botão, ocorre a descarga elétrica. Preste atenção para que ninguém esteja tocando a vítima nessa hora.</p>
+                <p>Novos processos alternados de respiração e massagem cardíaca podem ser feitos até a chegada da ambulância.</p>
+                <p>O DEA não toma decisão! Quem toma a decisão é o socorrista!</p>
+                <h4>Atendendo a uma Emergência</h4>
+                <ul>
+                    <li>Manter a vítima deitada, só removê-la do local em alguns casos</li>
+                    <li>Verificar os sinais vitais do acidentado: pulso, respiração e pupilas</li>
+                    <li>Dar prioridade ao atendimento da parada cardiorrespiratória</li>
+                    <li>Manter vias aéreas superiores livres</li>
+                    <li>Investigar a existência de hemorragias, queimaduras, ferimentos, fraturas, envenenamentos</li>
+                    <li>Observar o nível de consciência</li>
+                    <li>Em caso de amputação, recolher a parte seccionada, envolvendo-a em pano limpo</li>
+                    <li>Afrouxar roupas e cintos</li>
+                    <li>Agir com calma e segurança</li>
+                    <li>Afastar os curiosos</li>
+                </ul>
+                <h4>Não medicar a vítima sem prescrição médica</h4>
+                <p>Mantenha a calma.</p>
+                <p>Tenha em mente a seguinte ordem de segurança quando você estiver prestando socorro:</p>
+                <h4>PRIMEIRO EU (o socorrista)</h4>
+                <h4>DEPOIS MINHA EQUIPE (Incluindo os transeuntes)</h4>
+                <h3>E POR ÚLTIMO A VÍTIMA</h3>
+                <p>Isto parece ser contraditório a primeira vista, mas tem o intuito básico de não gerar novas vítimas.</p>
+                <p>Ao prestar socorro, é fundamental ligar para o atendimento pré-hospitalar de imediato ao chegar ao local do acidente. Sempre verifique se há riscos no local, para você e sua equipe, antes de agir no acidente.</p>
+                <p>Mantenha sempre o bom senso.</p>
+                <p>Mantenha o espírito de liderança, pedindo ajuda e afastando os curiosos.</p>
+                <p>Distribua tarefas, assim os transeuntes que poderiam atrapalhar lhe ajudarão e se sentirão mais úteis.</p>
+                <p>Evite manobras intempestivas (realizadas de forma imprudente, com pressa).</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <p>Em caso de múltiplas vítimas dê preferência àquelas que correm maior risco de morte como, por exemplo, vítimas em parada cardiorrespiratória ou que estejam sangrando muito.</p>
+                <p>Seja socorrista e não herói.</p>
+                <h4>Avaliação da Vítima</h4>
+                <p>Verifique se a vítima está consciente.</p>
+                <p>Diga “Você está me ouvindo?” ou “Abra os olhos!” Sacuda levemente seus ombros. Se ela estiver inconsciente, não haverá resposta.</p>
+                <p>Se estiver inconsciente, desobstrua a passagem de ar.</p>
+                <p>Remova qualquer obstrução visível da boca da vítima. Coloque dois dedos debaixo da ponta do queixo e erga o maxilar. Ao mesmo tempo, coloque sua outra mão na testa da vítima e incline a cabeça para trás.</p>
+                <p>Verifique a respiração.</p>
+                <p>Colocando a cabeça perto da boca e nariz da vítima: – Olhe para o peito para ver se há movimento. – Procure ouvir o som da respiração. – Tente sentir a respiração da vítima na sua face. Observe por 5 segundos antes de certificar-se de que não há respiração.</p>
+                <p>Verifique o pulso.</p>
+                <p>Mantendo a cabeça da vítima inclinada para trás, procure com dois dedos o pomo-de-adão. Deslize os dedos para trás até encontrar a depressão entre a traqueia e o músculo ao lado. Mantendo os dedos nesta posição, procure detectar a pulsação da artéria carótida.</p>
+                <p>Posição de Recuperação A posição de recuperação:</p>
+                <ul>
+                    <li>Permite que a vítima respire livremente</li>
+                    <li>Protege as vias aéreas da vítima. Permite que os fluídos como vômito e sangue drenem de maneira que a vítima não se engasgue ou se afogue com eles</li>
+                    <li>Promove uma boa circulação</li>
+                    <li>Apoia, dá suporte ao corpo</li>
+                </ul>
+                <p>Coloca a vítima em uma posição confortável.</p>
+                <h4>Para colocar a pessoa na posição de recuperação</h4>
+                <p>Ajoelhe-se ao seu lado, incline a cabeça da vítima para trás e levante o queixo para desobstruir as vias respiratórias. Depois de certificar-se de que as pernas estão esticadas, dobre o braço que estiver mais próximo de você, formando um ângulo reto em relação ao corpo. A palma da mão deve estar voltada para cima.</p>
+                <p>Dobre o outro braço da vítima sobre o peito e coloque a mão contra o rosto, com a palma virada para fora. Com a sua outra mão, pegue a coxa que esta mais afastada de você e dobre o joelho da vítima. Mantenha o pé apoiado no chão.</p>
+                <p>Mantendo a mão da vítima contra o rosto, use a outra a mão para pegar a perna e puxá-la delicadamente em sua direção.</p>
+                <p>Incline a cabeça da vítima para trás para manter a passagem de ar livre. Acomode a mão para que a cabeça fique bem apoiada. Ajuste a posição da perna que está em cima, de modo que o quadril e o joelho formem um ângulo reto. Verifique a respiração e o pulso regularmente.</p>
+                <h4>Engasgamento (Vítima Consciente)</h4>
+                <p>Se a pessoa está consciente, não consegue falar, tem dificuldades respiratórias, mas consegue tossir, observa se que a obstrução é parcial. Neste caso o procedimento adequado é:</p>
+                <ul>
+                    <li>Colocar a vítima de pé</li>
+                </ul>
+                <p>Estimular a vitima a tossir e observando atentamente as suas tentativas de expelir o corpo estranho.</p>
+                <p>Se apesar deste procedimento a vítima continuar engasgada realize a Manobra de Heimlich.</p>
+                <ul>
+                    <li>Fique de pé ao lado e ligeiramente atrás da vítima</li>
+                    <li>Coloque a sua mão fechada com o polegar para dentro, contra o abdômen da vítima, ligeiramente acima do umbigo e abaixo do limite das costelas. Agarre firmemente o pulso com a outra mão e exerça um rápido puxão para cima</li>
+                    <li>Faça entre 6 a 10 compressões rápidas.</li>
+                    <li>Se não obtiver sucesso repita a sequência.</li>
+                </ul>
+                <p>No caso de indivíduos obesos e gestantes as compressões devem ser realizadas no osso esterno.</p>
+                <p>Se a vítima for uma criança pequena ou mesmo um bebê os procedimentos adotados serão diferentes:</p>
+                <p>Coloque a criança deitada de bruços (decúbito ventral) apoiada no seu antebraço, com a cabeça mais baixa que o tronco.</p>
+                <ul>
+                    <li>Efetue 4 a 10 talonagens na parte superior e ao centro das costas (entre as escápulas)</li>
+                    <li>Caso não tenha ocorrido à desobstrução, vire a criança de costas (decúbito dorsal), apóie 2 ou 3 dedos em seu abdômen</li>
+                    <li>Realize entre 4 a 10 compressões</li>
+                </ul>
+                <p>Se necessário, repetir o procedimento.</p>
+                <h4>Ataque Cardíaco e Dor Torácica</h4>
+                <p>Um ataque cardíaco ocorre quando o fornecimento de sangue a uma parte do músculo cardíaco é reduzido drasticamente ou cessa, devido a uma obstrução em uma das artérias coronarianas, que fornecem sangue ao coração. Depósito de gordura ao longo da parede interna da artéria coronariana é uma das razões da obstrução. O suprimento de sangue também poderá ser reduzido se a artéria entrar com espasmos.</p>
+                <h4>Sinais e Sintomas</h4>
+                <p>Ataques cardíacos são difíceis de determinar. Se você suspeitar por qualquer motivo que está diante de alguém que esteja sofrendo um ataque cardíaco, procure ajuda médica imediatamente ao invés de esperar.</p>
+                <ul>
+                    <li>Pressão desconfortável, sensação de estar cheio, aperto, ou dor no centro do peito com duração de 2 minutos ou mais, podendo iniciar e parar</li>
+                    <li>A dor pode espalhar-se para um dos ombros, pescoço, mandíbula inferior ou braços</li>
+                </ul>
+                <p>Fraqueza, Tontura, Suor, Náusea, Respiração Curta.</p>
+                <p>Prevenção contra Transmissão de Doenças Infecções transmitidas pelo sangue</p>
+                <p>As doenças transmissíveis pelo sangue são caracterizadas pela presença de micro-organismos que podem estar presentes em seres humanos. Dessas doenças, duas são significativamente preocupantes: Hepatite B (HBV) e a AIDS (HIV).</p>
+                <h4>Procedimento</h4>
+                <ul>
+                    <li>Mantenha os cortes abertos cobertos com bandagem, tecidos ou plásticos evitando contato com o sangue da vítima</li>
+                    <li>Use luvas de látex para evitar contato direto com o sangue ou fluídos corporais da vítima</li>
+                    <li>Se não houver disponibilidade de conseguir luvas de látex, pode-se utilizar sacos plásticos</li>
+                </ul>
+                <p>Aplique a respiração boca a boca, utilizando alguma proteção para evitar o contato direto com a boca da vítima. Não existe qualquer evidência de que a AIDS seja transmissível pela saliva.</p>
+                <h4>Em contato com o sangue</h4>
+                <p>Caso o socorrista tenha sido exposto ao sangue e fluídos deve:</p>
+                <ul>
+                    <li>Lavar imediatamente o local com água corrente e sabão, enxaguando vigorosamente a região</li>
+                    <li>Comunicar o incidente imediatamente à autoridade sanitária de sua região</li>
+                </ul>
+                <p>Procurar atendimento médico especializado.</p>
+                <h4>Sangramentos e Ferimentos</h4>
+                <p>A maioria das hemorragias envolvem mais do que um tipo de vaso sanguíneo. O sangue que sai das artérias é vermelho vivo e esguicha por isso as hemorragias arteriais são as mais perigosas e difíceis de controlar. O sangue que sai das veias flui uniformemente possui coloração escura. Quando sai dos capilares o sangue flui bem devagar. Dessa forma, cada tipo de vaso sanguíneo contém sangue com diferentes tonalidades de vermelho. As hemorragias estão basicamente divididas em internas e externas.</p>
+                <h4>Hemorragias Externas</h4>
+                <p>Sangramento de estruturas superficiais com exteriorização do sangramento. Podem ser controlados utilizando técnicas básicas de primeiros socorros.</p>
+                <h4>Hemorragias Internas</h4>
+                <p>Sangramento de estruturas profundas, pode ser oculto ou se exteriorizar (por exemplo, hemorragia do estômago). As medidas básicas de socorro não funcionam. A vítima deve ser tratada no hospital.</p>
+                <h4>Sinais e Sintomas</h4>
+                <ul>
+                    <li>Sangue pela boca (junto com o vômito ou saliva), nas fezes e na urina</li>
+                    <li>Sangue pela vagina ou ânus</li>
+                    <li>Pulso rápido</li>
+                    <li>Frio e pele úmida</li>
+                    <li>Pupilas dilatadas</li>
+                    <li>Vômito e náuseas</li>
+                </ul>
+                <h4>Ferimentos</h4>
+                <p>Em ferimentos superficiais (escoriações), lavar com água e sabão ou água corrente.</p>
+                <p>Em ferimentos mais profundos, estancar através de compressão local a hemorragia evitando o choque.</p>
+                <p>Cobrir o ferimento com gaze limpa ou pano com certeza que esteja limpo</p>
+                <h4>Estado de Choque</h4>
+                <p>O choque ocorre quando o sistema circulatório falha em mandar sangue para as diversas partes do corpo.</p>
+                <h4>Tipos de Choques</h4>
+                <p>Hipovolêmico, cardiogênico, neurogênico, anafilático e séptico.</p>
+                <h4>Hipovolêmico</h4>
+                <p>O choque hipovolêmico resulta da perda de líquidos e fluídos corporais, quando relacionado com perda de sangue, é conhecido como Choque Hemorrágico.</p>
+                <h4>Sinais e Sintomas</h4>
+                <ul>
+                    <li>Respiração e pulso rápido</li>
+                    <li>Palidez ou pele azulada</li>
+                    <li>Lentidão no repreenchimento capilar</li>
+                    <li>Pele úmida e fria</li>
+                    <li>Transpiração forte</li>
+                    <li>Pupilas dilatadas</li>
+                    <li>Olhos escuros e fundos</li>
+                    <li>Ânsia, vômito e náusea</li>
+                </ul>
+                <p>Perda da consciência em choque profundo.</p>
+                <h4>Primeiros Socorros</h4>
+                <p>Mesmo que os sinais do estado de choque ainda não tenham aparecido numa vítima, trate-a apropriadamente.</p>
+                <p>Socorristas podem prevenir o estado de choque, mas não podem revertê-lo.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <h4>Anafilático</h4>
+                <p>Este processo ocorre em questão de minutos ou em segundos, causando inclusive a morte de vítima, caso ela não seja assistida imediatamente.</p>
+                <p>Uma das causas mais comuns de morte por cheque anafilático, e que representa 24% do total, é a insuficiência de circulação de sangue no corpo devido à obstrução dos vasos sanguíneos.</p>
+                <h4>Sinais e Sintomas</h4>
+                <ul>
+                    <li>Tosse e espirros</li>
+                    <li>Dificuldade para respirar</li>
+                    <li>Aperto e inchaço na garganta</li>
+                    <li>Aperto no peito</li>
+                    <li>Coceira, queimação, empolação, erupção severa ou vermelhidão</li>
+                    <li>Face, pálpebras, língua e boca inchadas</li>
+                    <li>Tontura, náusea e vômito</li>
+                </ul>
+                <p>Cãibras abdominais.</p>
+                <h4>Desmaio</h4>
+                <p>Embora não seja considerado um choque, o desmaio caracteriza-se por uma perda repentina de consciência. Ocorre quando o fluxo sanguíneo para o cérebro é interrompido. Muitas são as causas que geram esta interrupção.</p>
+                <h4>Sinais e Sintomas</h4>
+                <p>O desmaio pode ocorrer repentinamente ou precedido de sinais de aviso, que pode ser um ou todos os seguintes:</p>
+                <ul>
+                    <li>Tontura</li>
+                    <li>Ver pontos escuros</li>
+                    <li>Náuseas</li>
+                    <li>Palidez</li>
+                </ul>
+                <h4>Queimaduras</h4>
+                <p>Queimadura é a lesão causada por ação de calor ou de outras radiações sobre o organismo. As queimaduras, além de provocarem intensa dor local, podem causar choque e levar a vítima à morte, dependendo do estado e da extensão da área atingida.</p>
+                <h4>Os seguintes agentes podem causar queimaduras</h4>
+                <p>Líquidos ferventes, contato direto com chama, sólidos superaquecidos ou incandescentes, vapores quentes, substâncias químicas, radiações infravermelhas e ultravioletas naturais, emanações radiativas e eletricidade.</p>
+                <h4>Classificação</h4>
+                <p>As queimaduras externas podem ser superficiais, quando atingem apenas camadas da superfície da pele, ou profundas, quando há destruição da pele na área atingida.</p>
+                <p>A classificação das queimaduras em graus é uma classificação prática, que indica apenas a profundidade da lesão.</p>
+                <p>Queimaduras de todos os graus podem apresentar-se no mesmo paciente.</p>
+                <p>1º Grau:</p>
+                <p>Caracteriza a lesão superficial da pele, sem formação de bolhas. Forma-se somente eritema, isto é, vermelhidão. A dor é suportável. E o caso das queimaduras causadas pelos raios solares e por radioatividade.</p>
+                <p>2º Grau:</p>
+                <p>Atinge a epiderme e a derme, caracteriza-se por muita dor, com formação de flictenas (bolhas). Por vezes extensas, por desprendimento das camadas superficiais.</p>
+                <p>3 º Grau:</p>
+                <p>Atinge todas as camadas (tecidos) de revestimento do corpo, incluindo o tecido gorduroso, os músculos, vasos e nervos, podendo chegar até os ossos. É a mais grave quanto à profundidade da lesão. Caracteriza-se por pouca dor, devido à destruição das terminações nervosas da sensibilidade, pele seca, dura e escurecida ou esbranquiçada.</p>
+                <h4>Lesões Graves</h4>
+                <h4>Fratura</h4>
+                <p>Rompimento total ou parcial de qualquer osso.</p>
+                <h4>Sinais e Sintomas</h4>
+                <ul>
+                    <li>Dor</li>
+                    <li>Deformidade do local</li>
+                    <li>Movimento anormal ou falta de movimento</li>
+                </ul>
+                <p>Impotência funcional em algum membro ou extremidade.</p>
+                <h4>Tipos</h4>
+                <ul>
+                    <li><strong>Fechada:</strong> Há fratura com integridade da pele</li>
+                </ul>
+                <p><strong>Aberta:</strong> Há lesão exposta.</p>
+                <h4>Procedimentos</h4>
+                <ul>
+                    <li>Informe o que planeja fazer</li>
+                    <li>Exponha o local</li>
+                    <li>Imobilizar a região da fratura</li>
+                    <li>Estancar hemorragia, quando houver</li>
+                </ul>
+                <p>Procurar um serviço médico.</p>
+                <h4>Fratura da Coluna Vertebral</h4>
+                <h4>Sintomas</h4>
+                <ul>
+                    <li>Dor local após forte traumatismo</li>
+                    <li>Dormência dos membros</li>
+                </ul>
+                <h4>Procedimentos</h4>
+                <ul>
+                    <li>Manter a vítima em repouso absoluto</li>
+                    <li>Evite o estado de choque</li>
+                    <li>Utilize uma superfície dura para o transporte do acidentado</li>
+                </ul>
+                <p>Movimentar o acidentado deslocando todo corpo ao mesmo tempo.</p>
+                <h4>Lesões em Ossos, Articulações e Músculos</h4>
+                <ul>
+                    <li>Manter a vítima agasalhada e imóvel</li>
+                    <li>Não mexer nem deixar ninguém tocar na vítima até a chegada de socorro</li>
+                    <li>Não virar a vítima</li>
+                </ul>
+                <p>Observar a respiração e estar pronto para iniciar a respiração boca a boca.</p>
+                <h4>Na Falta de Socorro</h4>
+                <ul>
+                    <li>Transportar o paciente em maca ou padiola</li>
+                    <li>Evitar abalos no transporte, para não agravar as lesões</li>
+                    <li>Imobilizar com coleiras as lesões no pescoço</li>
+                </ul>
+                <p>Deite a vitima em decúbito dorsal (barriga para cima) colocando por baixo do pescoço e cintura, um travesseiro ou toalha dobrada, de forma que se eleve.</p>
+                <h4>Males Súbitos</h4>
+                <h4>Derrame (Ave)</h4>
+                <p>Derrame também é conhecido como Acidente Vascular Encefálico (AVE). Um derrame ocorre quando um vaso sanguíneo cerebral rompe, privando parte do cérebro de receber o fluxo sanguíneo necessário.</p>
+                <p>Derrames constituem a terceira maior causa de mortes nos EUA, é também uma das causas principais de incapacitação física.</p>
+                <h4>Sinais e Sintomas</h4>
+                <p>Os sinais e sintomas de um derrame dependem da área do cérebro atingida:</p>
+                <ul>
+                    <li>Fraqueza ou torpor súbitos na face, braço e perna de um lado do corpo e perda da consciência</li>
+                    <li>Perda, dificuldade para falar ou para entender palavras</li>
+                    <li>Diminuição ou perda da visão, particularmente em um só olho; pupilas desiguais</li>
+                    <li>Tontura, falta de firmeza ou quedas súbitas</li>
+                </ul>
+                <p>Dor de cabeça repentina muito forte.</p>
+                <h4>Envenenamentos e Intoxicações</h4>
+                <p><strong>Vias de Penetração:</strong> Oral, Respiratória, Pele.</p>
+                <h4>Cuidados Gerais</h4>
+                <ul>
+                    <li>Conhecer todas as substâncias químicas utilizadas</li>
+                </ul>
+                <p>Conhecer os antídotos e mantê-los na caixa de primeiros socorros.</p>
+                <h4>Intoxicação Oral</h4>
+                <h4>Procedimentos</h4>
+                <ul>
+                    <li>Retirar o intoxicado do local</li>
+                    <li>Manter as vias aéreas superiores desobstruídas</li>
+                    <li>Cuidados com a parada cardiorrespiratória</li>
+                </ul>
+                <p>Administrar o antídoto se disponível.</p>
+                <h4>Intoxicação Respiratória</h4>
+                <h4>Procedimentos</h4>
+                <ul>
+                    <li>Retirar o intoxicado do local</li>
+                    <li>Controlar a respiração</li>
+                    <li>Cuidados com a parada cardiorrespiratória</li>
+                </ul>
+                <p>Dar o antídoto se disponível.</p>
+                <h4>Intoxicação Cutânea</h4>
+                <h4>Procedimentos</h4>
+                <ul>
+                    <li>Retirar o intoxicado do local</li>
+                    <li>Retirar a roupa do acidentado</li>
+                    <li>Lavar com água o local do contato</li>
+                </ul>
+                <p>Administrar o antídoto se indicado.</p>
+                <h4>Acidentes com Animais Peçonhentos</h4>
+                <p>Os acidentes mais comuns são causados por picadas de cobras, aranhas ou escorpiões.</p>
+                <p>A identificação do animal que causou o acidente é importante, pois o tratamento vai variar conforme o tipo de veneno. Mas não se deve correr risco para a captura do animal e também não deixar que essa tarefa atrase o socorro à vítima.</p>
+                <p>As reações aos venenos são variáveis, pois vão depender do tipo de veneno e da própria vítima, mas em geral os sintomas são: dor local, edema, vermelhidão, às vezes bolhas, abscessos ou necrose do local, e ainda nos casos mais graves, dificuldade respiratória, convulsões, diminuição da pressão arterial e dos batimentos cardíacos.</p>
+                <h4>Cuidados</h4>
+                <ul>
+                    <li>Manter a vítima deitada, acalmando-a e não deixando que se movimente</li>
+                    <li>Retire anéis, pulseiras, relógios e adereços que estejam nos locais da picada, devido ao risco de garroteamento após a instalação do edema</li>
+                    <li>Lavar o local com bastante água</li>
+                    <li>Sempre que possível manter o local da picada abaixo do nível do coração</li>
+                </ul>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <ul>
+                    <li>Não de bebidas alcoólicas a vitima</li>
+                    <li>Não faça torniquete e nem incisão do local da picada</li>
+                    <li>Não tente aspirar o veneno pela boca</li>
+                </ul>
+                <p>Remova a vítima para o hospital mais rapidamente possível.</p>
+                <h4>Emergências Relacionadas a Frio e Calor</h4>
+                <p>Grande parte de nosso organismo é composta por água, que se encontra em diversos fluidos corporais. Todos estes fluidos estão em balanço. A perda de fluido de qualquer fonte é refletida nos níveis de todos os outros fluidos corporais. Por exemplo, sudorese profusa vai resultar em uma diminuição do volume de sangue. Se uma vítima perde muito fluido, por qualquer meio – por hemorragia, suando, vomitando ou por diarreia – o resultado final é o mesmo: desidratação e, potencialmente, choque hipovolêmico.</p>
+                <p>Se uma pessoa está perdendo fluidos (por diarreia ou vomitando), então você está com uma verdadeira emergência nas mãos. Trate a causa da perda de fluidos da melhor maneira possível e hidrate a vítima. Evacue-a o mais rápido possível.</p>
+                <p>Prevenir a desidratação é muito mais fácil do que tratá-la. Portanto, é importante que todos os membros de seu grupo bebam água regularmente, na quantidade adequada, para repor a perda de fluidos. O corpo absorve líquidos melhor quando bebemos pequenas quantidades e com frequência, do que quando bebemos grandes quantidades de uma só vez. Comer enquanto bebemos também ajuda na absorção. Se não tivermos comida, colocar uma pitada de sal e de açúcar também ajuda.</p>
+                <p>Não espere ficar com sede para beber água. Ficamos com sede quando já estamos com uma grande perda de fluidos corporais. O melhor indicador do nível de fluidos é a cor e quantidade de urina. Quanto mais urina e quanto mais clara for sua coloração, melhor. Isto indica que o corpo está com o nível de fluidos elevado. Porém, urina escura indica que o corpo está com baixa quantidade de água, e está tentando conservar o pouco que tem. Isto faz com que a urina fique mais concentrada, portanto, mais escura.</p>
+                <p>A Hipotermia é uma condição médica na qual a temperatura corporal da vítima abaixou significativamente abaixo do normal e seu metabolismo começou a ser prejudicado. Isso ocorre quando a temperatura corporal fica abaixo do 35 graus Celsius. Se a temperatura corporal ficar abaixo de 32 graus Celsius a condição pode ficar crítica e até fatal. Temperaturas abaixo de 27 graus são quase sempre fatais, embora pessoas tenham sobrevivido com temperatura de 14 graus.</p>
+                <p>Por razões desconhecidas, em casos raros, pessoas que ficam criticamente inconscientes e aparentemente mortas em águas muito frias são ressuscitadas, ainda que fosse esperada a morte por afogamento ou hipotermia.</p>
+                <h4>Tipos de hipotermia</h4>
+                <p><strong>Há três tipos de hipotermia:</strong> Aguda, Subaguda e Crônica.</p>
+                <p>Hipotermia aguda é a mais perigosa; a temperatura corporal cai muito rapidamente, geralmente em segundos ou minutos, como quando a vítima cai em um lago coberto por gelo.</p>
+                <p>Hipotermia subaguda ocorre em escala de horas, mais comumente por permanecer em ambiente frio por muito tempo.</p>
+                <p>Hipotermia crônica é tipicamente causada por alguma enfermidade.</p>
+                <h4>Tratamento da hipotermia</h4>
+                <p>O tratamento da hipotermia envolve aumentar a temperatura corporal da vítima. Porém, os primeiros socorros a alguém com hipotermia devem ser feitos com cuidado.</p>
+                <ul>
+                    <li>Não massageie ou esfregue a vítima.</li>
+                    <li>Não dê álcool.</li>
+                    <li>Não trate qualquer ulceração causada pelo frio.</li>
+                    <li>Não deixe que o corpo fique na vertical.</li>
+                </ul>
+                <p>Qualquer uma dessas ações irá desviar o sangue dos órgãos internos críticos e agravarão a situação.</p>
+                <h4>O que você deve fazer</h4>
+                <ul>
+                    <li>Chame os serviços de emergência.</li>
+                    <li>Leve a vítima a um abrigo.</li>
+                </ul>
+                <p>Se possível, coloque a pessoa de roupas numa banheira com temperatura média.</p>
+                <p>Coloque garrafas de água quente enroladas em meias de algodão nas axilas e as pernas da vítima.</p>
+                <p>Dê comida e bebida quente.</p>
+                <p>Monitore a vítima e esteja preparado para a ressuscitação cardio-pulmonária.</p>
+                <p>Remova a roupa molhada somente se tiver outra para colocar no seu lugar.</p>
+                <p>Se a hipotermia ficou severa, notavelmente se a pessoas está incoerente ou inconsciente, reaquecimento deve ser feito sob circunstâncias estritamente controladas em um hospital. Leigos devem apenas remover a vítima do ambiente gelado, dar bebida quente (não muito quente porque poderia ocasionar choque de temperatura) e levar a pessoa para o cuidado médico o mais rápido possível. Na hipotermia o reaquecimento rápido pode causar arritmia cardíaca.</p>
+                <h4>Transporte e Remoção de Vítimas</h4>
+                <p>Como regra básica, não se deve mover uma vítima do local do acidente até que todo o processo de remoção tenha sido devidamente organizado. No entanto a remoção deverá ser feita se:</p>
+                <ul>
+                    <li>Houver perigo de incêndio</li>
+                    <li>Houver materiais perigosos ou explosivos</li>
+                    <li>O local do acidente oferecer perigo à vítima ou ao socorrista</li>
+                </ul>
+                <p>A ambulância não puder chegar ao local.</p>
+                <p>Uma vítima de ataque cardíaco provavelmente não necessitará ser removida, a menos que seja para posicioná-la no chão ou assoalho, visto que, a RCP deve ser realizada sobre uma superfície sólida.</p>
+                <p>Quando for necessário remover uma vítima, a velocidade de remoção dependerá do motivo, tal como:</p>
+                <ul>
+                    <li>Remoção de emergência. Se houver fogo, afaste a vítima da área o mais rápido possível</li>
+                </ul>
+                <p>Remoção sem emergência. Se a vítima precisar ser removida para ter acesso a um veículo.</p>
+                <p>Considere criteriosamente as lesões antes e durante a movimentação.</p>
+                <p>A remoção ou movimentação de um acidentado deve ser feita com um máximo de cuidado, a fim de não agravar as lesões existentes. Antes da remoção da vítima, devem-se tomar as seguintes providências:</p>
+                <p>Se houver suspeita de fraturas no pescoço e nas costas, evite mover a pessoa.</p>
+                <p>Para puxá-la para um local seguro, mova-a de costas, no sentido do comprimento com o auxílio de um casaco ou cobertor.</p>
+                <p>Para erguê-la, você e mais duas pessoas devem apoiar todo o corpo e colocá-la numa tábua ou maca, lembrando que a maca é o melhor jeito de se transportar uma vítima. Se precisar improvisar uma maca, use pedaços de madeira, amarrando cobertores ou paletós.</p>
+                <p>Apoie sempre a cabeça, impedindo-a de cair para trás.</p>
+                <p>Na presença de hemorragia abundante, a movimentação da vítima podem levar rapidamente ao estado de choque.</p>
+                <p>Se houver parada respiratória, inicie imediatamente a respiração boca-a-boca e faça massagem cardíaca.</p>
+                <p>Imobilize todos os pontos suspeitos de fratura.</p>
+                <p>Se houver suspeita de fraturas, amarre os pés do acidentado e o erga em posição horizontal, como um só bloco, levando até a sua maca.</p>
+                <p>No caso de uma pessoa inconsciente, mas sem evidência de fraturas, duas pessoas bastam para o levantamento e o transporte.</p>
+                <ul>
+                    <li>Lembre-se sempre de não fazer movimentos bruscos.</li>
+                    <li><strong>Atenção:</strong> – Movimente o acidentado o menos possível.</li>
+                    <li>Evite arrancadas bruscas ou paradas súbitas durante o transporte.</li>
+                </ul>
+                <p>O transporte deve ser feito sempre em baixa velocidade, por ser mais seguro e mais cômodo para a vítima.</p>
+                <p>Não interrompa, sob nenhum pretexto, a respiração artificial ou a massagem cardíaca, se estas forem necessárias. Nem mesmo durante o transporte.</p>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/primeiros-socorros.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
+
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/primeiros-socorros.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>

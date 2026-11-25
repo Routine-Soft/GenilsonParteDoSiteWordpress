@@ -1,315 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vídeo e Módulos</title>
-
+    <title>Estudo - NR 33 - Trabalho em Espaço Confinado</title>
+    <link rel="stylesheet" href="/src/assets/css/site.css">
+    <script src="/src/assets/js/modulo.js" defer></script>
 </head>
 <body>
-    <div id="video-container">
-        <iframe id="video-frame" src="https://drive.google.com/file/d/1j00VptFUAebnBeDxO6lpocBd-M-4Xx7v/preview" width="640" height="280" allow="autoplay"></iframe>
-        <h3>Wi-fi-vídeo opcional<br>Módulo abaixo</h3>
-    </div>
-
-    <div id="module-content">
-        <!-- Content will appear here -->
-    </div>
-
-    <div id="buttons-container">
-        <button onclick="showModuleContent(1)">Módulo 1</button>
-        <button onclick="showModuleContent(2)">Módulo 2</button>
-        <button onclick="showModuleContent(3)">Módulo 3</button>
-        <button onclick="showModuleContent(4)">Módulo 4</button>
-    </div>
-
-
-
-    <h4>Dúvidas? Fale com o instrutor</h4>
-    <div id="whatsapp-container">
-        <a href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso">
-            <img src="/src/assets/img/capa de modulos/falecomoinstrutor.png" alt="Fale com o instrutor" width="300">
-        </a>
-    </div>
-
-    <script>
-        function showModuleContent(moduleNumber) {
-            const content = {
-                1: ` <b>Módulo 1</b><br>
-NR 33
-Trabalho Em Espaço Confinado
-Módulo 1
-Objetivo
-Esta Norma tem como objetivo estabelecer OS REQUISITOS MÍNIMOS PARA IDENTIFICAÇÃO de espaços confinados e o reconhecimento, avaliação, monitoramento e controle dos riscos existentes, de forma a garantir permanentemente a segurança e saúde dos trabalhadores que interagem direta ou indiretamente nestes espaços.
-
-O que é Espaço Confinado?
-Espaço Confinado é qualquer área ou ambiente não projetado para ocupação humana contínua, que possua meios limitados de entrada e saída, cuja ventilação existente é insuficiente para remover contaminantes ou onde possa existir a deficiência ou enriquecimento de oxigênio.
-
-Responsabilidades 
-Cabe ao Empregador:
-
-a) indicar formalmente o responsável técnico pelo cumprimento desta norma;
-
-b) identificar os ESPAÇOS confinados existentes no estabelecimento;
-
-c) identificar os RISCOS específicos de cada espaço confinado;
-
-d) implementar a GESTÃO EM SEGURANÇA E SAÚDE no trabalho em espaços confinados, por medidas técnicas de prevenção, administrativas, pessoais e de emergência e salvamento, de forma a garantir permanentemente ambientes com condições adequadas de trabalho;
-
-e) garantir a capacitação continuada dos trabalhadores sobre os riscos, as medidas de controle, de emergência e salvamento em espaços confinados;
-
-f) garantir que o acesso ao espaço confinado somente ocorra após a emissão, por escrito, da Permissão de Entrada e Trabalho (PET), conforme modelo constante no anexo II desta NR;
-
-g) fornecer às empresas contratadas informações sobre os riscos nas áreas onde desenvolverão suas atividades e exigir a capacitação de seus trabalhadores;
-
-h) acompanhar a implementação das medidas de segurança e saúde dos trabalhadores das empresas contratadas provendo os meios e condições para que eles possam atuar em conformidade com esta NR;
-
-i) INTERROMPER todo e qualquer tipo de trabalho em caso de suspeição de condição de RISCO GRAVE E IMINENTE, procedendo ao imediato abandono do local; e
-
-j) garantir informações atualizadas sobre os riscos e medidas de controle ANTES de cada acesso aos espaços confinados.
-
-Cabe aos Trabalhadores
-a) colaborar com a empresa no cumprimento desta NR;
-
-b) utilizar adequadamente os meios e equipamentos fornecidos pela empresa;
-
-c) comunicar ao Vigia e ao Supervisor de Entrada AS SITUAÇÕES DE RISCO para sua segurança e saúde ou de terceiros, que sejam do seu conhecimento; e
-
-d) cumprir os procedimentos e orientações recebidos nos treinamentos com relação aos espaços confinados.
-
-Em áreas classificadas os equipamentos devem estar certificados ou possuir documento contemplado no âmbito do Sistema Brasileiro de Avaliação da Conformidade – INMETRO.
-
-As avaliações atmosféricas iniciais devem ser realizadas FORA Do espaço confinado.
-
-A Permissão de Entrada e Trabalho é VÁLIDA SOMENTE PARA CADA ENTRADA.
-
-O procedimento para trabalho deve contemplar, NO MÍNIMO: objetivo, campo de aplicação, base técnica, responsabilidades, competências, preparação, emissão, uso e cancelamento da Permissão de Entrada e Trabalho, capacitação para os trabalhadores, análise de risco e medidas de controle.
-
-Os procedimentos para trabalho em espaços confinados e a Permissão de Entrada e Trabalho devem ser AVALIADOS no mínimo 1 vez ao ano e revisados sempre que houver alteração dos riscos, com a participação do Serviço Especializado em Segurança e Medicina do Trabalho – SESMT e da Comissão Interna de Prevenção de Acidentes – CIPA.
-                `,
-                2: ` <b>Módulo 2</b><br>
-                NR 33
-Trabalho Em Espaço Confinado
-Módulo 2
-Procedimentos Revistos
-Os procedimentos de entrada em espaços confinados devem ser revistos quando da ocorrência de qualquer uma das circunstâncias abaixo:
-
-a) entrada não autorizada num espaço confinado;
-b) identificação de riscos não descritos na Permissão de Entrada e Trabalho;
-c) acidente, incidente ou condição não prevista durante a entrada;
-d) qualquer mudança na atividade desenvolvida ou na configuração do espaço confinado;
-e) solicitação do SESMT ou da CIPA; e
-f) identificação de condição de trabalho mais segura.
-
-Todo trabalhador designado para trabalhos em espaços confinados deve ser submetido a exames médicos específicos para a função que irá desempenhar, conforme estabelecem as NR 07 e 31, incluindo os fatores de riscos psicossociais com a emissão do respectivo Atestado de Saúde Ocupacional – ASO.
-
-O número de trabalhadores envolvidos na execução dos trabalhos em espaços confinados deve ser determinado conforme a ANÁLISE DE RISCO.
-
-É vedada a realização de qualquer trabalho em espaços confinados DE FORMA INDIVIDUAL OU ISOLADA.
-
-Supervisor de Entrada
-O SUPERVISOR DE ENTRADA deve desempenhar as seguintes funções:
-
-a) emitir a Permissão de Entrada e Trabalho (PET) ANTES do início das atividades;
-
-b) executar os testes, conferir os equipamentos e os procedimentos contidos na Permissão de Entrada e Trabalho;
-
-c) assegurar que os serviços de emergência e salvamento estejam disponíveis e que os meios para acioná-los estejam operantes;
-
-d) cancelar os procedimentos de entrada e trabalho quando necessário; e
-
-e) encerrar a Permissão de Entrada e Trabalho (PET) APÓS o término dos serviços.
-
-O SUPERVISOR de Entrada PODE desempenhar a função de VIGIA.
-
-Vigia
-O VIGIA deve desempenhar as seguintes funções:
-
-a) manter continuamente a CONTAGEM precisa do número de trabalhadores autorizados no espaço confinado e assegurar que todos saiam ao término da atividade;
-
-b) permanecer FORA do espaço confinado, junto à entrada, em contato permanente com os trabalhadores autorizados;
-
-c) adotar os procedimentos de EMERGÊNCIA, acionando a equipe de salvamento, pública ou privada, quando necessário;
-
-d) operar os movimentadores de pessoas; e
-
-e) ordenar o ABANDONO do espaço confinado sempre que reconhecer algum sinal de alarme, perigo, sintoma, queixa, condição proibida, acidente, situação não prevista ou quando não puder desempenhar efetivamente suas tarefas, nem ser substituído por outro Vigia.
-
-O Vigia não poderá realizar outras tarefas que POSSAM COMPROMETER o dever principal que é o de monitorar e proteger os trabalhadores autorizados.
-
-Capacitação
-É vedada a designação para trabalhos em espaços confinados sem a prévia capacitação do trabalhador.
-
-O empregador deve desenvolver e implantar programas de capacitação sempre que ocorrer QUALQUER DAS SEGUINTES SITUAÇÕES:
-
-a) mudança nos procedimentos, condições ou operações de trabalho;
-
-b) algum evento que indique a necessidade de novo treinamento; e
-
-c) quando houver uma razão para acreditar que existam desvios na utilização ou nos procedimentos de entrada nos espaços confinados ou que os conhecimentos não sejam adequados.
-
-Capacitação Periódica
-Todos os trabalhadores autorizados, Vigias e Supervisores de Entrada DEVEM RECEBER capacitação periódica a cada 12 meses, com carga horária mínima de 8 horas.
-
-Capacitação Inicial
-A capacitação inicial dos trabalhadores autorizados e Vigias deve ter carga horária mínima de 16 horas, ser realizada dentro do horário de trabalho, com conteúdo programático de:
-
-a) definições;
-b) reconhecimento, avaliação e controle de riscos;
-c) funcionamento de equipamentos utilizados;
-d) procedimentos e utilização da Permissão de Entrada e Trabalho; e
-e) noções de resgate e primeiros socorros.
-
-Todos os supervisores de entrada devem receber capacitação específica, com carga horária mínima de 40 horas para a capacitação inicial.
-
-Os instrutores designados pelo responsável técnico, devem possuir comprovada proficiência no assunto.
-
-Ao término do treinamento deve-se emitir um certificado contendo o nome do trabalhador, conteúdo programático, carga horária, a especificação do tipo de trabalho e espaço confinado, data e local de realização do treinamento, com as assinaturas dos instrutores e do responsável técnico.
-                `,
-                3: ` <b>Módulo 3</b><br>
-                NR 33
-Trabalho Em Espaço Confinado
-Módulo 3
-Emergência e Salvamento
-O empregador deve elaborar e implementar procedimentos de emergência e resgate adequados aos espaços confinados incluindo, no mínimo:
-
-a) descrição dos possíveis cenários de acidentes, obtidos a partir da Análise de Riscos;
-
-b) descrição das medidas de salvamento e primeiros socorros a serem executadas em caso de emergência;
-
-c) seleção e técnicas de utilização dos equipamentos de comunicação, iluminação de emergência, busca, resgate, primeiros socorros e transporte de vítimas;
-
-d) acionamento de equipe responsável, pública ou privada, pela execução das medidas de resgate e primeiros socorros para cada serviço a ser realizado; e
-
-e) exercício simulado anual de salvamento nos possíveis cenários de acidentes em espaços confinados.
-
-É vedada a entrada e a realização de qualquer trabalho em espaços confinados SEM A EMISSÃO da Permissão de Entrada e Trabalho.
-
-Glossário
-ANÁLISE PRELIMINAR DE RISCO (APR): avaliação inicial dos riscos potenciais, suas causas, consequências e medidas de controle.
-
-ÁREA CLASSIFICADA: área potencialmente explosiva ou com risco de explosão.
-
-Atmosfera IPVS – Atmosfera Imediatamente Perigosa à Vida ou à Saúde: qualquer atmosfera que apresente risco imediato à vida ou produza imediato efeito debilitante à saúde.
-
-ENRIQUECIMENTO DE OXIGÊNIO: atmosfera contendo mais de 23% de oxigênio em volume.
-
-PERMISSÃO DE ENTRADA E TRABALHO (PET): documento escrito contendo o conjunto de medidas de controle visando à entrada e desenvolvimento de trabalho seguro, além de medidas de emergência e resgate em espaços confinados.
-
-PROFICIÊNCIA: competência, aptidão, capacitação e habilidade aliadas à experiência.
-
-PROGRAMA DE PROTEÇÃO RESPIRATÓRIA: Conjunto de medidas práticas e administrativas necessárias para proteger a saúde do trabalhador pela seleção adequada e uso correto dos respiradores.
-
-RISCO GRAVE E IMINENTE: Qualquer condição que possa causar acidente de trabalho ou doença profissional com lesão grave à integridade física do trabalhador.
-
-SUPERVISOR DE ENTRADA: pessoa capacitada para operar a permissão de entrada com responsabilidade para preencher e assinar a Permissão de Entrada e Trabalho (PET) para o desenvolvimento de entrada e trabalho seguro no interior de espaços confinados.
-
-TRABALHADOR AUTORIZADO: trabalhador capacitado para entrar no espaço confinado, ciente dos seus direitos e deveres e com conhecimento dos riscos e das medidas de controle existentes.
-
-VIGIA: trabalhador designado para permanecer FORA do espaço confinado e que é responsável pelo acompanhamento, comunicação e ordem de abandono para os trabalhadores.
-                `,
-                4: ` <b>Módulo 4</b><br>
-                NR 33
-Trabalho Em Espaço Confinado
-Módulo 4
-1. Isolamento
-
-2. Teste inicial da atmosfera: horário_____ Oxigênio Inflamáveis Gases/vapores tóxicos Poeiras/fumos/névoas tóxicas Nome legível / assinatura do Supervisor dos testes:
-
-3. Bloqueios, travamento e etiquetagem
-
-4. Purga e/ou lavagem
-
-5. Ventilação/exaustão – tipo, equipamento e tempo
-
-6. Teste após ventilação e isolamento: horário ____ Oxigênio Inflamáveis Gases/vapores tóxicos Poeiras/fumos/névoas tóxicas Nome legível / assinatura do Supervisor dos testes:
-
-7. Iluminação geral
-
-8. Procedimentos de comunicação:
-
-9. Procedimentos de resgate:
-
-10. Procedimentos e proteção de movimentação vertical:
-
-11. Treinamento de todos os trabalhadores? É atual?
-
-12. Equipamentos:
-
-13. Equipamento de monitoramento contínuo de gases aprovados e certificados por um Organismo de Certificação Credenciado (OCC) pelo INMETRO para trabalho em áreas potencialmente explosivas de leitura direta com alarmes em condições: Lanternas Roupa de proteção Extintores de incêndio Capacetes, botas, luvas Equipamentos de proteção respiratória/autônomo ou sistema de ar mandado com cilindro de escape Cinturão de segurança e linhas de vida para os trabalhadores autorizado Cinturão de segurança e linhas de vida para a equipe de resgate Escada Equipamentos de movimentação vertical/suportes externos Equipamentos de comunicação eletrônica aprovados e certificados por um Organismo de Certificação Credenciado (OCC) pelo INMETRO para trabalho em áreas potencialmente explosivas_ Equipamento de proteção respiratória autônomo ou sistema de ar mandado com cilindro de escape para a equipe de resgate _ Equipamentos elétricos e eletrônicos aprovados e certificados por um Organismo de Certificação Credenciado (OCC) pelo INMETRO para trabalho em áreas potencialmente explosivas Legenda: N/A – “não se aplica”; N – “não”; S – “sim”. Procedimentos que devem ser completados durante o desenvolvimento dos trabalhos Permissão de trabalhos a quente Procedimentos de Emergência e
-
-Resgate Telefones e contatos: Ambulância:_______
-Bombeiros:________
-Segurança:_________
-                `,
-            };
-
-            const videoContainer = document.getElementById('video-container');
-            const moduleContent = document.getElementById('module-content');
-
-            videoContainer.style.display = 'none'; // Esconde o vídeo
-            moduleContent.innerHTML = content[moduleNumber] || 'Módulo não encontrado.';
-        }
-    </script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-            text-align: center;
-        }
-        #video-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        /* Vídeo ocupa a largura disponível (até 640px) mantendo o formato 16:9.
-           "height: auto" em iframe vira 150px, por isso o vídeo aparecia cortado.
-           O player do Google Drive precisa de pelo menos 300px de altura; com menos,
-           a parte de baixo some no celular. */
-        iframe {
-            display: block;
-            width: 100%;
-            max-width: 640px;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            min-height: 300px;
-            margin: 0 auto;
-            border: 0;
-        }
-        #buttons-container {
-            margin: 20px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        button {
-            margin: 5px 0;
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border: none;
-            background-color: #000000;
-            color: white;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-        #module-content {
-            margin-top: 20px;
-            font-size: 16px;
-        }
-        h3, h4 {
-            text-align: center;
-        }
-        #whatsapp-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-    </style>
+    <!-- Material de estudo. Visual em /src/assets/css/site.css; troca de módulos em /src/assets/js/modulo.js. -->
+    <main class="prova modulo">
+        <header class="prova-topo">
+            <img class="prova-logo" src="/src/assets/img/logo.png" alt="CESTSEG Trabalho">
+            <p class="prova-selo">Material de estudo</p>
+            <h1 class="prova-titulo">NR 33 - Trabalho em Espaço Confinado</h1>
+        </header>
+
+        <section class="modulo-video">
+            <div class="video-caixa">
+                <iframe src="https://drive.google.com/file/d/1j00VptFUAebnBeDxO6lpocBd-M-4Xx7v/preview" title="Vídeo do curso NR 33 - Trabalho em Espaço Confinado" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p>Vídeo opcional: ele gasta internet. Sem Wi-Fi? Leia os módulos abaixo.</p>
+        </section>
+
+        <section class="modulo-conteudo">
+            <div class="modulo-abas" role="tablist" aria-label="Módulos do curso">
+                <button type="button" class="modulo-aba" role="tab" id="aba-1" aria-controls="modulo-1" aria-selected="true">Módulo 1</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-2" aria-controls="modulo-2" aria-selected="false">Módulo 2</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-3" aria-controls="modulo-3" aria-selected="false">Módulo 3</button>
+                <button type="button" class="modulo-aba" role="tab" id="aba-4" aria-controls="modulo-4" aria-selected="false">Módulo 4</button>
+            </div>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-1" aria-labelledby="aba-1">
+                <h2>Módulo 1</h2>
+                <h4>Objetivo</h4>
+                <p>Esta Norma tem como objetivo estabelecer OS REQUISITOS MÍNIMOS PARA IDENTIFICAÇÃO de espaços confinados e o reconhecimento, avaliação, monitoramento e controle dos riscos existentes, de forma a garantir permanentemente a segurança e saúde dos trabalhadores que interagem direta ou indiretamente nestes espaços.</p>
+                <h4>O que é Espaço Confinado?</h4>
+                <p>Espaço Confinado é qualquer área ou ambiente não projetado para ocupação humana contínua, que possua meios limitados de entrada e saída, cuja ventilação existente é insuficiente para remover contaminantes ou onde possa existir a deficiência ou enriquecimento de oxigênio.</p>
+                <h4>Responsabilidades</h4>
+                <h4>Cabe ao Empregador</h4>
+                <ul>
+                    <li>a) indicar formalmente o responsável técnico pelo cumprimento desta norma</li>
+                    <li>b) identificar os ESPAÇOS confinados existentes no estabelecimento</li>
+                    <li>c) identificar os RISCOS específicos de cada espaço confinado</li>
+                    <li>d) implementar a GESTÃO EM SEGURANÇA E SAÚDE no trabalho em espaços confinados, por medidas técnicas de prevenção, administrativas, pessoais e de emergência e salvamento, de forma a garantir permanentemente ambientes com condições adequadas de trabalho</li>
+                    <li>e) garantir a capacitação continuada dos trabalhadores sobre os riscos, as medidas de controle, de emergência e salvamento em espaços confinados</li>
+                    <li>f) garantir que o acesso ao espaço confinado somente ocorra após a emissão, por escrito, da Permissão de Entrada e Trabalho (PET), conforme modelo constante no anexo II desta NR</li>
+                    <li>g) fornecer às empresas contratadas informações sobre os riscos nas áreas onde desenvolverão suas atividades e exigir a capacitação de seus trabalhadores</li>
+                    <li>h) acompanhar a implementação das medidas de segurança e saúde dos trabalhadores das empresas contratadas provendo os meios e condições para que eles possam atuar em conformidade com esta NR</li>
+                    <li>i) INTERROMPER todo e qualquer tipo de trabalho em caso de suspeição de condição de RISCO GRAVE E IMINENTE, procedendo ao imediato abandono do local; e</li>
+                    <li>j) garantir informações atualizadas sobre os riscos e medidas de controle ANTES de cada acesso aos espaços confinados.</li>
+                </ul>
+                <h4>Cabe aos Trabalhadores</h4>
+                <ul>
+                    <li>a) colaborar com a empresa no cumprimento desta NR</li>
+                    <li>b) utilizar adequadamente os meios e equipamentos fornecidos pela empresa</li>
+                    <li>c) comunicar ao Vigia e ao Supervisor de Entrada AS SITUAÇÕES DE RISCO para sua segurança e saúde ou de terceiros, que sejam do seu conhecimento; e</li>
+                    <li>d) cumprir os procedimentos e orientações recebidos nos treinamentos com relação aos espaços confinados.</li>
+                </ul>
+                <p>Em áreas classificadas os equipamentos devem estar certificados ou possuir documento contemplado no âmbito do Sistema Brasileiro de Avaliação da Conformidade – INMETRO.</p>
+                <p>As avaliações atmosféricas iniciais devem ser realizadas FORA Do espaço confinado.</p>
+                <p>A Permissão de Entrada e Trabalho é VÁLIDA SOMENTE PARA CADA ENTRADA.</p>
+                <p>O procedimento para trabalho deve contemplar, NO MÍNIMO: objetivo, campo de aplicação, base técnica, responsabilidades, competências, preparação, emissão, uso e cancelamento da Permissão de Entrada e Trabalho, capacitação para os trabalhadores, análise de risco e medidas de controle.</p>
+                <p>Os procedimentos para trabalho em espaços confinados e a Permissão de Entrada e Trabalho devem ser AVALIADOS no mínimo 1 vez ao ano e revisados sempre que houver alteração dos riscos, com a participação do Serviço Especializado em Segurança e Medicina do Trabalho – SESMT e da Comissão Interna de Prevenção de Acidentes – CIPA.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="2">Próximo: Módulo 2</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-2" aria-labelledby="aba-2" hidden>
+                <h2>Módulo 2</h2>
+                <h4>Procedimentos Revistos</h4>
+                <p>Os procedimentos de entrada em espaços confinados devem ser revistos quando da ocorrência de qualquer uma das circunstâncias abaixo:</p>
+                <ul>
+                    <li>a) entrada não autorizada num espaço confinado</li>
+                    <li>b) identificação de riscos não descritos na Permissão de Entrada e Trabalho</li>
+                    <li>c) acidente, incidente ou condição não prevista durante a entrada</li>
+                    <li>d) qualquer mudança na atividade desenvolvida ou na configuração do espaço confinado</li>
+                    <li>e) solicitação do SESMT ou da CIPA; e</li>
+                    <li>f) identificação de condição de trabalho mais segura.</li>
+                </ul>
+                <p>Todo trabalhador designado para trabalhos em espaços confinados deve ser submetido a exames médicos específicos para a função que irá desempenhar, conforme estabelecem as NR 07 e 31, incluindo os fatores de riscos psicossociais com a emissão do respectivo Atestado de Saúde Ocupacional – ASO.</p>
+                <p>O número de trabalhadores envolvidos na execução dos trabalhos em espaços confinados deve ser determinado conforme a ANÁLISE DE RISCO.</p>
+                <p>É vedada a realização de qualquer trabalho em espaços confinados DE FORMA INDIVIDUAL OU ISOLADA.</p>
+                <h4>Supervisor de Entrada</h4>
+                <p>O SUPERVISOR DE ENTRADA deve desempenhar as seguintes funções:</p>
+                <ul>
+                    <li>a) emitir a Permissão de Entrada e Trabalho (PET) ANTES do início das atividades</li>
+                    <li>b) executar os testes, conferir os equipamentos e os procedimentos contidos na Permissão de Entrada e Trabalho</li>
+                    <li>c) assegurar que os serviços de emergência e salvamento estejam disponíveis e que os meios para acioná-los estejam operantes</li>
+                    <li>d) cancelar os procedimentos de entrada e trabalho quando necessário; e</li>
+                    <li>e) encerrar a Permissão de Entrada e Trabalho (PET) APÓS o término dos serviços.</li>
+                </ul>
+                <p>O SUPERVISOR de Entrada PODE desempenhar a função de VIGIA.</p>
+                <h4>Vigia</h4>
+                <h4>O VIGIA deve desempenhar as seguintes funções</h4>
+                <ul>
+                    <li>a) manter continuamente a CONTAGEM precisa do número de trabalhadores autorizados no espaço confinado e assegurar que todos saiam ao término da atividade</li>
+                    <li>b) permanecer FORA do espaço confinado, junto à entrada, em contato permanente com os trabalhadores autorizados</li>
+                    <li>c) adotar os procedimentos de EMERGÊNCIA, acionando a equipe de salvamento, pública ou privada, quando necessário</li>
+                    <li>d) operar os movimentadores de pessoas; e</li>
+                    <li>e) ordenar o ABANDONO do espaço confinado sempre que reconhecer algum sinal de alarme, perigo, sintoma, queixa, condição proibida, acidente, situação não prevista ou quando não puder desempenhar efetivamente suas tarefas, nem ser substituído por outro Vigia.</li>
+                </ul>
+                <p>O Vigia não poderá realizar outras tarefas que POSSAM COMPROMETER o dever principal que é o de monitorar e proteger os trabalhadores autorizados.</p>
+                <p>Capacitação É vedada a designação para trabalhos em espaços confinados sem a prévia capacitação do trabalhador.</p>
+                <p>O empregador deve desenvolver e implantar programas de capacitação sempre que ocorrer QUALQUER DAS SEGUINTES SITUAÇÕES:</p>
+                <ul>
+                    <li>a) mudança nos procedimentos, condições ou operações de trabalho</li>
+                    <li>b) algum evento que indique a necessidade de novo treinamento; e</li>
+                    <li>c) quando houver uma razão para acreditar que existam desvios na utilização ou nos procedimentos de entrada nos espaços confinados ou que os conhecimentos não sejam adequados.</li>
+                </ul>
+                <h4>Capacitação Periódica</h4>
+                <p>Todos os trabalhadores autorizados, Vigias e Supervisores de Entrada DEVEM RECEBER capacitação periódica a cada 12 meses, com carga horária mínima de 8 horas.</p>
+                <h4>Capacitação Inicial</h4>
+                <p>A capacitação inicial dos trabalhadores autorizados e Vigias deve ter carga horária mínima de 16 horas, ser realizada dentro do horário de trabalho, com conteúdo programático de:</p>
+                <ul>
+                    <li>a) definições</li>
+                    <li>b) reconhecimento, avaliação e controle de riscos</li>
+                    <li>c) funcionamento de equipamentos utilizados</li>
+                    <li>d) procedimentos e utilização da Permissão de Entrada e Trabalho; e</li>
+                    <li>e) noções de resgate e primeiros socorros.</li>
+                </ul>
+                <p>Todos os supervisores de entrada devem receber capacitação específica, com carga horária mínima de 40 horas para a capacitação inicial.</p>
+                <p>Os instrutores designados pelo responsável técnico, devem possuir comprovada proficiência no assunto.</p>
+                <p>Ao término do treinamento deve-se emitir um certificado contendo o nome do trabalhador, conteúdo programático, carga horária, a especificação do tipo de trabalho e espaço confinado, data e local de realização do treinamento, com as assinaturas dos instrutores e do responsável técnico.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="3">Próximo: Módulo 3</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-3" aria-labelledby="aba-3" hidden>
+                <h2>Módulo 3</h2>
+                <h4>Emergência e Salvamento</h4>
+                <p>O empregador deve elaborar e implementar procedimentos de emergência e resgate adequados aos espaços confinados incluindo, no mínimo:</p>
+                <ul>
+                    <li>a) descrição dos possíveis cenários de acidentes, obtidos a partir da Análise de Riscos</li>
+                    <li>b) descrição das medidas de salvamento e primeiros socorros a serem executadas em caso de emergência</li>
+                    <li>c) seleção e técnicas de utilização dos equipamentos de comunicação, iluminação de emergência, busca, resgate, primeiros socorros e transporte de vítimas</li>
+                    <li>d) acionamento de equipe responsável, pública ou privada, pela execução das medidas de resgate e primeiros socorros para cada serviço a ser realizado; e</li>
+                    <li>e) exercício simulado anual de salvamento nos possíveis cenários de acidentes em espaços confinados.</li>
+                </ul>
+                <p>É vedada a entrada e a realização de qualquer trabalho em espaços confinados SEM A EMISSÃO da Permissão de Entrada e Trabalho.</p>
+                <h4>Glossário</h4>
+                <p><strong>ANÁLISE PRELIMINAR DE RISCO (APR):</strong> avaliação inicial dos riscos potenciais, suas causas, consequências e medidas de controle.</p>
+                <p><strong>ÁREA CLASSIFICADA:</strong> área potencialmente explosiva ou com risco de explosão.</p>
+                <p><strong>Atmosfera IPVS</strong> – Atmosfera Imediatamente Perigosa à Vida ou à Saúde: qualquer atmosfera que apresente risco imediato à vida ou produza imediato efeito debilitante à saúde.</p>
+                <p><strong>ENRIQUECIMENTO DE OXIGÊNIO:</strong> atmosfera contendo mais de 23% de oxigênio em volume.</p>
+                <p>PERMISSÃO DE ENTRADA E TRABALHO (PET): documento escrito contendo o conjunto de medidas de controle visando à entrada e desenvolvimento de trabalho seguro, além de medidas de emergência e resgate em espaços confinados.</p>
+                <p><strong>PROFICIÊNCIA:</strong> competência, aptidão, capacitação e habilidade aliadas à experiência.</p>
+                <p><strong>PROGRAMA DE PROTEÇÃO RESPIRATÓRIA:</strong> Conjunto de medidas práticas e administrativas necessárias para proteger a saúde do trabalhador pela seleção adequada e uso correto dos respiradores.</p>
+                <p><strong>RISCO GRAVE E IMINENTE:</strong> Qualquer condição que possa causar acidente de trabalho ou doença profissional com lesão grave à integridade física do trabalhador.</p>
+                <p><strong>SUPERVISOR DE ENTRADA:</strong> pessoa capacitada para operar a permissão de entrada com responsabilidade para preencher e assinar a Permissão de Entrada e Trabalho (PET) para o desenvolvimento de entrada e trabalho seguro no interior de espaços confinados.</p>
+                <p><strong>TRABALHADOR AUTORIZADO:</strong> trabalhador capacitado para entrar no espaço confinado, ciente dos seus direitos e deveres e com conhecimento dos riscos e das medidas de controle existentes.</p>
+                <p><strong>VIGIA:</strong> trabalhador designado para permanecer FORA do espaço confinado e que é responsável pelo acompanhamento, comunicação e ordem de abandono para os trabalhadores.</p>
+                <div class="modulo-rodape"><button type="button" class="botao botao-principal" data-ir="4">Próximo: Módulo 4</button></div>
+            </section>
+
+            <section class="modulo-texto" role="tabpanel" id="modulo-4" aria-labelledby="aba-4" hidden>
+                <h2>Módulo 4</h2>
+                <h4>1. Isolamento</h4>
+                <p>2. Teste inicial da atmosfera: horário_____ Oxigênio Inflamáveis Gases/vapores tóxicos Poeiras/fumos/névoas tóxicas Nome legível / assinatura do Supervisor dos testes:</p>
+                <h4>3. Bloqueios, travamento e etiquetagem</h4>
+                <h4>4. Purga e/ou lavagem</h4>
+                <h4>5. Ventilação/exaustão – tipo, equipamento e tempo</h4>
+                <p>6. Teste após ventilação e isolamento: horário ____ Oxigênio Inflamáveis Gases/vapores tóxicos Poeiras/fumos/névoas tóxicas Nome legível / assinatura do Supervisor dos testes:</p>
+                <h4>7. Iluminação geral</h4>
+                <p>8. Procedimentos de comunicação:</p>
+                <p>9. Procedimentos de resgate:</p>
+                <p>10. Procedimentos e proteção de movimentação vertical:</p>
+                <h4>11. Treinamento de todos os trabalhadores? É atual?</h4>
+                <p>12. Equipamentos:</p>
+                <p>13. Equipamento de monitoramento contínuo de gases aprovados e certificados por um Organismo de Certificação Credenciado (OCC) pelo INMETRO para trabalho em áreas potencialmente explosivas de leitura direta com alarmes em condições: Lanternas Roupa de proteção Extintores de incêndio Capacetes, botas, luvas Equipamentos de proteção respiratória/autônomo ou sistema de ar mandado com cilindro de escape Cinturão de segurança e linhas de vida para os trabalhadores autorizado Cinturão de segurança e linhas de vida para a equipe de resgate Escada Equipamentos de movimentação vertical/suportes externos Equipamentos de comunicação eletrônica aprovados e certificados por um Organismo de Certificação Credenciado (OCC) pelo INMETRO para trabalho em áreas potencialmente explosivas_ Equipamento de proteção respiratória autônomo ou sistema de ar mandado com cilindro de escape para a equipe de resgate _ Equipamentos elétricos e eletrônicos aprovados e certificados por um Organismo de Certificação Credenciado (OCC) pelo INMETRO para trabalho em áreas potencialmente explosivas Legenda: N/A – “não se aplica”; N – “não”; S – “sim”. Procedimentos que devem ser completados durante o desenvolvimento dos trabalhos Permissão de trabalhos a quente Procedimentos de Emergência e Resgate Telefones e contatos: Ambulância:_______</p>
+                <p>Bombeiros:________</p>
+                <p>Segurança:_________</p>
+                <div class="modulo-rodape"><a class="botao botao-principal" href="/src/assets/acessos/nr33.html">Terminei: fazer a prova</a></div>
+            </section>
+        </section>
+
+        <section class="modulo-ajuda">
+            <div>
+                <h2>Terminou de estudar?</h2>
+                <p>Faça a prova online. Nota mínima 80%.</p>
+            </div>
+            <a class="botao botao-principal" href="/src/assets/acessos/nr33.html">Fazer a prova</a>
+            <a class="botao" href="https://api.whatsapp.com/send?phone=5521973561012&text=Ol%C3%A1%20professor.%20Preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20mat%C3%A9ria%20do%20curso" target="_blank" rel="noopener">Dúvidas? Fale com o instrutor</a>
+        </section>
+    </main>
 </body>
 </html>
