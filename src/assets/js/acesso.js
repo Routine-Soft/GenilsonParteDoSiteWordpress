@@ -28,6 +28,7 @@
     whatsapp: document.getElementById('acesso-whatsapp'),
     email: document.getElementById('acesso-email'),
     empresa: document.getElementById('acesso-empresa'),
+    data: document.getElementById('acesso-data'),
     senha: tipoSenha === 'nao' ? null : document.getElementById('acesso-senha'),
   };
   const botao = form.querySelector('button[type="submit"]');
@@ -120,6 +121,7 @@
       [campos.cpf, !cpfValido(campos.cpf.value) ? 'CPF inválido. Confira os 11 números.' : ''],
       [campos.whatsapp, soNumeros(campos.whatsapp.value).length < 10 ? 'Digite o WhatsApp com DDD.' : ''],
       [campos.email, email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? 'E-mail inválido. Se não tiver, deixe em branco.' : ''],
+      [campos.data, campos.data && !campos.data.value ? 'Preencha a data.' : ''],
       [campos.senha, campos.senha && !campos.senha.value ? 'Digite a senha.' : ''],
     ].filter(function (par) { return par[0]; });
     erros.forEach(function (par) { mostrarErro(par[0], par[1]); });
@@ -202,6 +204,7 @@
       whatsapp: campos.whatsapp.value,
       email: campos.email ? campos.email.value.trim().toLowerCase() : lerLocal('email'),
       empresa: campos.empresa ? campos.empresa.value.trim() : '',
+      data: campos.data ? campos.data.value.split('-').reverse().join('/') : '',
     };
 
     // Dados usados no comprovante da prova (prova.js) e para já preencher a próxima página
@@ -211,6 +214,7 @@
       localStorage.setItem('whatsapp', dados.whatsapp);
       localStorage.setItem('email', dados.email);
       localStorage.setItem('empresa', dados.empresa);
+      if (campos.data) localStorage.setItem('dataAluno', dados.data);
     } catch (e) {
       // navegador sem localStorage: o comprovante sai sem os dados
     }

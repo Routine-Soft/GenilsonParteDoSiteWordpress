@@ -68,6 +68,7 @@
     nome: lerLocal('name'),
     cpf: formatarCPF(lerLocal('cpf')),
     empresa: lerLocal('empresa'),
+    data: lerLocal('dataAluno'),
     email: lerLocal('email'),
     whatsapp: formatarTelefone(lerLocal('whatsapp')),
   };
@@ -279,6 +280,7 @@
           campo('Nome', aluno.nome) +
           campo('CPF', aluno.cpf) +
           campo('Empresa', aluno.empresa) +
+          campo('Data', aluno.data) +
           campo('E-mail', aluno.email) +
           campo('WhatsApp', aluno.whatsapp) +
         '</dl></section>' +
