@@ -187,7 +187,6 @@
             '<a class="botao" href="' + LINKS.orcamento + '" target="_blank" rel="noopener">Solicitar orçamento</a>' +
             '<a class="botao botao-texto" href="' + LINKS.cursos + '">Voltar aos cursos</a>' +
           '</div>' +
-          '<p class="resultado-dica">Envie o comprovante para a sua empresa.</p>' +
         '</div>' +
         '<p class="comprovante-rotulo">Prévia do comprovante</p>' +
         '<div class="comprovante-moldura">' + montarComprovante(r) + '</div>';
